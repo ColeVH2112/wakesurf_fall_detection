@@ -1,0 +1,24 @@
+# Pipeline configuration. All state_machine values are documented in
+# src/wakesurf_fall_detection/state_machine.py (StateMachineConfig).
+
+detector:
+  weights: yolov8n.pt   # stock COCO for Phase 1; swap for fine-tuned weights in Phase 2
+  conf: 0.25
+  imgsz: 960            # higher input size helps the small/distant-rider case
+  device: null          # null = auto (mps on Mac, cuda if available)
+
+tracker:
+  kind: bytetrack       # bytetrack | simple (falls back to simple if supervision missing)
+
+state_machine:
+  conf_thresh: 0.35
+  reacquire_conf: 0.40
+  start_min_s: 0.7
+  ride_confirm_s: 0.8
+  reacquire_s: 0.3
+  confirm_window_s: 1.5
+  track_lost_frames: 8
+  height_collapse_rate: -0.5
+  min_collapse_height: 0.03
+  starting_clear_s: 4.0
+  recovery_clear_s: 6.0

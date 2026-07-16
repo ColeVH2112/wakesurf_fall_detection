@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Data & media (tracked: data/sources.csv, data/labels/, docs)
+data/raw/
+data/clips/
+data/frames/
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Models & runs
+*.pt
+*.onnx
+*.engine
+*.mlpackage
+runs/
+models/
+
+# Tooling
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+*.ipynb_checkpoints

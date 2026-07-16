@@ -1,0 +1,2 @@
+url,video_id,channel,split,download,notes
+https://www.youtube.com/watch?v=EXAMPLE_ID,example01,ExampleChannel,train,no,replace with real videos - split must be one of train/val/test and is assigned PER CHANNEL
