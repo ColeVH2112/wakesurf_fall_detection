@@ -1,2 +1,5 @@
 url,video_id,channel,split,download,notes
-https://www.youtube.com/watch?v=EXAMPLE_ID,example01,ExampleChannel,train,no,replace with real videos - split must be one of train/val/test and is assigned PER CHANNEL
+https://www.youtube.com/watch?v=m1tMNU1tzPA,m1tMNU1tzPA,Yables,train,yes,wakesurf fail compilation 116s - dense positives
+https://www.youtube.com/watch?v=Y2U67q9yqdg,Y2U67q9yqdg,SupremeSurfers,train,yes,wakesurf fails and wipeouts 124s
+https://www.youtube.com/watch?v=BD6oq1EC-mA,BD6oq1EC-mA,Austin Keen,val,yes,instructional - clean riding + deep-water starts 187s
+https://www.youtube.com/watch?v=aiRd7hJLA-Q,aiRd7hJLA-Q,RM Videos,test,yes,single fall clip 29s - end-to-end smoke test

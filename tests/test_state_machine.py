@@ -130,6 +130,30 @@ def test_late_reacquisition_near_window_end_defers_and_clears():
     assert sm.state == RiderState.RIDING
 
 
+def test_flicker_without_corroboration_rolls_back_no_alert():
+    """The real-world false positive: a distant/backlit rider's box flickers
+    squat (opening a class_flip suspicion), then returns to an ambiguous weak
+    signal — present, not a swimmer, track not lost. With no corroborating
+    evidence at window end, this must roll back, not alert."""
+    sm = EventStateMachine()
+    weak = {"rider_up_conf": 0.36, "person_in_water_conf": 0.0}  # above conf, below reacquire
+    blip = {"person_in_water_conf": 0.8}  # momentary squat box -> class_flip
+    events = run_frames(
+        sm,
+        [
+            (2.0, SWIMMER),
+            (3.0, RIDER),
+            (0.2, blip),   # class_flip suspicion opens
+            (3.0, weak),   # ambiguous, no corroboration, track present
+        ],
+    )
+    assert "fall_suspected" in kinds(events)
+    assert "rider_down" not in kinds(events)
+    cleared = [e for e in events if e.kind == "suspicion_cleared"]
+    assert any(e.meta.get("reason") == "no_corroboration" for e in cleared)
+    assert sm.state == RiderState.RIDING
+
+
 def test_height_collapse_triggers_suspicion_for_small_riders():
     """Relative shrink rate fires even on a small (distant) rider box."""
     sm = EventStateMachine()

@@ -48,6 +48,13 @@ class FrameFeatures:
     splash_score: float = 0.0  # 0..1, bright-burst proxy near the rider
 
 
+def _as_box(primary):
+    """Accept a Track (has .xyxy), a bare (x1,y1,x2,y2) tuple, or None."""
+    if primary is None:
+        return None
+    return getattr(primary, "xyxy", primary)
+
+
 # Phase-1 shim: a stock COCO model only says "person". Split its confidence
 # into rider-like vs swimmer-like using box geometry until the fine-tuned
 # classes (Phase 2) replace this. An upright rider is tall and reasonably
@@ -92,17 +99,36 @@ class FeatureExtractor:
         self,
         t: float,
         detections: list[Detection],
-        primary_box: tuple[float, float, float, float] | None,
+        primary,
         splash_score: float = 0.0,
     ) -> FrameFeatures:
+        """`primary` is the rider's Track (has .xyxy/.cls/.conf), a bare box
+        tuple, or None. The rider's up/in-water state is read from the PRIMARY
+        track alone — a passenger's squat box elsewhere in frame must not
+        inflate person_in_water_conf (the multi-person pollution that drives
+        false suspicions on real boat footage). board_loose, being a distinct
+        object rather than a person state, is still taken frame-wide.
+        """
         raw = {"rider_up": 0.0, "person_in_water": 0.0, "board_loose": 0.0}
+
+        primary_box = _as_box(primary)
+        primary_cls = getattr(primary, "cls", None)
+        primary_conf = getattr(primary, "conf", 0.0)
+        if primary_box is not None:
+            if primary_cls in (None, "person"):
+                # Stock detector: geometry shim on the rider's OWN box.
+                det = Detection(xyxy=primary_box, conf=primary_conf or 1.0, cls="person")
+                raw["rider_up"], raw["person_in_water"] = split_person_conf(
+                    det, self.frame_height
+                )
+            elif primary_cls == "rider_up":
+                raw["rider_up"] = primary_conf
+            elif primary_cls == "person_in_water":
+                raw["person_in_water"] = primary_conf
+
         for det in detections:
-            if det.cls == "person":
-                rider, swim = split_person_conf(det, self.frame_height)
-                raw["rider_up"] = max(raw["rider_up"], rider)
-                raw["person_in_water"] = max(raw["person_in_water"], swim)
-            elif det.cls in raw:
-                raw[det.cls] = max(raw[det.cls], det.conf)
+            if det.cls == "board_loose":
+                raw["board_loose"] = max(raw["board_loose"], det.conf)
 
         track_present = primary_box is not None
         if track_present:

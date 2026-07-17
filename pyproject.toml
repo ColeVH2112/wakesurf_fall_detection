@@ -15,7 +15,7 @@ dependencies = [
     "opencv-python",
     "pyyaml",
     "ultralytics",
-    "supervision",
+    "supervision<0.30",  # sv.ByteTrack removed in 0.30 with no shipped replacement yet
     "yt-dlp",
     "scenedetect",
 ]

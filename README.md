@@ -42,6 +42,21 @@ split rider vs swimmer; Phase 2 swaps in fine-tuned weights
 (`rider_up` / `person_in_water` / `board_loose`) via `configs/default.yaml`
 with no code changes.
 
+Every `rider_down` alert plays a chime (macOS) and auto-saves a clip with
+12 s pre-roll + 6 s post-roll to `alerts/` — review footage that doubles as
+future training data. Configure via the `clips:` and `alerts:` sections of
+the config.
+
+## Evaluate against labeled timelines
+
+```bash
+python -m wakesurf_fall_detection.evaluate data/clips \
+    --timelines data/labels/timelines.csv
+```
+
+Runs the pipeline over every video that has a timeline and prints per-video
+and overall event metrics (recall / false alarms per hour / latency).
+
 ## Data pipeline (Phase 0)
 
 ```bash
@@ -77,7 +92,9 @@ src/wakesurf_fall_detection/
 ├── features.py        # per-frame FrameFeatures (confs, box dynamics, splash)
 ├── state_machine.py   # the temporal event state machine (the heart)
 ├── metrics.py         # event-level evaluation + timeline loading
-├── pipeline.py        # video → events CLI
+├── pipeline.py        # video → events CLI (alerts, auto-clips)
+├── evaluate.py        # batch evaluation CLI against labeled timelines
+├── clips.py           # rolling pre/post-roll alert clip buffer
 └── viz.py             # overlay rendering
 scripts/               # data pipeline: download / scene-split / sample / prelabel
 configs/default.yaml   # detector, tracker, and state-machine parameters

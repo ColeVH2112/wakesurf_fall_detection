@@ -10,6 +10,15 @@ detector:
 tracker:
   kind: bytetrack       # bytetrack | simple (falls back to simple if supervision missing)
 
+clips:
+  enabled: true         # auto-save a clip around every rider_down alert
+  dir: alerts
+  pre_s: 12.0           # seconds of pre-roll kept in the rolling buffer
+  post_s: 6.0           # seconds recorded after the alert
+
+alerts:
+  sound: true           # macOS chime on rider_down (afplay)
+
 state_machine:
   conf_thresh: 0.35
   reacquire_conf: 0.40

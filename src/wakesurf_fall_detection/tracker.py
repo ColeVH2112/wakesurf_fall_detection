@@ -82,26 +82,37 @@ class SimpleIoUTracker:
         self._tracks = [tr for tr in self._tracks if tr.misses <= self.max_misses]
         return list(self._tracks)
 
-    def primary_person_box(self) -> tuple[float, float, float, float] | None:
+    def primary_person_track(self) -> Track | None:
         """The rider is the longest-lived person track currently matched."""
         candidates = [
             tr for tr in self._tracks if tr.matched and tr.cls in PERSON_CLASSES
         ]
         if not candidates:
             return None
-        return max(candidates, key=lambda tr: tr.hits).xyxy
+        return max(candidates, key=lambda tr: tr.hits)
+
+    def primary_person_box(self) -> tuple[float, float, float, float] | None:
+        tr = self.primary_person_track()
+        return tr.xyxy if tr else None
 
 
 class ByteTrackWrapper:
     """supervision.ByteTrack behind the same update()/primary_person_box() API."""
 
     def __init__(self, fps: float = 15.0, **kwargs):
+        import warnings
+
         import numpy as np
         import supervision as sv
 
         self._np = np
         self._sv = sv
-        self._tracker = sv.ByteTrack(frame_rate=max(int(round(fps)), 1), **kwargs)
+        # supervision 0.28+ deprecates sv.ByteTrack (removal in 0.30) but ships
+        # no replacement API yet; pyproject pins supervision<0.30. Silence just
+        # this one warning so it doesn't spam every pipeline/eval run.
+        with warnings.catch_warnings():
+            warnings.filterwarnings("ignore", category=FutureWarning, message=".*ByteTrack.*")
+            self._tracker = sv.ByteTrack(frame_rate=max(int(round(fps)), 1), **kwargs)
         self._live: dict[int, Track] = {}
         self._hits: dict[int, int] = {}
 
@@ -130,8 +141,12 @@ class ByteTrackWrapper:
             )
         return list(self._live.values())
 
-    def primary_person_box(self) -> tuple[float, float, float, float] | None:
+    def primary_person_track(self) -> Track | None:
         candidates = [tr for tr in self._live.values() if tr.cls in PERSON_CLASSES]
         if not candidates:
             return None
-        return max(candidates, key=lambda tr: tr.hits).xyxy
+        return max(candidates, key=lambda tr: tr.hits)
+
+    def primary_person_box(self) -> tuple[float, float, float, float] | None:
+        tr = self.primary_person_track()
+        return tr.xyxy if tr else None

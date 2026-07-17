@@ -23,6 +23,7 @@ data/frames/
 *.mlpackage
 runs/
 models/
+alerts/
 
 # Tooling
 .DS_Store

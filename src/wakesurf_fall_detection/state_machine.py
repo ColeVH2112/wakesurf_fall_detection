@@ -143,28 +143,42 @@ class EventStateMachine:
                 events.append(self._transition(RiderState.RIDING, "suspicion_cleared", f.t))
                 self._suspected_at = None
             elif f.t - (self._suspected_at or f.t) >= cfg.confirm_window_s and not rider_strong:
-                # Window elapsed without upright reacquisition: alert. Swimmer,
-                # loose board, and continued track loss all corroborate, but a
-                # rider who simply vanished must alert too — that's the
-                # "leaves the frame" case the system exists for. If a
-                # reacquisition dwell is in progress at window end
-                # (rider_strong), the decision holds: the dwell either
-                # completes (clears above) or breaks (alerts next frame).
-                events.append(
-                    self._transition(
-                        RiderState.RIDER_DOWN,
-                        "rider_down",
-                        f.t,
-                        reason=self._suspect_reason,
-                        suspected_at=self._suspected_at,
-                        corroboration={
-                            "swimmer": swimmer,
-                            "track_lost": lost,
-                            "board_loose": board_loose,
-                            "splash_score": f.splash_score,
-                        },
+                # Window elapsed without upright reacquisition. Alert ONLY with
+                # positive fall evidence at window end: a swimmer, a lost track
+                # (the rider vanished — the "leaves the frame" case the system
+                # exists for), or a loose board. A suspicion that opened on a
+                # momentary class/height flicker (common for small, distant, or
+                # backlit riders) and has none of these is not a fall — roll
+                # back rather than alert on nothing. Late-arriving evidence
+                # simply re-opens the suspicion on the next qualifying frame.
+                corroborated = swimmer or lost or board_loose
+                if corroborated:
+                    events.append(
+                        self._transition(
+                            RiderState.RIDER_DOWN,
+                            "rider_down",
+                            f.t,
+                            reason=self._suspect_reason,
+                            suspected_at=self._suspected_at,
+                            corroboration={
+                                "swimmer": swimmer,
+                                "track_lost": lost,
+                                "board_loose": board_loose,
+                                "splash_score": f.splash_score,
+                            },
+                        )
                     )
-                )
+                    self._suspected_at = None
+                else:
+                    events.append(
+                        self._transition(
+                            RiderState.RIDING,
+                            "suspicion_cleared",
+                            f.t,
+                            reason="no_corroboration",
+                        )
+                    )
+                    self._suspected_at = None
 
         elif self.state == RiderState.RIDER_DOWN:
             # Instantaneous alert state; settle into RECOVERY on the next frame.
