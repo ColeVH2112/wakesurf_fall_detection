@@ -25,6 +25,7 @@ def run_frames(sm: EventStateMachine, phases: list[tuple[float, dict]]):
                 t=t,
                 track_present=present,
                 frames_since_track=frames_since_track,
+                time_since_track=frames_since_track * DT,
                 **kwargs,
             )
             events.extend(sm.update(f))
@@ -109,6 +110,56 @@ def test_recovery_returns_to_idle_after_pickup():
     assert "rider_down" in kinds(events)
     assert "recovery_complete" in kinds(events)
     assert sm.state == RiderState.IDLE
+
+
+def test_late_reacquisition_near_window_end_defers_and_clears():
+    """Rider pops back upright just before the confirm window closes: the
+    alert must hold while the reacquisition dwell runs, then clear."""
+    sm = EventStateMachine()
+    events = run_frames(
+        sm,
+        [
+            (2.0, SWIMMER),
+            (3.0, RIDER),
+            (1.4, SWIMMER),  # suspicion at 5.0; window closes at 6.5
+            (4.0, RIDER),    # back upright at 6.4 — inside the window, dwell incomplete
+        ],
+    )
+    assert "rider_down" not in kinds(events)
+    assert "suspicion_cleared" in kinds(events)
+    assert sm.state == RiderState.RIDING
+
+
+def test_height_collapse_triggers_suspicion_for_small_riders():
+    """Relative shrink rate fires even on a small (distant) rider box."""
+    sm = EventStateMachine()
+    collapse = RIDER | {"box_height_frac": 0.06, "box_height_vel": -0.15}  # -250%/s
+    events = run_frames(
+        sm,
+        [(2.0, SWIMMER), (3.0, RIDER), (0.5, collapse), (3.0, SWIMMER)],
+    )
+    suspicions = [e for e in events if e.kind == "fall_suspected"]
+    assert suspicions and suspicions[0].meta["reason"] == "height_collapse"
+    assert "rider_down" in kinds(events)
+
+
+def test_track_blip_while_rider_visible_is_not_suspicion():
+    """Tracker hiccup with the rider still confidently detected must not
+    churn into FALL_SUSPECTED."""
+    sm = EventStateMachine()
+    blip = {"rider_up_conf": 0.8, "track_present": False}
+    events = run_frames(sm, [(2.0, SWIMMER), (3.0, RIDER), (1.5, blip), (2.0, RIDER)])
+    assert "fall_suspected" not in kinds(events)
+    assert sm.state == RiderState.RIDING
+
+
+def test_unknown_config_key_raises():
+    import pytest
+
+    from wakesurf_fall_detection import StateMachineConfig
+
+    with pytest.raises(ValueError, match="track_lost_framez"):
+        StateMachineConfig.from_dict({"track_lost_framez": 8})
 
 
 def test_second_run_after_recovery_can_alert_again():

@@ -29,7 +29,13 @@ def main(sources_csv: str = "data/sources.csv") -> None:
         url = row["url"].strip()
         vid = row.get("video_id", "").strip() or "%(id)s"
         out_tmpl = str(RAW_DIR / f"{vid}.%(ext)s")
-        if vid != "%(id)s" and any(RAW_DIR.glob(f"{vid}.*")):
+        # Only complete files count — .part/.ytdl are interrupted downloads
+        # that yt-dlp should resume, not finished videos.
+        done = [
+            p for p in RAW_DIR.glob(f"{vid}.*")
+            if p.suffix.lower() not in {".part", ".ytdl", ".tmp"}
+        ]
+        if vid != "%(id)s" and done:
             print(f"  already have {vid}, skipping")
             continue
         cmd = [

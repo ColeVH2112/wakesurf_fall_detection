@@ -50,16 +50,23 @@ class StateMachineConfig:
     ride_confirm_s: float = 0.8  # upright dwell before STARTING/RECOVERY -> RIDING
     reacquire_s: float = 0.3  # upright dwell to cancel FALL_SUSPECTED
     confirm_window_s: float = 1.5  # FALL_SUSPECTED decision window
-    track_lost_frames: int = 8  # consecutive unmatched frames = "lost" (~0.5 s @ 15 fps)
-    height_collapse_rate: float = -0.5  # box height fraction per second; more negative = faster
+    track_lost_s: float = 0.5  # seconds without a primary track = "lost" (fps-independent)
+    height_collapse_rel: float = -2.0  # relative shrink rate: box losing 200% of its own
+    # height per second (halves in ~0.25 s). Relative so small/distant riders
+    # can still trigger it — an absolute rate never fires on a small box.
     min_collapse_height: float = 0.03  # ignore collapse readings on tiny far-away boxes
     starting_clear_s: float = 4.0  # empty frames before STARTING -> IDLE
     recovery_clear_s: float = 6.0  # empty frames before RECOVERY -> IDLE
 
     @classmethod
     def from_dict(cls, d: dict) -> "StateMachineConfig":
-        known = {k: v for k, v in d.items() if k in cls.__dataclass_fields__}
-        return cls(**known)
+        unknown = set(d) - set(cls.__dataclass_fields__)
+        if unknown:
+            raise ValueError(
+                f"unknown state_machine config keys: {sorted(unknown)} "
+                f"(valid: {sorted(cls.__dataclass_fields__)})"
+            )
+        return cls(**d)
 
 
 class EventStateMachine:
@@ -93,12 +100,12 @@ class EventStateMachine:
         swimmer = f.person_in_water_conf >= cfg.conf_thresh
         board_loose = f.board_loose_conf >= cfg.conf_thresh
         anyone = rider or swimmer or f.track_present
-        lost = f.frames_since_track >= cfg.track_lost_frames
+        lost = f.time_since_track >= cfg.track_lost_s
         collapsing = (
             f.box_height_vel is not None
             and f.box_height_frac is not None
             and f.box_height_frac >= cfg.min_collapse_height
-            and f.box_height_vel <= cfg.height_collapse_rate
+            and f.box_height_vel / f.box_height_frac <= cfg.height_collapse_rel
         )
 
         if self.state == RiderState.IDLE:
@@ -115,7 +122,10 @@ class EventStateMachine:
             reason = None
             if swimmer and not rider:
                 reason = "class_flip"
-            elif lost:
+            elif lost and not rider:
+                # A confidently-visible rider whose *track* hiccupped (tracker
+                # re-activation gap) is not a suspicion — guard prevents
+                # RIDING<->FALL_SUSPECTED churn on tracker restarts.
                 reason = "track_lost"
             elif collapsing:
                 reason = "height_collapse"
@@ -132,11 +142,14 @@ class EventStateMachine:
             if self._dwell("reacquired", rider_strong, f.t) >= cfg.reacquire_s:
                 events.append(self._transition(RiderState.RIDING, "suspicion_cleared", f.t))
                 self._suspected_at = None
-            elif f.t - (self._suspected_at or f.t) >= cfg.confirm_window_s:
+            elif f.t - (self._suspected_at or f.t) >= cfg.confirm_window_s and not rider_strong:
                 # Window elapsed without upright reacquisition: alert. Swimmer,
                 # loose board, and continued track loss all corroborate, but a
                 # rider who simply vanished must alert too — that's the
-                # "leaves the frame" case the system exists for.
+                # "leaves the frame" case the system exists for. If a
+                # reacquisition dwell is in progress at window end
+                # (rider_strong), the decision holds: the dwell either
+                # completes (clears above) or breaks (alerts next frame).
                 events.append(
                     self._transition(
                         RiderState.RIDER_DOWN,

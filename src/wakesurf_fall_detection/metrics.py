@@ -65,12 +65,16 @@ class EventMetrics:
 
     @property
     def recall(self) -> float:
-        return self.n_detected / self.n_falls if self.n_falls else 0.0
+        # A fall-free clip has nothing to miss: vacuous 1.0, not a fake 0%.
+        return self.n_detected / self.n_falls if self.n_falls else 1.0
 
     @property
     def false_alarms_per_hour(self) -> float:
         hours = self.riding_seconds / 3600
-        return self.n_false_alarms / hours if hours > 0 else 0.0
+        if hours > 0:
+            return self.n_false_alarms / hours
+        # No riding time but alarms anyway: infinitely bad, not silently 0.
+        return float("inf") if self.n_false_alarms else 0.0
 
     @property
     def median_latency(self) -> float | None:

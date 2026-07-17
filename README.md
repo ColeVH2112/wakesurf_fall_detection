@@ -21,6 +21,9 @@ capture ──▶ detector ──▶ tracker ──▶ features ──▶ event 
 
 ## Setup
 
+Prerequisites: Python ≥3.11 and ffmpeg (`brew install ffmpeg`) — ffmpeg is
+needed by the scene-splitting and download steps.
+
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"

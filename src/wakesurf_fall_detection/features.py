@@ -42,6 +42,7 @@ class FrameFeatures:
     board_loose_conf: float = 0.0
     track_present: bool = False
     frames_since_track: int = 0
+    time_since_track: float = 0.0  # seconds since the primary track last matched
     box_height_frac: float | None = None  # primary box height / frame height
     box_height_vel: float | None = None  # d(box_height_frac)/dt, 1/s
     splash_score: float = 0.0  # 0..1, bright-burst proxy near the rider
@@ -128,6 +129,7 @@ class FeatureExtractor:
             board_loose_conf=self._smooth("board_loose", raw["board_loose"]),
             track_present=track_present,
             frames_since_track=self._frames_since_track,
+            time_since_track=self._frames_since_track / self.fps,
             box_height_frac=height_frac,
             box_height_vel=height_vel,
             splash_score=splash_score,

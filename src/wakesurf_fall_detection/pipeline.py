@@ -18,12 +18,18 @@ from .features import FeatureExtractor, compute_splash_score
 from .state_machine import Event, EventStateMachine, RiderState, StateMachineConfig
 from .tracker import ByteTrackWrapper, SimpleIoUTracker
 
+# Resolves in a source checkout / editable install; absent in a wheel install,
+# where the in-code defaults (StateMachineConfig etc.) take over.
 DEFAULT_CONFIG = Path(__file__).resolve().parents[2] / "configs" / "default.yaml"
 
 
 def load_config(path: str | Path | None) -> dict:
-    with open(path or DEFAULT_CONFIG) as fh:
-        return yaml.safe_load(fh)
+    if path is None:
+        if not DEFAULT_CONFIG.exists():
+            return {}
+        path = DEFAULT_CONFIG
+    with open(path) as fh:
+        return yaml.safe_load(fh) or {}
 
 
 class FallDetectionPipeline:

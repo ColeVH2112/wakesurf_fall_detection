@@ -17,8 +17,8 @@ state_machine:
   ride_confirm_s: 0.8
   reacquire_s: 0.3
   confirm_window_s: 1.5
-  track_lost_frames: 8
-  height_collapse_rate: -0.5
+  track_lost_s: 0.5          # seconds — independent of video fps / --stride
+  height_collapse_rel: -2.0  # box shrinking at 200% of its own height per second
   min_collapse_height: 0.03
   starting_clear_s: 4.0
   recovery_clear_s: 6.0

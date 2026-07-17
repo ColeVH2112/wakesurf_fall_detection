@@ -29,6 +29,17 @@ def test_missed_fall_lowers_recall():
     assert m.median_latency is None
 
 
+def test_fall_free_clip_has_vacuous_recall():
+    m = evaluate_events(alert_times=[], fall_times=[], riding_seconds=600)
+    assert m.recall == 1.0
+
+
+def test_alarms_with_zero_riding_time_are_not_hidden():
+    m = evaluate_events(alert_times=[5.0], fall_times=[], riding_seconds=0)
+    assert m.n_false_alarms == 1
+    assert m.false_alarms_per_hour == float("inf")
+
+
 def test_one_alert_cannot_match_two_falls():
     m = evaluate_events(alert_times=[10.5], fall_times=[10.0, 11.0], riding_seconds=600)
     assert m.n_detected == 1

@@ -101,7 +101,7 @@ class ByteTrackWrapper:
 
         self._np = np
         self._sv = sv
-        self._tracker = sv.ByteTrack(frame_rate=int(fps), **kwargs)
+        self._tracker = sv.ByteTrack(frame_rate=max(int(round(fps)), 1), **kwargs)
         self._live: dict[int, Track] = {}
         self._hits: dict[int, int] = {}
 
