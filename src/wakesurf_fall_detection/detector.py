@@ -24,10 +24,12 @@ class UltralyticsDetector:
         self.imgsz = imgsz
         self.device = device
         self.names = self.model.names  # id -> class name
-        # Stock COCO weights: keep only 'person'. Fine-tuned weights: keep all.
+        # Stock COCO weights: keep 'person' plus 'surfboard' — a surfboard box
+        # that does NOT overlap the rider is the Phase-1 proxy for the
+        # board_loose class (strong fall evidence). Fine-tuned weights: keep all.
         if keep_classes is None:
             stock = set(self.names.values()) >= {"person", "car", "dog"}
-            keep_classes = {"person"} if stock else set(self.names.values())
+            keep_classes = {"person", "surfboard"} if stock else set(self.names.values())
         self.keep_classes = keep_classes
 
     def __call__(self, frame_bgr) -> list[Detection]:

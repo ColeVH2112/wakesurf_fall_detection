@@ -53,6 +53,11 @@ class ClipBuffer:
                 return self._finalize()
         return None
 
+    @property
+    def is_active(self) -> bool:
+        """True while a triggered clip is still recording its post-roll."""
+        return self._active is not None
+
     def trigger(self, t: float) -> None:
         """An alert fired: capture pre-roll now, keep recording post-roll."""
         if self._active is not None:

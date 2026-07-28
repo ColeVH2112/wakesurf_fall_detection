@@ -42,10 +42,23 @@ split rider vs swimmer; Phase 2 swaps in fine-tuned weights
 (`rider_up` / `person_in_water` / `board_loose`) via `configs/default.yaml`
 with no code changes.
 
-Every `rider_down` alert plays a chime (macOS) and auto-saves a clip with
+Every `rider_down` alert fires the configured alert sink (macOS chime,
+Linux `aplay`/`paplay`, terminal bell, or an arbitrary command for a GPIO
+buzzer / NMEA send — `alerts.sink` in the config) and auto-saves a clip with
 12 s pre-roll + 6 s post-roll to `alerts/` — review footage that doubles as
-future training data. Configure via the `clips:` and `alerts:` sections of
-the config.
+future training data. Clip buffering and splash analysis only run while a
+run is active, so idle fleet-hours cost nothing beyond detection.
+
+**Rider identity:** once riding is confirmed, the pipeline locks onto that
+person's track. If the rider vanishes, the system reports absence (fall
+evidence) rather than promoting a passenger to "primary"; a re-detected
+track near the rider's last position inherits the lock.
+
+**Fixed-camera installs:** set `detector.roi` (normalized tow-zone box) to
+crop inference to where the rider actually is — measured 1.7× faster on this
+Mac, larger gains on compute-bound edge boards — and to confine rider
+election to the tow zone. Live sources (`rtsp://...`, webcam index) use
+wall-clock time automatically so dropped frames can't desync the thresholds.
 
 ## Evaluate against labeled timelines
 

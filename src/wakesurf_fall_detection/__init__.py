@@ -8,7 +8,7 @@ tests) work without cv2/torch installed. Heavy modules (`pipeline`, `detector`,
 from .features import Detection, FeatureExtractor, FrameFeatures
 from .metrics import EventMetrics, evaluate_events, load_timelines
 from .state_machine import Event, EventStateMachine, RiderState, StateMachineConfig
-from .tracker import SimpleIoUTracker, Track
+from .tracker import RiderSelector, SimpleIoUTracker, Track
 
 __version__ = "0.1.0"
 
@@ -19,6 +19,7 @@ __all__ = [
     "EventStateMachine",
     "FeatureExtractor",
     "FrameFeatures",
+    "RiderSelector",
     "RiderState",
     "SimpleIoUTracker",
     "StateMachineConfig",

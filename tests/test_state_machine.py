@@ -69,14 +69,62 @@ def test_fall_via_class_flip_alerts_within_budget():
     assert alerts[0].meta["reason"] == "class_flip"
 
 
-def test_fall_via_leaving_frame_alerts():
+def test_pure_vanish_escalates_to_alert():
+    """Rider disappears with zero corroborating evidence (no splash, no
+    swimmer, no board — e.g. drifted out of frame). The suspicion holds
+    instead of alerting at the normal window, then escalates: a missing
+    rider during an active run cannot go unreported."""
     sm = EventStateMachine()
-    events = run_frames(sm, [(2.0, SWIMMER), (3.0, RIDER), (4.0, GONE)])
+    events = run_frames(sm, [(2.0, SWIMMER), (3.0, RIDER), (6.0, GONE)])
     alerts = [e for e in events if e.kind == "rider_down"]
     assert len(alerts) == 1
     assert alerts[0].meta["reason"] == "track_lost"
-    # suspicion needs track_lost_frames to accumulate, then the confirm window
+    assert alerts[0].meta["escalated"] is True
+    # suspicion ~0.5s after vanish, escalation at vanish_alert_s after that
+    assert 4.0 <= alerts[0].t - 5.0 <= 5.5
+
+
+def test_vanish_with_splash_alerts_at_normal_window():
+    """A splash burst during the suspicion is independent corroboration —
+    the vanish path alerts at the normal confirm window, not the slow
+    escalation timeout."""
+    sm = EventStateMachine()
+    splash_gone = {"track_present": False, "splash_score": 0.4}
+    events = run_frames(sm, [(2.0, SWIMMER), (3.0, RIDER), (3.0, splash_gone)])
+    alerts = [e for e in events if e.kind == "rider_down"]
+    assert len(alerts) == 1
+    assert alerts[0].meta["escalated"] is False
+    assert alerts[0].meta["corroboration"]["splash_peak"] >= 0.4
     assert alerts[0].t - 5.0 <= 2.5
+
+
+def test_phantom_track_cannot_livelock_the_escalation():
+    """Review-verified defect: after a vanish, a transient sub-threshold
+    'person' track (whitecap/spray phantom) kept `lost` false and rolled the
+    suspicion back, resetting the escalation clock forever. A phantom is not
+    a rider — the missing-rider guarantee must still fire."""
+    sm = EventStateMachine()
+    phantom = {"track_present": True}  # a track exists; zero rider evidence
+    events = run_frames(
+        sm, [(2.0, SWIMMER), (3.0, RIDER), (1.0, GONE), (5.0, phantom)]
+    )
+    alerts = [e for e in events if e.kind == "rider_down"]
+    assert len(alerts) == 1
+    assert alerts[0].meta["escalated"] is True
+    assert "suspicion_cleared" not in kinds(events)  # phantom never rolled it back
+
+
+def test_benign_occlusion_does_not_self_confirm():
+    """A track loss with no evidence that ends with the rider reappearing
+    upright (camera pan, glare) must never alert — the loss alone cannot
+    confirm the suspicion it opened."""
+    sm = EventStateMachine()
+    events = run_frames(
+        sm, [(2.0, SWIMMER), (3.0, RIDER), (2.5, GONE), (3.0, RIDER)]
+    )
+    assert "fall_suspected" in kinds(events)
+    assert "rider_down" not in kinds(events)
+    assert sm.state == RiderState.RIDING
 
 
 def test_trick_dip_rolls_back_without_alert():
@@ -184,6 +232,27 @@ def test_unknown_config_key_raises():
 
     with pytest.raises(ValueError, match="track_lost_framez"):
         StateMachineConfig.from_dict({"track_lost_framez": 8})
+
+
+def test_rapid_refire_within_cooldown_is_suppressed():
+    """Churn guard: a second alert-worthy event inside alert_cooldown_s is
+    emitted as rider_down_suppressed instead of spamming the driver."""
+    sm = EventStateMachine()
+    events = run_frames(
+        sm,
+        [
+            (2.0, SWIMMER),
+            (3.0, RIDER),
+            (2.0, SWIMMER),  # fall 1 -> alert at ~6.5
+            (1.0, RIDER),    # brief re-ride
+            (3.0, SWIMMER),  # fall 2 at ~9.5 — only ~3s after alert 1
+        ],
+    )
+    alerts = [e for e in events if e.kind == "rider_down"]
+    suppressed = [e for e in events if e.kind == "rider_down_suppressed"]
+    assert len(alerts) == 1
+    assert len(suppressed) == 1
+    assert sm.state == RiderState.RECOVERY
 
 
 def test_second_run_after_recovery_can_alert_again():

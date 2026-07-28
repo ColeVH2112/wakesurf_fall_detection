@@ -168,6 +168,56 @@ def test_clip_buffer_close_flushes_partial_postroll(tmp_path):
     assert path is not None and path.exists() and path.stat().st_size > 0
 
 
+CROP_SWIMMER_BOX = (6.0, 40.0, 26.0, 50.0)  # SWIMMER_BOX shifted into the crop
+CROP_RIDER_BOX = (16.0, 20.0, 31.0, 60.0)  # RIDER_BOX shifted into the crop
+
+
+class ShapeRecordingDetector(FakeDetector):
+    def __init__(self, phases):
+        super().__init__(phases)
+        self.shapes = []
+
+    def __call__(self, frame):
+        self.shapes.append(frame.shape)
+        return super().__call__(frame)
+
+
+def test_roi_crops_inference_and_still_detects(tmp_path):
+    """With a tow-zone ROI the detector sees only the crop (the efficiency
+    lever) and detections are shifted back to full-frame coordinates."""
+    phases = [(2 * FPS, CROP_SWIMMER_BOX), (3 * FPS, CROP_RIDER_BOX)]
+    video = write_synthetic_video(tmp_path / "roi.mp4", total_frames(phases))
+    cfg = make_config(tmp_path)
+    cfg["detector"] = {"roi": [0.25, 0.0, 1.0, 1.0]}  # crop off the left 25%
+    detector = ShapeRecordingDetector(phases)
+    pipeline = FallDetectionPipeline(cfg, detector=detector)
+    events = pipeline.process_video(video, quiet=True)
+
+    assert all(s == (H, W - W // 4, 3) for s in detector.shapes)
+    assert "riding_started" in [e.kind for e in events]
+
+
+def test_out_of_range_roi_raises(tmp_path):
+    video = write_synthetic_video(tmp_path / "v.mp4", 5)
+    cfg = make_config(tmp_path)
+    cfg["detector"] = {"roi": [0.5, 0.5, 1.5, 1.0]}
+    pipeline = FallDetectionPipeline(cfg, detector=FakeDetector([(5, None)]))
+    with pytest.raises(ValueError, match="normalized"):
+        pipeline.process_video(video, quiet=True)
+
+
+def test_idle_video_saves_no_clips_and_never_buffers(tmp_path):
+    """Empty water: the clip ring must not JPEG-encode anything in IDLE."""
+    phases = [(3 * FPS, None)]
+    video = write_synthetic_video(tmp_path / "idle.mp4", total_frames(phases))
+    pipeline = FallDetectionPipeline(
+        make_config(tmp_path, clips=True), detector=FakeDetector(phases)
+    )
+    events = pipeline.process_video(video, quiet=True)
+    assert events == []
+    assert not list((tmp_path / "alerts").glob("*.mp4"))
+
+
 def test_invalid_stride_raises_before_processing(tmp_path):
     video = write_synthetic_video(tmp_path / "fall.mp4", total_frames(fall_scenario()))
     pipeline = FallDetectionPipeline(make_config(tmp_path), detector=FakeDetector(fall_scenario()))

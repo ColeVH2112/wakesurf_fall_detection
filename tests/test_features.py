@@ -61,6 +61,71 @@ def test_board_loose_taken_frame_wide():
     assert feats.board_loose_conf == 0.6
 
 
+def test_stock_surfboard_far_from_rider_counts_as_loose():
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0)
+    far_board = Detection((100.0, 250.0, 160.0, 270.0), 0.7, "surfboard")
+    feats = fx.update(0.0, [far_board], track(TALL_RIDER))
+    assert feats.board_loose_conf == 0.7
+
+
+def test_stock_surfboard_under_rider_is_not_loose():
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0)
+    underfoot = Detection((395.0, 300.0, 445.0, 325.0), 0.7, "surfboard")  # overlaps rider box
+    feats = fx.update(0.0, [underfoot], track(TALL_RIDER))
+    assert feats.board_loose_conf == 0.0
+
+
+def test_surfboard_near_vanished_rider_is_not_loose():
+    """Review-verified defect: a board at the rider's LAST position while the
+    person detection dropped is the rider's own board (glare/spray ate the
+    person box) — letting it corroborate would self-confirm the track loss."""
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0)
+    fx.update(0.0, [], track(TALL_RIDER))
+    board_at_last_pos = Detection((395.0, 300.0, 445.0, 325.0), 0.7, "surfboard")
+    feats = fx.update(0.2, [board_at_last_pos], None)
+    assert feats.board_loose_conf == 0.0
+
+
+def test_surfboard_far_from_vanished_rider_is_loose():
+    """A board clearly AWAY from where the rider was = genuinely loose."""
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0)
+    fx.update(0.0, [], track(TALL_RIDER))
+    drifted_board = Detection((100.0, 250.0, 160.0, 270.0), 0.7, "surfboard")
+    feats = fx.update(0.2, [drifted_board], None)
+    assert feats.board_loose_conf == 0.7
+
+
+def test_persistent_board_furniture_is_never_loose():
+    """A board-shaped detection visible for many seconds (rack board, towable
+    tube on the boat) is furniture, not fall evidence — real-footage defect:
+    a towable tube corroborated a false rider_down."""
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0)
+    tube = Detection((100.0, 250.0, 160.0, 270.0), 0.7, "surfboard")
+    feats = None
+    for i in range(5 * FPS):  # tube visible for 5 s while rider rides
+        feats = fx.update(i / FPS, [tube], track(TALL_RIDER))
+    assert feats.board_loose_conf == 0.0  # aged out as furniture long ago
+    feats = fx.update(5.0 + 1 / FPS, [tube], None)  # rider vanishes; tube remains
+    assert feats.board_loose_conf == 0.0
+
+
+def test_surfboard_with_no_reference_ever_is_not_loose():
+    """No rider has ever been seen: a lone board is scenery, not evidence."""
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0)
+    feats = fx.update(0.0, [Detection((100.0, 250.0, 160.0, 270.0), 0.7, "surfboard")], None)
+    assert feats.board_loose_conf == 0.0
+
+
+def test_relative_height_velocity_computed_over_window():
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0, vel_window_s=1.0)
+    heights = [340.0, 300.0, 260.0, 220.0]  # steadily collapsing box
+    feats = None
+    for i, bottom in enumerate(heights):
+        feats = fx.update(i / FPS, [], track((400.0, 100.0, 440.0, bottom)))
+    assert feats.box_height_rel_vel is not None
+    assert feats.box_height_rel_vel < -1.0  # shrinking fast relative to own height
+
+
 def test_bare_box_tuple_still_accepted():
     """Backward-compat: a plain box tuple (not a Track) uses the geometry shim."""
     fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0)

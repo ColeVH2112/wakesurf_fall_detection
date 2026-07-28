@@ -45,6 +45,7 @@ class FrameFeatures:
     time_since_track: float = 0.0  # seconds since the primary track last matched
     box_height_frac: float | None = None  # primary box height / frame height
     box_height_vel: float | None = None  # d(box_height_frac)/dt, 1/s
+    box_height_rel_vel: float | None = None  # height_vel / median height over window, 1/s
     splash_score: float = 0.0  # 0..1, bright-burst proxy near the rider
 
 
@@ -53,6 +54,35 @@ def _as_box(primary):
     if primary is None:
         return None
     return getattr(primary, "xyxy", primary)
+
+
+def _board_containment(board: tuple, rider_box: tuple, inflate: float = 0.4) -> float:
+    """Fraction of the board box inside the rider box inflated by `inflate`
+    on every side — the geometry of a board underfoot (boards sit at the
+    rider's feet and stick out sideways, so raw IoU is useless here)."""
+    x1, y1, x2, y2 = rider_box
+    w, h = x2 - x1, y2 - y1
+    rx1, ry1 = x1 - w * inflate, y1 - h * inflate
+    rx2, ry2 = x2 + w * inflate, y2 + h * inflate
+    bx1, by1, bx2, by2 = board
+    ix = max(min(bx2, rx2) - max(bx1, rx1), 0.0)
+    iy = max(min(by2, ry2) - max(by1, ry1), 0.0)
+    area = max((bx2 - bx1) * (by2 - by1), 1e-6)
+    return ix * iy / area
+
+
+def iou(a: tuple, b: tuple) -> float:
+    ax1, ay1, ax2, ay2 = a
+    bx1, by1, bx2, by2 = b
+    ix1, iy1 = max(ax1, bx1), max(ay1, by1)
+    ix2, iy2 = min(ax2, bx2), min(ay2, by2)
+    iw, ih = max(ix2 - ix1, 0.0), max(iy2 - iy1, 0.0)
+    inter = iw * ih
+    if inter <= 0:
+        return 0.0
+    area_a = (ax2 - ax1) * (ay2 - ay1)
+    area_b = (bx2 - bx1) * (by2 - by1)
+    return inter / (area_a + area_b - inter)
 
 
 # Phase-1 shim: a stock COCO model only says "person". Split its confidence
@@ -84,10 +114,41 @@ class FeatureExtractor:
     frame_height: float
     ema_alpha: float = 0.45
     vel_window_s: float = 0.3
+    last_box_memory_s: float = 4.0  # how long the rider's last box anchors board logic
+    board_novelty_s: float = 3.0  # a "board" visible longer than this is furniture
 
     _ema: dict[str, float] = field(default_factory=dict)
     _height_hist: list[tuple[float, float]] = field(default_factory=list)  # (t, height_frac)
     _frames_since_track: int = 0
+    _last_present_t: float | None = None
+    _first_t: float | None = None
+    _last_primary_box: tuple[float, float, float, float] | None = None
+    _last_primary_t: float | None = None
+    _board_hist: list[dict] = field(default_factory=list)  # {box, first_t, last_t}
+
+    def _board_age(self, box: tuple, t: float) -> float:
+        """Continuous visible age of a board-shaped detection. Boats carry
+        board-shaped furniture (rack boards, towable tubes) that is 'far from
+        the rider' all day — only a NEWLY-appeared board is fall evidence."""
+        # Long match gap (4 s): furniture detections FLICKER — a towable tube
+        # blinking in and out of the detector must keep accumulating age
+        # across gaps, or it re-registers as "new" forever. A genuinely loose
+        # board still reads age~0 in the alert window because it appears in a
+        # location with no board history at all.
+        matched = None
+        for entry in self._board_hist:
+            if t - entry["last_t"] <= 4.0 and iou(box, entry["box"]) > 0.3:
+                matched = entry
+                break
+        if matched is None:
+            self._board_hist.append({"box": box, "first_t": t, "last_t": t})
+            age = 0.0
+        else:
+            matched["box"] = box
+            matched["last_t"] = t
+            age = t - matched["first_t"]
+        self._board_hist = [e for e in self._board_hist if t - e["last_t"] <= 4.0]
+        return age
 
     def _smooth(self, key: str, value: float) -> float:
         prev = self._ema.get(key, value)
@@ -126,27 +187,75 @@ class FeatureExtractor:
             elif primary_cls == "person_in_water":
                 raw["person_in_water"] = primary_conf
 
+        if self._first_t is None:
+            self._first_t = t
+        if primary_box is not None:
+            self._last_primary_box = primary_box
+            self._last_primary_t = t
+
         for det in detections:
+            # A fine-tuned model labels board_loose directly. With stock COCO
+            # weights, a "surfboard" detection is only LOOSE when it is away
+            # from the rider — current box, or the last-known box within
+            # memory. Two deliberate choices: (1) containment (intersection /
+            # board area) against an inflated rider box, not IoU — IoU of a
+            # thin board against a tall person box is bounded near zero even
+            # underfoot; (2) a board near where the rider vanished does NOT
+            # count — that's the rider's own board with the person detection
+            # dropped, and letting it corroborate would self-confirm the very
+            # track loss it accompanies. No reference box at all -> not loose.
             if det.cls == "board_loose":
                 raw["board_loose"] = max(raw["board_loose"], det.conf)
+            elif det.cls == "surfboard":
+                age = self._board_age(det.xyxy, t)
+                ref = primary_box
+                if ref is None and self._last_primary_t is not None:
+                    if t - self._last_primary_t <= self.last_box_memory_s:
+                        ref = self._last_primary_box
+                if (
+                    ref is not None
+                    and age <= self.board_novelty_s
+                    and _board_containment(det.xyxy, ref) < 0.25
+                ):
+                    raw["board_loose"] = max(raw["board_loose"], det.conf)
 
         track_present = primary_box is not None
         if track_present:
             self._frames_since_track = 0
+            self._last_present_t = t
         else:
             self._frames_since_track += 1
 
         height_frac = None
         height_vel = None
+        height_rel_vel = None
         if primary_box is not None:
             height_frac = (primary_box[3] - primary_box[1]) / self.frame_height
-            self._height_hist.append((t, height_frac))
+            # Differentiate the SMOOTHED height with a least-squares slope over
+            # the whole window, normalized by the window median — endpoint
+            # differences on raw height turn small-rider box jitter into fake
+            # collapse velocities.
+            smoothed_h = self._smooth("height", height_frac)
+            self._height_hist.append((t, smoothed_h))
             cutoff = t - self.vel_window_s
             self._height_hist = [(ht, hv) for ht, hv in self._height_hist if ht >= cutoff]
-            if len(self._height_hist) >= 2:
+            n = len(self._height_hist)
+            if n >= 2:
                 (t0, h0), (t1, h1) = self._height_hist[0], self._height_hist[-1]
                 if t1 > t0:
                     height_vel = (h1 - h0) / (t1 - t0)
+            if n >= 3:
+                mean_t = sum(ht for ht, _ in self._height_hist) / n
+                mean_h = sum(hv for _, hv in self._height_hist) / n
+                denom = sum((ht - mean_t) ** 2 for ht, _ in self._height_hist)
+                if denom > 0:
+                    slope = (
+                        sum((ht - mean_t) * (hv - mean_h) for ht, hv in self._height_hist)
+                        / denom
+                    )
+                    med = sorted(hv for _, hv in self._height_hist)[n // 2]
+                    if med > 0:
+                        height_rel_vel = slope / med
 
         return FrameFeatures(
             t=t,
@@ -155,9 +264,17 @@ class FeatureExtractor:
             board_loose_conf=self._smooth("board_loose", raw["board_loose"]),
             track_present=track_present,
             frames_since_track=self._frames_since_track,
-            time_since_track=self._frames_since_track / self.fps,
+            # Wall-clock, not frame arithmetic: on a live source slower than
+            # the frame budget, frame counting under-measures real absence
+            # time and stretches every loss threshold by the slowdown factor.
+            time_since_track=(
+                0.0
+                if track_present
+                else t - (self._last_present_t if self._last_present_t is not None else self._first_t)
+            ),
             box_height_frac=height_frac,
             box_height_vel=height_vel,
+            box_height_rel_vel=height_rel_vel,
             splash_score=splash_score,
         )
 

@@ -6,6 +6,15 @@ detector:
   conf: 0.25
   imgsz: 960            # higher input size helps the small/distant-rider case
   device: null          # null = auto (mps on Mac, cuda if available)
+  roi: null             # tow-zone crop as normalized [x1, y1, x2, y2], e.g.
+                        # [0.15, 0.10, 0.85, 0.75] on a FIXED camera. Cuts
+                        # inference cost ~4-5x (same effective rider resolution
+                        # at a lower imgsz on the crop) AND confines rider
+                        # election to the tow zone so boat occupants can't
+                        # compete for primary. Leave null for handheld footage.
+
+capture:
+  fallback_fps: 30.0    # used when the source reports a bogus fps (many RTSP cams)
 
 tracker:
   kind: bytetrack       # bytetrack | simple (falls back to simple if supervision missing)
@@ -17,7 +26,11 @@ clips:
   post_s: 6.0           # seconds recorded after the alert
 
 alerts:
-  sound: true           # macOS chime on rider_down (afplay)
+  sound: true           # false disables all alert sinks
+  sink: auto            # auto | afplay | aplay | command | console | none
+                        # auto: afplay on macOS, aplay/paplay on Linux, else
+                        # terminal bell — the alert must exist on EVERY platform
+  command: null         # extra shell command per alert (GPIO buzzer, NMEA send)
 
 state_machine:
   conf_thresh: 0.35
@@ -31,3 +44,8 @@ state_machine:
   min_collapse_height: 0.03
   starting_clear_s: 4.0
   recovery_clear_s: 6.0
+  splash_corroboration_min: 0.15  # peak splash that corroborates a vanish
+  board_conf_min: 0.5        # near-conclusive evidence needs high confidence
+  collapse_memory_s: 1.0     # collapse this recently before a vanish corroborates it
+  vanish_alert_s: 4.0        # rider continuously missing this long -> alert regardless
+  alert_cooldown_s: 5.0      # suppress a second alert within this window
