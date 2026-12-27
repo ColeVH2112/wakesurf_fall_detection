@@ -15,6 +15,7 @@ data/frames/
 *.mov
 *.avi
 *.mkv
+!docs/media/*.mp4
 
 # Models & runs
 *.pt
@@ -22,7 +23,8 @@ data/frames/
 *.engine
 *.mlpackage
 runs/
-models/
+models/*
+!models/rider_check.pt
 alerts/
 
 # Tooling
