@@ -8,8 +8,8 @@ later and the last seconds are saved as a clip.
 </p>
 
 Three falls from the test below, drawn from a replay of the current system. The bar at the bottom shows
-the ride in green, the labeled fall in dark red and the alarm in bright red. The
-[same clip with the alarm sound](docs/media/falls.mp4) is 30 seconds long.
+the ride in green, the labeled fall in dark red and the alarm in bright red. To hear the alarm too,
+download the [same 30 seconds as a video](docs/media/falls.mp4).
 
 At two lakes it had never seen, the system caught 48 of 48 falls and raised 6 false alarms in 26 minutes
 of riding. That is recorded contest footage. It has not been on a boat yet. This is a hobby project, and
