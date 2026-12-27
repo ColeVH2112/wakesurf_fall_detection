@@ -1,14 +1,16 @@
 # Data directory
 
-Media files are gitignored; only `sources.csv`, `labels/`, and this README are tracked.
+Media files are gitignored; only `sources.csv`, `cwsa/`, `labels/`, and this README are tracked.
 
 ```
 data/
 ├── sources.csv    # tracked: YouTube source list (url, video_id, channel, split, download, notes)
+├── cwsa/          # tracked: lists of CWSA videos, passes and streams (scripts/cwsa/)
 ├── raw/           # ignored: downloaded videos            (scripts/download_videos.py)
 ├── clips/         # ignored: scene-split clips            (scripts/split_scenes.py)
 ├── frames/        # ignored: sampled frames               (scripts/sample_frames.py)
 └── labels/        # tracked: box labels + event timelines (scripts/prelabel.py + manual review)
+    ├── eval/      # ground truth of the evaluation sets (see eval/README.md)
     ├── prelabels/ # model-assisted YOLO-format pre-labels awaiting correction
     └── timelines.csv  # event timelines (see docs/label_spec.md)
 ```
