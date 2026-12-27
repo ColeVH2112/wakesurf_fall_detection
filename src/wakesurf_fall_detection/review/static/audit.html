@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Label Audit</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  /* Label audit page only. Shared tokens and components come from style.css. */
+  .intro { max-width: 1100px; margin: 0 0 14px; }
+  .intro p { margin: 0 0 6px; }
+  .storage { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; font-size: 12.5px; color: var(--muted); }
+  .storage b { color: var(--text); font-weight: 650; }
+  .storage .warn { color: var(--oc-false_alarm); font-weight: 650; }
+  .modes { display: inline-flex; gap: 6px; }
+  .agrid { display: grid; grid-template-columns: minmax(0, 1fr) 410px; gap: 18px; align-items: start; }
+  @media (max-width: 1180px) { .agrid { grid-template-columns: 1fr; } }
+  .stagewrap { min-width: 0; }
+  .framebar {
+    height: 34px; display: flex; align-items: center; gap: 10px; padding: 0 12px; margin: 0 auto;
+    border-radius: 8px 8px 0 0; background: var(--panel-2); border: 1px solid var(--border); border-bottom: 0;
+    font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden;
+  }
+  .framebar.hit { background: var(--truth-fall); border-color: var(--truth-fall); color: #fff; font-size: 15px; font-weight: 800; letter-spacing: 0.02em; }
+  .framebar.mine { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 750; }
+  :root[data-theme="dark"] .framebar.hit, :root[data-theme="dark"] .framebar.mine { color: #0b0d10; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .framebar.hit, :root:not([data-theme="light"]) .framebar.mine { color: #0b0d10; } }
+  .vwrap.audit { border-radius: 0 0 8px 8px; outline: 4px solid transparent; outline-offset: 0; }
+  .vwrap.audit.hit { outline-color: var(--truth-fall); }
+  .vwrap.audit.mine { outline-color: var(--accent); }
+  .clockline { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 12.5px; margin: 2px 0 8px; }
+  .clockline b { font-weight: 650; }
+  .transport .sep { width: 1px; height: 22px; background: var(--border); margin: 0 4px; }
+  .transport label { display: inline-flex; gap: 5px; align-items: center; font-size: 12.5px; cursor: pointer; }
+  .panel { margin-top: 10px; padding: 12px 16px; }
+  .panel h3 { margin: 0 0 6px; font-size: 15px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; font-size: 12.5px; margin: 10px 0 8px; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .infos { margin: 0 0 10px; padding-left: 18px; font-size: 12.5px; color: var(--muted); }
+  .vbtns { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+  @media (max-width: 700px) { .vbtns { grid-template-columns: 1fr 1fr; } }
+  .vbtn {
+    border: 1px solid var(--border); background: var(--panel); border-radius: 8px; padding: 8px 8px;
+    cursor: pointer; text-align: left; display: flex; gap: 8px; align-items: center; min-height: 44px; font-weight: 600;
+  }
+  .vbtn:hover { background: var(--panel-2); }
+  .vbtn[disabled] { opacity: 0.4; cursor: not-allowed; }
+  .vbtn[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+  .vbtn[aria-pressed="true"] kbd { background: transparent; color: inherit; border-color: currentColor; }
+  .vbtns.locked .vbtn:not([disabled]) { opacity: 0.55; }
+  .gate { font-size: 12.5px; color: var(--muted); min-height: 18px; margin-top: 6px; }
+  .vrow { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-top: 10px; font-size: 12.5px; }
+  .vrow label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+  textarea.note {
+    width: 100%; min-height: 54px; resize: vertical; border: 1px solid var(--border); background: var(--panel);
+    border-radius: 8px; padding: 6px 9px; font: inherit; color: inherit; margin-top: 8px;
+  }
+  .saved { font-size: 12.5px; color: var(--muted); margin-top: 6px; min-height: 18px; }
+  .saved.flash { color: var(--oc-caught); }
+  .corr { font-variant-numeric: tabular-nums; font-weight: 650; }
+  .help { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
+  .listcard { display: flex; flex-direction: column; gap: 8px; }
+  .progress { font-size: 13px; }
+  .progress b { font-variant-numeric: tabular-nums; }
+  .bar { height: 6px; background: var(--panel-2); border-radius: 3px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--oc-caught); width: 0; }
+  .afilters { display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; align-items: center; font-size: 12.5px; }
+  .afilters .lab { color: var(--muted); }
+  .alist { max-height: calc(100vh - 330px); min-height: 260px; overflow: auto; border-top: 1px solid var(--border); padding-top: 4px; }
+  .ghead { font-size: 12px; font-weight: 650; color: var(--muted); padding: 10px 2px 4px; display: flex; gap: 8px; align-items: baseline; }
+  .ghead.ds { font-size: 13px; color: var(--text); border-bottom: 1px solid var(--border); padding-top: 14px; }
+  .ghead .n { font-weight: 400; font-variant-numeric: tabular-nums; }
+  .arow {
+    display: grid; grid-template-columns: 18px 64px 1fr auto; gap: 6px; align-items: center; width: 100%;
+    text-align: left; border: 0; border-radius: 6px; background: none; padding: 3px 6px; cursor: pointer; font-size: 12.5px;
+  }
+  .arow:hover { background: var(--panel-2); }
+  .arow.cur { outline: 2px solid var(--accent); outline-offset: -2px; background: var(--panel-2); }
+  .arow .g { font-weight: 800; text-align: center; color: var(--muted); }
+  .arow .tm { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .arow .st { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+  .arow[data-status="correct"] .g, .arow[data-status="correct"] .st { color: var(--oc-caught); }
+  .arow[data-status="not_as_labeled"] .g, .arow[data-status="not_as_labeled"] .st,
+  .arow[data-status="time_off"] .g, .arow[data-status="time_off"] .st,
+  .arow[data-status="wrong_type"] .g, .arow[data-status="wrong_type"] .st { color: var(--oc-missed); }
+  .arow[data-status="not_sure"] .g, .arow[data-status="not_sure"] .st { color: var(--oc-late); }
+  .kindtag { display: inline-block; font-size: 11px; padding: 0 6px; border-radius: 4px; background: var(--panel-2); color: var(--muted); margin-right: 4px; }
+  .notice { border: 1px solid var(--accent); border-radius: 8px; padding: 8px 12px; font-size: 12.5px; margin: 0 0 10px; background: var(--panel); }
+  .notice.bad { border-color: var(--oc-false_alarm); }
+  .notice ul { margin: 6px 0 0; padding-left: 18px; max-height: 180px; overflow: auto; }
+  .mlist { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+  .mrow { display: grid; grid-template-columns: auto 1fr auto auto auto; gap: 6px; align-items: center; font-size: 12.5px; }
+  .mrow input { border: 1px solid var(--border); background: var(--panel); border-radius: 6px; padding: 3px 7px; min-width: 0; }
+  .mrow .tm { font-variant-numeric: tabular-nums; font-weight: 600; }
+  .bigbtn { font-weight: 650; padding: 7px 12px; }
+  .bigbtn.on { background: var(--oc-caught); color: #fff; border-color: var(--oc-caught); }
+  table.counts { border-collapse: collapse; font-size: 12.5px; margin-top: 6px; }
+  table.counts th, table.counts td { padding: 2px 10px 2px 0; text-align: right; font-variant-numeric: tabular-nums; }
+  table.counts th:first-child, table.counts td:first-child { text-align: left; }
+  table.counts th { color: var(--muted); font-weight: 600; }
+  details.about { font-size: 12.5px; margin-top: 6px; }
+  details.about summary { cursor: pointer; color: var(--muted); }
+  .srow { display: grid; grid-template-columns: 18px 1fr auto; gap: 6px; align-items: center; width: 100%; text-align: left; border: 0; border-radius: 6px; background: none; padding: 4px 6px; cursor: pointer; font-size: 12.5px; }
+  .srow:hover { background: var(--panel-2); }
+  .srow.cur { outline: 2px solid var(--accent); outline-offset: -2px; background: var(--panel-2); }
+  .srow .g { font-weight: 800; color: var(--oc-caught); text-align: center; }
+  .srow .st { color: var(--muted); font-size: 11.5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Label audit</h1>
+  <span class="muted small" id="built"></span>
+  <span class="spacer"></span>
+  <nav class="modes" aria-label="Mode">
+    <button class="fbtn" id="mode-check" type="button" aria-pressed="true">Check labels</button>
+    <button class="fbtn" id="mode-skim" type="button" aria-pressed="false">Find missing falls</button>
+  </nav>
+  <button class="tbtn" id="export" type="button" title="Download every verdict, note and missing fall as one JSON file">Export</button>
+  <button class="tbtn" id="import" type="button" title="Load an exported file to continue the work here">Import</button>
+  <input type="file" id="importfile" accept=".json,application/json" hidden>
+  <button class="tbtn" id="theme" type="button" title="Switch light or dark">Theme</button>
+</header>
+<main>
+  <section class="intro">
+    <p id="intro">Every fall, ride end and ride start in these labels was made by AI annotators and checked by AI reviewers, and no person has looked at them yet.
+      Pick an item and the video plays from 4 s before the labeled moment to 4 s after it, and the bar above the picture turns red on the exact frame the label names.
+      Judge only what you see: <b>1</b> correct, <b>2</b> not a fall (for a ride end, not what the label says), <b>3</b> time is off (step to the right frame first, then press 3), <b>4</b> wrong type (a wipeout labeled as a drop or the reverse), <b>5</b> not sure.
+      A fall that nobody labeled cannot be in this list, so use <b>Find missing falls</b> to skim each long video and mark them.</p>
+    <div class="storage" id="storage"></div>
+    <details class="about" id="about"><summary>What is on this page</summary><div id="aboutbody"></div></details>
+  </section>
+  <div id="notices"></div>
+  <div class="agrid">
+    <section class="stagewrap">
+      <div class="framebar" id="framebar">Loading&hellip;</div>
+      <div class="vwrap audit" id="vwrap">
+        <video id="video" playsinline muted preload="auto"></video>
+        <div class="vmsg" id="vmsg">Loading&hellip;</div>
+      </div>
+      <div class="transport" id="transport">
+        <button class="tbtn" id="play" type="button" title="Play or pause (space)">Play</button>
+        <button class="tbtn" id="replay" type="button" title="Play the 8 s around the label again (r)">Replay</button>
+        <button class="tbtn" id="golabel" type="button" title="Show the frame the label names (g)">Labeled frame</button>
+        <label id="looplab" title="Repeat the 8 s around the label (l)"><input type="checkbox" id="loop"> Loop</label>
+        <span class="sep"></span>
+        <button class="tbtn" id="prevf" type="button" title="Back one frame (left arrow)">&#9664; 1f</button>
+        <button class="tbtn" id="nextf" type="button" title="Forward one frame (right arrow)">1f &#9654;</button>
+        <span class="sep"></span>
+        <span class="muted small">Speed</span>
+        <span id="speeds"></span>
+      </div>
+      <div class="clockline mono" id="clock"></div>
+      <canvas class="tl" id="strip" aria-label="Timeline around the label: click to seek"></canvas>
+
+      <div class="card panel" id="checkpanel">
+        <h3 id="ititle"></h3>
+        <div class="vbtns locked" id="vbtns"></div>
+        <div class="gate" id="igate"></div>
+        <div class="vrow" id="corrrow"></div>
+        <div class="saved" id="isaved"></div>
+        <dl class="facts" id="ifacts"></dl>
+        <ul class="infos" id="iinfos"></ul>
+        <textarea class="note" id="inote" placeholder="Note on this item (saved as you type)"></textarea>
+        <div class="vrow">
+          <button class="tbtn" id="clearv" type="button" title="Remove the verdict on this item (0)">Clear verdict</button>
+          <button class="tbtn" id="previtem" type="button" title="Previous item in the list (p)">&lsaquo; Previous</button>
+          <button class="tbtn" id="nextitem" type="button" title="Next item in the list (n)">Next &rsaquo;</button>
+          <button class="tbtn" id="nextunchecked" type="button" title="Next unchecked item (u)">Next unchecked</button>
+          <label><input type="checkbox" id="advance"> After a verdict, go to the next unchecked item</label>
+        </div>
+        <p class="help">A wipeout is a pitch, a topple or the board lost from under the feet. A drop is an upright sink or sit-down that may be deliberate. Either way the rider ends up in the water.</p>
+      </div>
+      <div class="legend" id="legend"></div>
+
+      <div class="card panel" id="skimpanel" hidden>
+        <h3 id="stitle"></h3>
+        <dl class="facts" id="sfacts"></dl>
+        <div class="vrow">
+          <button class="tbtn bigbtn" id="addmissing" type="button" title="Record the frame shown now as a fall nobody labeled (m)">A fall is missing here (m)</button>
+          <button class="tbtn bigbtn" id="skimmed" type="button" title="Record that you watched this segment to the end (e)">Mark skimmed to the end (e)</button>
+        </div>
+        <div class="saved" id="ssaved"></div>
+        <div class="mlist" id="mlist"></div>
+        <p class="help">Play the whole segment fast, stop where a rider goes into the water with no red mark on the strip, step to the frame where the fall happens and press m. Marks can be moved to the frame shown or removed.</p>
+      </div>
+    </section>
+
+    <aside class="side">
+      <div class="card listcard" id="listcard">
+        <div class="progress" id="progress"></div>
+        <div class="bar"><i id="progbar"></i></div>
+        <div class="afilters" id="filters">
+          <span class="lab">Dataset</span><select class="sel" id="fds"></select>
+          <span class="lab" data-check>Kind</span><select class="sel" id="fkind" data-check></select>
+          <span class="lab" data-check>Status</span><select class="sel" id="fstatus" data-check></select>
+          <span class="lab" data-check></span><label class="small" data-check><input type="checkbox" id="fstarts"> Show ride starts</label>
+        </div>
+        <div class="muted small" id="viewcount"></div>
+        <div class="alist" id="alist" role="list"></div>
+        <div class="alist" id="slist" role="list" hidden></div>
+      </div>
+      <div class="card"><h4>Keyboard</h4><div class="keys" id="keys"></div></div>
+    </aside>
+  </div>
+  <noscript><p>This page needs JavaScript.</p></noscript>
+</main>
+<script src="assets/common.js"></script>
+<script src="data/audit.js"></script>
+<script src="assets/audit.js"></script>
+</body>
+</html>

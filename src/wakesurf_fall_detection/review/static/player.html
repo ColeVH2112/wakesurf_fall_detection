@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segment Player</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="index.html" id="back">&larr; All segments</a>
+  <h1 id="title">Segment</h1>
+  <span class="muted small" id="meta"></span>
+  <span class="spacer"></span>
+  <nav class="segnav" id="segnav"></nav>
+  <button class="tbtn" id="theme" type="button" title="Switch light or dark">Theme</button>
+</header>
+<main>
+  <div class="pgrid">
+    <section class="stage">
+      <div class="vwrap" id="vwrap">
+        <video id="video" playsinline muted preload="auto"></video>
+        <canvas id="overlay"></canvas>
+        <div class="vmsg" id="vmsg">Loading&hellip;</div>
+      </div>
+      <div class="transport" id="transport">
+        <button class="tbtn" id="play" type="button" title="Play or pause (space)">Play</button>
+        <button class="tbtn" id="prevf" type="button" title="Back one frame (left arrow)">&#9664; 1f</button>
+        <button class="tbtn" id="nextf" type="button" title="Forward one frame (right arrow)">1f &#9654;</button>
+        <button class="tbtn" id="preve" type="button" title="Previous event ([)">[ event</button>
+        <button class="tbtn" id="nexte" type="button" title="Next event (])">event ]</button>
+        <span class="muted small" style="margin-left:8px">Speed</span>
+        <span id="speeds"></span>
+        <span class="clock mono" id="clock"></span>
+      </div>
+      <div class="tlbar" id="tlbar" hidden>
+        <span class="muted small">Timeline zoom</span>
+        <span id="zooms"></span>
+        <span class="muted small" id="zoominfo"></span>
+      </div>
+      <canvas class="tl ov" id="ovstrip" hidden aria-label="Whole segment with the zoom window marked: click to seek"></canvas>
+      <canvas class="tl" id="timeline" aria-label="Timeline: click to seek"></canvas>
+      <div class="legend" id="legend"></div>
+      <canvas class="chart" id="chart" aria-label="Rider box height and presence: click to seek"></canvas>
+      <div class="legend" id="chartlegend"></div>
+      <p class="note" id="segnote"></p>
+    </section>
+    <aside class="side">
+      <div class="card"><h4>Right now</h4><div class="live" id="live"></div></div>
+      <div class="card"><h4 class="ihead">What to look at
+        <span class="failnav" id="failnav" hidden><span class="muted small" id="failpos"></span>
+        <button class="tbtn sm" id="prevfail" type="button" title="Previous failure (shift F)">&lsaquo;</button>
+        <button class="tbtn sm" id="nextfail" type="button" title="Next failure: missed falls, then false alarms while riding, then late alerts, then alerts with nobody riding (f)">next failure &rsaquo;</button></span></h4>
+        <div class="items" id="items"></div></div>
+      <div class="card"><h4>Overlays</h4><div class="toggles" id="toggles"></div></div>
+      <div class="card"><h4>All events</h4><div class="evlist" id="events"></div></div>
+      <div class="card"><h4>Keyboard</h4><div class="keys" id="keys"></div></div>
+    </aside>
+  </div>
+</main>
+<script src="assets/common.js"></script>
+<script src="data/index.js"></script>
+<script src="assets/player.js"></script>
+</body>
+</html>
