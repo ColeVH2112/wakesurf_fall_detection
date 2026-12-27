@@ -1,0 +1,2365 @@
+[
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-001",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   4.8
+  ],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Talking head on a boat (presenter in a MasterCraft shirt), lake in the background. A punch-in jump cut at about 4.8 s; other small jump cuts are possible. No riding. | B: Talking head: a host sits on the boat and speaks to the camera. Small framing jumps at about 1.6 s and 4.8 s look like jump cuts within the same interview shot, not cuts to a different shot.",
+  "duration_s": 5.74,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-002",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   0.5,
+   1
+  ],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 0.5
+   },
+   {
+    "t0": 0.5,
+    "t1": 1
+   },
+   {
+    "t0": 1,
+    "t1": 2.04
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Montage of three shots. 0-0.5: rider landing an air on a tropical wave. 0.5-1.0: crouched rider on the wave, with a boat passenger filming on a phone in the foreground. 1.0-2.04: a different rider deliberately sitting on the board with legs up while still surfing the wave (a sit trick, not a fall); I counted it as riding, which is debatable. The last shot may be slow motion. No falls. | B: Montage of three shots. 0 to 0.5 s: a different rider doing an air. 0.5 to 1.0 s: rider crouched on the wave, with a person holding a phone in the foreground. 1.0 to 2.04 s: rider sitting on the board with legs and arms up, a posed trick that keeps him on the moving board, not a fall. Looks slowed down. No rope.",
+  "duration_s": 2.04,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-003",
+  "kind": "wakesurf",
+  "slow_motion": true,
+  "camera": "other_boat_or_shore",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 3.37
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Filmed from a chase boat: a ropeless air from about 0.5 to 2.0 s (long hang time suggests slow motion), landing about 2.1 s. From 2.8 to 3.3 s the rider is arms-flailing and low with the board barely visible, so the balance looks shaky, but they are still on the board at the last frame. No fall visible inside the clip; do not infer one. Boat passengers are visible. | B: Ropeless rider doing airs and shuvs beside a boat full of passengers, filmed from another boat. Lands and is still riding at the end. Long hang time suggests slow motion. Rider is about 20 to 30% of frame height, on the medium/large line.",
+  "duration_s": 3.37,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-004",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "other_boat_or_shore",
+  "cuts": [
+   1
+  ],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: 0-0.6 s: ropeless wakesurf (carve then a small air), shot low from the water or another boat, with the tow boat in the background. A dissolve from about 0.6 to 1.4 s (cut time given as its midpoint, 1.0) to a talking-head shot of the presenter standing behind a board on the boat, which runs to the end. No fall. | B: Ropeless wakesurf riding with an air until about 0.6 s, then a cross-dissolve (about 0.6 to 1.4 s, not a hard cut) into a talking-head shot of the host standing on the boat, which runs to the end. The rider fades out by about 1.1 to 1.2 s with no fall. A distant boat with a person on it is in the background. The rest of the clip has no rider. Slow motion is uncertain.",
+  "duration_s": 3.54,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-005",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Close-up of a surfboard fin and board on the boat; a person in a wetsuit at the right edge flips the board over. No riding. | B: Close-up of a surf-style board and fin on the boat, with a person in a wetsuit partly in frame. The board is lifted and turned at about 2.2 s, which is continuous motion, not a cut.",
+  "duration_s": 3.44,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-006",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.37
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Rider surfing close behind the boat while holding the rope, lets go at about 0.6 s, and rides ropeless to the end; a coach on the boat coils the rope in the foreground. A 'Tony Hawk' name caption is overlaid. No fall. | B: Rider holds the rope until about 0.5 s, tosses it at about 0.6 s, and a person on the boat (foreground right) reels it in. The rider then surfs ropeless with no fall to the end. Watermark text overlay.",
+  "duration_s": 2.37,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-007",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Presenter standing behind a board on the boat platform, talking and gesturing. No riding. | B: Instructor talking to camera on the boat with a surfboard on the deck. No riding.",
+  "duration_s": 5,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-008",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: A person on the boat putting on a life vest, with a 'STEVE-O' name caption. No riding. | B: Person with a 'STEVE-O' title overlay puts on a life vest on the boat. Intro or title shot, no riding.",
+  "duration_s": 2.94,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-009",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [
+   0
+  ],
+  "rider_size": "medium",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Rider floating in the water behind the boat, heels resting on the board in deep-water-start position, while a coach on the boat leans over and hands the rope or handle down. The pull never begins within the clip, so I logged no start. The coach dominates the foreground. The rider is only head, torso and feet above the water, so the size is approximate. | B: Pre-start setup. The rider floats in the water behind the boat with feet up on a red surfboard while a coach on the swim platform hands over the rope handle. Not yet pulled, so no start and no riding. The rider is in the water but not after a fall or sink, so swimming is left empty. The coach takes up much of the frame.",
+  "duration_s": 2.74,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-010",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   2.4,
+   3.2
+  ],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Presenter on the boat demonstrating stance and arm position on land. Punch-in jump cuts at about 2.4 and 3.2 s; smaller jump cuts are possible near 0.5, 1.7 and 2.8. No riding. | B: Instructor demonstrating arm and stance positions while talking. Framing punches in progressively around 2.3 to 3.2 s, but pose is continuous, so I read it as a zoom, not a cut.",
+  "duration_s": 3.74,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-011",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   1.6
+  ],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Close-up of the presenter's hands over a board deck, explaining. A jump cut at about 1.6 s (the hands go from flat to raised); slight reframes are possible near 2.4 and 2.8. No riding. | B: Close-up of the instructor's hands on the board deck demonstrating hand position. No riding.",
+  "duration_s": 3.77,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-012",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Presenter leaning on a board on the boat, talking; at about 6.7-7.0 s he lifts the board to show its bottom. There may be subtle talking-head jump cuts (for example near 2.5 and 5.3) that I could not confirm. No riding. | B: Instructor leaning on the board and talking, then flipping it over continuously (6.6 to 7.0 s) to show the bottom. No cut, no riding.",
+  "duration_s": 7.54,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-013",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Talking-head instructor (MasterCraft shirt) standing at the stern, gesturing, then holding a surfboard up to camera at 4.5-5.3. No riding. Board motion looks continuous; no hard cut seen. | B: Close talking-head shot of the instructor gesturing, then lifting the board in front of the camera. No riding.",
+  "duration_s": 5.31,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-014",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 3.9,
+    "t1": 5.27
+   }
+  ],
+  "falls": [],
+  "starts": [
+   0
+  ],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Deep-water start already under way at t=0: rider on her back in the water, heels on the board, holding the rope handle. The board flips up 1.2-2.3, she comes up to a crouch around 2.8-3.5, and she is standing on the board by about 3.9-4.0. She rides holding the rope to the end. No fall. While she is in the water she looks medium-sized; standing, she is large (about 40% of frame height). | B: Deep-water start filmed from the boat stern. The rider is in the water with feet on the board and the rope taut from t=0. The board starts tipping on edge at about 1.1 s as she is pulled. She rises through 2.4 to 3.5 s and is crouched upright on the board by about 3.7 s, riding on the rope to the end. The rider is medium-sized during the start and large while riding. No fall. Swimming left empty because she is in the water before the start, not after a fall.",
+  "duration_s": 5.27,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-015",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Talking-head instructor at the stern with a board on the platform. He flips the board up to show the bottom (0.2-1.1, 9.3-10.5) and gestures. The board flips look continuous in the dense frames, so no hard cut was found. Dense sheets were checked around 0-1.5 and 8-11 only. | B: Instructor talking to camera with the board on the deck, flipping it twice (0.2 to 1.1 s, 9.3 to 10.5 s). The listed cuts are jump cuts within the same talking-head setup: an abrupt pose change in 0.1 s with a slight reframe (1.5 to 1.6, 4.7 to 4.8, 13.4 to 13.5). There is a smooth punch-in near 12.5 to 12.8. Medium confidence on the jump cuts, and the 1.55 one is the least certain. No riding.",
+  "duration_s": 16.28,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-016",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 2.6,
+    "t1": 3.24
+   }
+  ],
+  "falls": [],
+  "starts": [
+   0
+  ],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Deep-water start under way at t=0: rider on her back holding the rope, feet on the board. The board turns on edge at 0.6-1.2 and she is pulled up into a crouch at 1.4-2.4. She is standing and riding from about 2.6 to the end, still holding the rope. The handheld camera pans, but there is no cut. | B: Deep-water start. The rider lies back in the water with feet on the board and the rope taut at t=0. The board is pulled up on edge from about 0.5 to 0.6 s. She is kneeling or crouching on the board by about 1.4 to 2.3 s and standing up by about 2.5 to 2.7 s, then rides on the rope to the end. She is medium-sized during the start and large once up.",
+  "duration_s": 3.24,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-017",
+  "kind": "wakesurf",
+  "slow_motion": true,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.24
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: The whole clip is a freeze frame of a standing rider holding the rope, with instructional overlays ('DON'T DO THIS', 'ARMS BENT', 'LEGS STRAIGHT'). The image does not move. slow_motion is set to true because the frame is held still rather than played back slowly. | B: Instructional overlay shot with the text 'DON'T DO THIS', 'ARMS BENT' and 'LEGS STRAIGHT'. The rider is up on the rope, and her pose is almost unchanged across the whole clip, so this is likely a freeze-frame or heavy slow motion with animated text. The slow_motion flag is a judgment call. No fall.",
+  "duration_s": 2.24,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-018",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 0.3
+   }
+  ],
+  "falls": [
+   {
+    "t": 0.3,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 2.04,
+    "note": "Rider holding the rope leans back and the board shoots out in front of her (0.2-0.3). By 0.4-0.5 she is going down backward, and she enters the water with a big splash around 0.6. Her head and torso are visible in the whitewater from 1.6 to 2.3."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   1.8
+  ],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Same rider as 016-017. The camera whip-pans and blurs during the fall, but there is no cut. The rope and handle drift free in the wake 0.7-1.5. | B: Same rider and location as 016 and 017. Wipeout backward off the board early in the clip, with heavy whitewater after the fall. The rider is large before the fall and small in the water afterwards. The framing jump at 0.2 to 0.3 s looks like camera shake, not a cut.",
+  "duration_s": 2.34,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-019",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Short talking-head shot of the instructor pointing at the camera from the stern. | B: Instructor talking to camera on the boat's swim platform, board in foreground. No riding.",
+  "duration_s": 0.93,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-020",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Talking-head instructor at the stern in a different location (marina with buildings), gesturing a handle-grip pose. Continuous, with no cuts seen. | B: Instructor talking and gesturing on the boat with a board in front, harbor behind. One continuous shot.",
+  "duration_s": 9.11,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-021",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 6.17
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": true,
+  "holding_rope": true,
+  "notes": "A: Shot from inside the boat over a passenger's shoulder. The rider is up and surfing the wave with the rope the whole time. He is partly hidden by the passenger at 0-0.7 but is already up. Passengers' hands, feet, and a can are in frame. No fall. | B: Shot from inside the boat past passengers. At t=0 the rider is chest-deep in the water being pulled up by the rope, which means a deep-water start is already under way. He is standing on the board by about 0.6-0.7 s and surfs the wave holding the rope to the end. No fall. A passenger's head and seat partly block the rider from 0 to 1.6 s.",
+  "duration_s": 6.17,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-022",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Instructor in side profile demonstrating arm and stance positions, with the camera slowly orbiting around him. Continuous, with no cuts. | B: Instructor demonstrating stance and arm position while standing on the boat. A continuous pan with no cuts.",
+  "duration_s": 7.17,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-023",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 0.8
+   }
+  ],
+  "falls": [
+   {
+    "t": 0.85,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.44,
+    "note": "Rider holding the rope rides toward the camera. At 0.8 the board pushes out ahead of her and she leans back past recovery. She is clearly falling backward at 0.9-1.1 and hits the water with a large splash at 1.2-1.3. Afterward only the rope and handle are clear, but a zoomed frame at 2.15 shows her head and arm in the whitewater next to the handle."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   2
+  ],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Low camera at the stern. The camera shakes during the splash, but there is no cut. The swimming time of about 2.0 is uncertain because she is barely visible in the foam. | B: The clip starts with the rider already on the board, crouched and rising at the end of a deep-water start. She stands from about 0.3 to 0.8 s and then wipes out. The camera faces the rider from the boat.",
+  "duration_s": 2.24,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-024",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Instructor in side profile demonstrating an arm position. Continuous, with no cuts. | B: Instructor talking and gesturing on the boat. No riding.",
+  "duration_s": 1.57,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-025",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   4.34,
+   5.64
+  ],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Instructor talking to camera on the boat with a surfboard in front of him. Jump cuts to a close-up at 4.34 s and back to the wide shot at 5.64 s (both confirmed by frame differences). Nobody rides. | B: Instructor talking on the boat. There is a hard cut to a closer medium shot between 4.3 and 4.4 s, and another back to the wide shot between 5.6 and 5.7 s. From about 9.8 s he leans with his hands on the board to demonstrate. No riding.",
+  "duration_s": 11.91,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-026",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Close-up of hands on the board deck on the boat. The camera moves continuously and there are no hard cuts. No riding. | B: Close-up of hands placed on a surfboard deck on the boat, demonstrating hand position. No rider in the water. The camera moves continuously.",
+  "duration_s": 2.84,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-027",
+  "kind": "wakesurf",
+  "slow_motion": true,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 8.68
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Tight close-up of the rider's legs and board in the whitewater, ropeless and probably slow motion. The rider is up for the whole clip. Fast camera motion but no hard cuts: I checked candidate jumps at 3.9, 4.3 and 6.3 s at full resolution and they are continuous. The camera position (boat or a nearby craft) is inferred; only legs are visible. | B: A tight close-up of the rider's legs and feet on the board while surfing the wave without a rope (hands are free). Only the legs and shorts are visible, never the head. The spray moves slowly, so this looks like slow motion (medium confidence). No fall and no hard cuts; the camera tracks continuously.",
+  "duration_s": 8.68,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-028",
+  "kind": "wakesurf",
+  "slow_motion": true,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 3.14
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Rider surfing the wake throws the coiled rope toward the boat at about 0.3 to 1.0 s, and it floats toward the camera in slow motion. Late in the clip the rope partly hides the rider, who stays upright. A passenger in a cap is in the foreground on the boat. No fall. | B: The rider throws the tow rope toward the boat at the start (0-0.3 s) and keeps surfing without it. The camera tilts up to follow the rope, so the rider is only partly visible at the bottom of the frame after about 1.5 s. A person on the boat is in the foreground for 0-1.5 s. The rope's slow arc suggests slow motion (medium confidence). No fall.",
+  "duration_s": 3.14,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-029",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   2.74
+  ],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Instructor talking to camera on the boat with a board in front of him. A jump cut with slightly changed framing at 2.74 s (frame-difference spike). Nobody rides. | B: Instructor talking and demonstrating stance on the boat with a board in front. The handheld framing drifts slightly, but there is no hard cut to a different shot.",
+  "duration_s": 21.09,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-030",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.23
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Close-up of the rider's feet on a red board riding the wake; only legs are visible. I could not tell whether it is slow motion, and the rope is not visible. | B: A close-up of the legs and feet of a wetsuit-clad rider on a red board, surfing the wave. No rope is visible. No fall. Slow motion is unclear; the footage looks roughly real-time with motion blur.",
+  "duration_s": 1.23,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-031",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 5.51
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": true,
+  "holding_rope": true,
+  "notes": "A: Rider on a red board holds the rope from 0 to about 3.4 s, drops it at 3.4 to 3.5 s and rides ropeless, waving, until the end. An arm and hand of a person on the boat are in the left foreground for the first 2.3 s. No fall. | B: Female rider in teal vest, red board, filmed from the boat. A boat occupant's arm/hand is in the foreground 0-2.1 s (other person). Rider holds the rope until about 3.4 s, then drops it and rides free, waving, to the end. No fall.",
+  "duration_s": 5.51,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-032",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.24
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Side view of a ropeless rider on a red board riding the wave face for the whole clip. No fall. | B: Side-on view of rider surfing the wave face ropeless, hand to mouth. Continuous riding, no fall. Camera presumed on boat.",
+  "duration_s": 2.24,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-033",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.8
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Ropeless rider waving and riding toward the boat camera for the whole clip. No fall. | B: Rider facing camera, ropeless, waving both hands. Continuous riding, no fall.",
+  "duration_s": 1.8,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-034",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Instructor talking on the boat with a board in front of him. Nobody rides. | B: Instructor talking to camera on the boat with a surfboard in the foreground. No riding.",
+  "duration_s": 1.17,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-035",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.2
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Ropeless rider (red shorts) surfing the wake behind the boat for the whole clip, with arms out for balance. No fall. | B: Young rider in red shorts surfing ropeless in turquoise water, filmed from an elevated position on the boat. Continuous riding, no fall.",
+  "duration_s": 2.2,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-036",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   1.7
+  ],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Instructor talking on the boat, with a checklist text overlay (heels on rail, drop rear hand, find the pocket, drop the rope). A jump cut to a tighter framing at 1.70 s. Nobody rides. | B: Instructor talking on the boat with a checklist text overlay. Jump cut to a tighter framing at about 1.7 s. No riding.",
+  "duration_s": 4.37,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "BD6oq1EC-mA-Scene-037",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Instructor talking to camera while standing on a boat with a wakesurf board in the foreground; text overlay checklist. Possible minor jump cut near 7.9-8.0 s (pose jump, same framing), not a different shot. No riding. | B: Instructor talking on the boat with a checklist overlay for the whole clip. Small jump-cut reframing near 3.7 s (and possibly other subtle jump cuts, e.g. near 6.5 and 8.0 s, low confidence). No riding.",
+  "duration_s": 11.81,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-001",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "other_boat_or_shore",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Intro: person dancing in a backyard with an edge-detection/neon filter. On land, no water or board. No cuts. | B: Edge-detect stylized intro of a person dancing in a backyard on land. No water, no riding.",
+  "duration_s": 5.47,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-002",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "unclear",
+  "cuts": [
+   0.45
+  ],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: End of filtered backyard intro, flash to white at 0.3-0.4 s, then channel logo at 0.5 s. | B: End of the stylized backyard intro, fading through white to the channel logo by 0.5 s. No riding.",
+  "duration_s": 0.6,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-003",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "unclear",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Animated channel logo (Supreme Surfers) on black with wobble and fade effects. No footage. | B: Animated channel logo title card. No people, no riding.",
+  "duration_s": 6.5,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-004",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "other_boat_or_shore",
+  "cuts": [
+   0.2
+  ],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Logo fading out (0-0.1 s), glitch transition 0.2-0.4 s, then a talking-head vlog in a backyard to the end. Many jump cuts within the same camera setup (for example around 13.5-14.0, 22.0, 33.0, 47.0 s), with on-screen graphics, but no change to a different shot. No riding. | B: Vlogger talking to camera in a backyard for the whole clip, with many jump cuts within the same static camera setup (not counted as cuts to a different shot; not timed). Fades in from the logo at 0-0.5 s. Overlays (stats card, subscribe button) appear at about 28-33 s and 39-40 s. No water, no riding.",
+  "duration_s": 55.93,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-005",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   0.1
+  ],
+  "riding": [
+   {
+    "t0": 0.1,
+    "t1": 5.47
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Swirl transition at 0.0-0.1 s, then a stern-mounted action cam shows a rider surfing the wake while holding the rope for the whole clip. Footage looks sped up or time-remapped (rope and pose jump between 0.1 s frames). @Mr.PartyShark watermark. No fall. | B: Boat-mounted action cam looking back at the wave. The clip opens with a swirl transition effect (0-0.2 s); the rider is already up when the image clears. Rider keeps a hand on the rope/handle most of the time while playing with it (rope swings and goes slack at moments), and does what look like spins around 2.7 s and 4.9 s. Stays up throughout, no fall. Watermark '@Mr.PartyShark' appears 1.0-2.8 s.",
+  "duration_s": 5.5,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-006",
+  "kind": "unclear",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "small",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: 0.73 s glitch/distortion transition over wake footage. A ghosted, motion-blurred figure that is probably the rider shows at 0.0 and 0.7 s, but riding state cannot be judged. | B: Glitch/warp editing transition, 0.73 s. Mostly heavily distorted water/sky. A ghosted, smeared rider appears faintly at 0.0 and more clearly at 0.7, apparently riding with the rope (same boat-mounted shot as Scene-007), but it is too distorted to label a riding interval reliably.",
+  "duration_s": 0.73,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-007",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   2.1
+  ],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.1
+   },
+   {
+    "t0": 2.1,
+    "t1": 3.4
+   }
+  ],
+  "falls": [
+   {
+    "t": 3.4,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": false,
+    "footage_after_s": 2.77,
+    "note": "Rider leaning back hard at 3.35 s, lets go of the rope and the board kicks up toward the camera at 3.45 s. The board flies at the stern camera and knocks it to point at the boat seat (4.2 s+). After that only the board and a loose rope are visible, never the rider in the water."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Stern-mounted action cam, rider holding the rope. Dissolve/overlap transition at 2.0-2.2 s to a tilted, more distant shot of the same rider. Footage looks sped up. The same fall is replayed in Scene-008 and Scene-009. | B: Camera mounted on the boat transom looking back at the rider. The shot change at about 2.0-2.2 is a short cross-dissolve (double exposure at 2.0) to a later moment of the same run, not a clean hard cut. The rider is about 28% of frame height before it and about 20% after it.",
+  "duration_s": 6.17,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-008",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.2
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.16,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": false,
+    "footage_after_s": 1,
+    "note": "Replay of the Scene-007 fall. Feet slipping at 1.15 s, off the board with the board kicking up at 1.25 s. Afterwards only the board flying at the camera is visible, plus brief limbs in the air, not the rider in the water."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Replay with digital glitch bands (0.7-1.0 s) over the same shot. Rider is about 20-25% of the frame height. | B: Edited replay with scanline glitch effects around 0.6-0.9 and 2.1. Played at normal speed.",
+  "duration_s": 2.2,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-009",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   0.35
+  ],
+  "riding": [
+   {
+    "t0": 0.4,
+    "t1": 1.7
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.7,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": false,
+    "footage_after_s": 1,
+    "note": "Another replay of the same fall. Leaning back on the board at 1.65 s, off the board with the board flipping up at 1.75 s. The board hits the camera, which ends on the boat seat. The rider is not seen in the water."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: 0.0-0.3 s is the tail of the previous fall (board flying at the camera, camera on the seat). Cut at about 0.35 s back to the rider riding (replay). Glitch-band effects throughout. | B: 0.0-0.3 is the tail of the previous replay (board flying, boat seat, no rider up), then a hard cut at about 0.35 restarts the replay from the rider riding. Glitch/scanline effects throughout.",
+  "duration_s": 2.7,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-010",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.15
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.26,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 2.32,
+    "note": "Ropeless rider in the whitewater. One leg kicks back and the body pitches at about 1.05-1.2 s, she is waist-deep in foam by 1.3 s, and only her head shows at 1.6 s. The board is hidden by foam from about 0.6 s, so the exact moment she left it is uncertain. Could be read as a gentle sink, but it looks like an unintended stumble."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   1.6
+  ],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Sunset, ropeless wakesurf, tight/zoomed framing. Appears to be the same event as Scene-011 at about 3.9-7.4 s (Scene-010 t + ~4.0 matches Scene-011). After the fall the camera keeps on the empty wake to 3.47 s. | B: This looks like a tighter, faster-playing version of the same run as Scene-011 (010 at 1.35-1.5 matches 011 at 5.5-6.15), so either 010 is at real speed and 011 is slowed, or 010 is sped up. Judged as real-time.",
+  "duration_s": 3.47,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-011",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 5.1
+   }
+  ],
+  "falls": [
+   {
+    "t": 5.35,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 3.67,
+    "note": "Ropeless rider. Leg kicked back and pitching at about 4.9-5.15 s, sinking into the foam by 5.3-5.5 s, and only her head shows in the whitewash from about 6.0-6.5 s. The board is mostly hidden by foam, so the exact loss-of-board moment is uncertain (+/-0.3 s)."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   6
+  ],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Stern camera with the boat deck visible at the bottom, sunset, ropeless wakesurf. Same event as Scene-010 (wider framing). After the fall the shot stays on the empty wave to the end. | B: Appears to be slow motion (roughly 3-4x): the same fall plays about 3-4 times faster in Scene-010, and the spray hangs nearly still from 7-8.7 s. Wipeout versus deliberate sink is somewhat ambiguous.",
+  "duration_s": 8.77,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-012",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "rider_pov",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.2
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.23,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.27,
+    "note": "POV surfing the wave behind the boat. The hand reaches toward the wave face from 1.9 to 2.1 (could be a deliberate wave touch). At 2.2 the camera rolls hard and the boat leaves frame; at 2.3 to 2.4 the arm plunges into the water with a splash. Only the rider's hand and arm are visible."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: Rider POV (head or chest cam). Rider size refers to the rider's own hand and arm in the lower frame; the rider's full body is never visible. Boat occupants are visible in the background. The same fall appears again in Scene-017 (a repeated angle). | B: Rider POV, so rider size cannot be measured (only a hand or arm is visible). The boat with passengers is visible in the background. Continues into Scene-013.",
+  "duration_s": 2.47,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-013",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "rider_pov",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Continuation of the POV wipeout: the camera tumbles in whitewater, with a blurred blue sleeve at 0.0 to 0.1 and the boat pulling away at 0.6 to 0.7. The fall happened before the clip. The rider is still tumbling, not settled, so no swimming time is given. | B: Aftermath of the Scene-012 POV fall: the camera tumbles underwater and in whitewater with the rider's blue sleeve visible (0.0-0.3), then sits at water level looking at the wake, with the boat and passengers moving away at 0.6-0.7. The impact happened before this clip starts, so no fall is labeled. The rider is not settled.",
+  "duration_s": 0.8,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-014",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "rider_pov",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: POV camera tumbling in the boat wash after the fall; the boat is visible at the top right, then the camera moves through foam. No rider is visible and nobody is riding. This footage is nearly identical to the start of Scene-018 (repeated footage). | B: Post-fall POV tumbling in the whitewater. The boat with people is visible at 0.0-0.3, then the camera is churned in the wake foam with water droplets on the lens. No rider is up.",
+  "duration_s": 0.8,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-015",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "rider_pov",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Underwater and in-foam POV after the wipeout; the camera surfaces at 0.7 with the sky and a distant boat. No rider is visible. | B: Post-fall POV, camera underwater or in foam for 0.0-0.6, surfacing at 0.7 with the boat far away. No rider is up.",
+  "duration_s": 0.8,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-016",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "rider_pov",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [
+   0.3
+  ],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: POV camera at the water surface looking at the sky and shoreline after the fall; the view steadies from about 0.3. An orange hand and blue sleeve show briefly in the water (0.5 to 0.7, 1.3 to 1.4). Swimming at 0.3 is low confidence: it is inferred from the camera settling at the surface. | B: POV at water level after the fall: the camera floats at the surface in calming foam, with an orange object (likely the rider's hand or glove) at 0.5-0.7 and the blue sleeve at 1.3-1.4. Swimming time is approximate (low confidence) and assumes the rider is floating once the camera steadies at the surface at about 0.3.",
+  "duration_s": 1.5,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-017",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "rider_pov",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 0.2
+   }
+  ],
+  "falls": [
+   {
+    "t": 0.23,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 2.03,
+    "note": "Repeat of the Scene-012 fall. The hand dips to the wave at 0.0 to 0.1, the hand and arm hit the water with a splash at 0.2 to 0.3, and the camera tumbles in whitewater through 0.9 to 1.5. The arm and sleeve stay visible until about 1.0, and at 1.7 to 2.2 the boat pulls away."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "A: POV replay of the same wipeout as Scene-012 at normal speed. Rider size refers to the rider's own arm. Boat occupants appear small at 1.8 to 2.1. There is no hard cut; the exposure shifts at 1.2 as the camera tumbles. | B: Rider POV, so rider size cannot be measured. Only about 0.25 s of riding before the fall. Played at normal speed.",
+  "duration_s": 2.23,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-018",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "rider_pov",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": true,
+  "holding_rope": false,
+  "notes": "Water-level action-cam in the boat's wash, a few metres behind the transom. The boat (tower with board racks, passengers in the back looking toward the camera) is in the upper right from 0.0 to 0.7 s, then whitewater rolls over the lens until 1.6 s. No rider or board is visible, so riding, falls and swimming can't be labelled. This is probably the POV of a wakesurfer who is already in the water, but the fall itself is not in this clip. No cuts.",
+  "duration_s": 1.6,
+  "agreement": "adjudicated: kind: wakesurf vs unclear -> I chose wakesurf. In a full-resolution crop at 0.6 s the camera is at water level only a few metres behind the transom. The boat has a tower and board racks, and the passengers in the back are looking at the camera. That distance is wakesurf range; wakeboarders and skiers are much farther back on a long rope. The water around the camera is the surf-wave whitewater right behind the boat, not an open wake far astern. No board or rider is visible, so nothing beyond the camera's position and the boat confirms the sport. B's 'unclear' is understandable, but the camera's position is enough to decide. All other fields (no riding, falls, starts, swimming or cuts; rider_size none; people on the boat) match both annotators."
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-019",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "unclear",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "Camera at or under the water surface in foam and bubbles from 0.0 to 0.7 s, with brief sky at 0.5 to 0.6 s. A red and cyan glitch transition runs from 0.8 s, and blocks of another water scene show through at 1.0 s. That is an editing effect, not a clean hard cut. No rider, board, rope, boat or wake is visible in any frame. The camera mount and who held it can't be determined.",
+  "duration_s": 1.1,
+  "agreement": "adjudicated: kind: wakesurf vs no_rider -> The clip should be labelled no_rider. I checked all 11 tiles in the 0.1 s dense sheet and the overview sheet. From 0.0 to 0.7 s they show only foam, bubbles and turbulent water from a camera at or under the surface, and from 0.8 to 1.0 s a glitch transition. No frame shows a person, a board, a rope, a boat or a wake being ridden, so nothing visible shows wake surfing. Annotation A's wakesurf label and rider_pov camera come from guessing the context, perhaps that a rider's camera went into the water during a fall. The frames don't support that, so I set camera to unclear."
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-020",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.85
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.88,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.78,
+    "note": "Rider surfing the wave with no rope. At 1.7 the rider trails a hand in the wave face; at 1.8 to 1.9 they drop back into the lip and lose balance; by 2.0 to 2.2 the body is crumpled in the whitewater (head and arm visible); by 2.3 to 2.6 only spray is visible."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Third-person shot from the boat of the same session; the rider is about 30 to 38% of the frame height. The same ride is replayed in slow motion in Scene-021. | B: Rope-free wakesurf filmed from the boat, close up. This is the same ride and fall as Scene-021, played faster than Scene-021 before the fall (about 2x). Either this clip is sped up or Scene-021 is slowed down.",
+  "duration_s": 2.63,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-021",
+  "kind": "wakesurf",
+  "slow_motion": true,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 4.25
+   }
+  ],
+  "falls": [
+   {
+    "t": 4.25,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.45,
+    "note": "Slow-motion replay of the Scene-020 wipeout. At 4.1 to 4.2 the rider leans back into the lip; at 4.3 they sink into the whitewater; at 4.4 to 4.6 the body is in the foam with head and torso visible. The camera blurs at 4.6."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Slow-motion (about 2x) replay of the same ride as Scene-020, starting from the same frame. Speed may ramp: the early part maps at about 2.3x and the end at about 2.2x. | B: Same ride and fall as Scene-020. Before the fall it plays about 2x slower than Scene-020, so I marked it slow motion (low certainty). The speed near the fall looks similar to Scene-020, so this may be a speed ramp.",
+  "duration_s": 4.7,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "Y2U67q9yqdg-Scene-022",
+  "kind": "no_rider",
+  "slow_motion": false,
+  "camera": "unclear",
+  "cuts": [],
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "none",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Outro. From 0.0 to 0.3 a radial zoom and swirl transition warps the previous shot (a tiny rider in the whitewater after the fall, not riding). From 0.4 to 0.7 it resolves into the 'SupremeSurfers' logo animation, which holds and fades to black by 7.1. The change is a transition effect, not a hard cut. | B: A swirl/zoom transition (0-0.5 s) over a wake shot with a tiny dark figure in it, then an animated SupremeSurfers logo title card until it fades to black at 7.1 s. The transition is an effect, not a hard cut.",
+  "duration_s": 7.2,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "aiRd7hJLA-Q-Scene-001",
+  "kind": "other_towsport",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.2
+   }
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": true,
+  "holding_rope": true,
+  "notes": "A: Filmed from inside a pontoon boat with passengers and the driver in the foreground and a red tube on the deck. The rider is far behind the boat on a long rope, standing sideways (appears to be wakeboarding, possibly skiing), upright the whole clip. The rider grows from tiny to about 15 to 18% of the frame height as the camera zooms in. No fall. | B: Water skiing filmed on a handheld phone from a pontoon boat. The driver and passengers are in frame. The framing jumps from wide to zoomed between 0.04 and 0.1 s. I read this as a phone zoom, not a cut. Continues into Scene-002.",
+  "duration_s": 1.2,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "aiRd7hJLA-Q-Scene-002",
+  "kind": "other_towsport",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 24.8
+   }
+  ],
+  "falls": [
+   {
+    "t": 24.8,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 2.7,
+    "note": "Water skier, not a wake surfer, filmed handheld from a pontoon. Leans back and the ski shoots out at about 24.8 s. The body is visible tumbling in the spray at 25.0 s, then hidden by spray, and the camera pans away by 26.5 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "small",
+  "other_people_in_frame": true,
+  "holding_rope": true,
+  "notes": "A: Waterskiing behind a pontoon, so other_towsport. The driver and passengers dominate the frame, and the skier is often partly hidden behind the driver (about 5.6 to 6.3 s and 13 to 14 s). Large exposure and framing changes at about 6.0, 14.0 and 22.4 s, but a frame-difference scan found no hard cut. They look like continuous handheld pans. The skier is about 8 to 18% of frame height, small to medium. | B: Water skiing (two skis), one continuous handheld phone shot from a pontoon with many pans. The skier is sometimes hidden behind the driver (for example, 5.6-6.3 s and 12-13.5 s) but stays up the whole time. Not wakesurfing. I found no hard cuts in the dense sheets checked (3.2-6.3, 12.8-14.3, 19.2-20.7, 22.4-27.5 s).",
+  "duration_s": 27.53,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-001",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0.3,
+    "t1": 3.1
+   }
+  ],
+  "falls": [
+   {
+    "t": 3.1,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.27,
+    "note": "Arms flail at 3.0 to 3.1 s and the rider falls backward off the wave, hitting the water about 3.5 to 3.6 s. An arm is visible above the whitewater until about 3.9 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Fades in from black between 0.0 and 0.4 s, so the rider is first visible at about 0.3 s, already riding. Rides holding the pink rope. | B: Fades in from black (0-0.3 s). The rider is already riding when the frame becomes visible, so t0 is set to the first visible frame. Wakesurf with the rope held.",
+  "duration_s": 4.37,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-002",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.1
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.1,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.9,
+    "note": "Leans back from 2.0 s, falls backward by 2.2 s and hits the water about 2.4 s. The body is briefly visible lying in the splash at 2.4 s, after which only the handle and spray show."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Camera fixed on the boat's rear corner. The rider holds the rope the whole time. | B: Filmed from the swim platform. The rider holds the rope throughout.",
+  "duration_s": 3,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-003",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.8
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.8,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 2.1,
+    "note": "Rides crouched low, holding the rope. Slides off the wave into the flats at 2.4 to 2.7 s, sinks and falls back at about 2.8 s. In the water by 3.0 s with an arm raised, visible until about 3.9 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Rider crouched or kneeling-low the whole run. The fall is fairly gentle (drops off the wave and sinks), but the flailing arm suggests it was unintended. Labeled a wipeout with medium confidence. | B: A beginner riding very low in a squat on the board for the whole run while holding the rope. I counted the squat as riding. Only the rope and handle are visible after about 4.0 s.",
+  "duration_s": 4.9,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-004",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   4.07
+  ],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.85
+   },
+   {
+    "t0": 4.07,
+    "t1": 6.4
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.83,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": false,
+    "footage_after_s": 1.2,
+    "note": "Shot 1: the rider squats or sits down on the board (about 2.3 to 2.8 s), then tips backward off it at about 2.85 to 2.9 s. After 3.0 s only the overturned board and spray are visible until the cut."
+   },
+   {
+    "t": 6.38,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": false,
+    "footage_after_s": 0.6,
+    "note": "Shot 2: the rope flies loose at about 6.3 s, the rider staggers and goes down at 6.4 to 6.5 s. The head is briefly visible at 6.5 s, then only spray until the clip ends."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Hard cut at about 4.07 s between two different camera angles, both low near the water. The rider in shot 2 may be a different person. Sun glare and spray reduce visibility in both shots. | B: A hard cut at about 4.05 s to a different, closer shot of a rider (possibly a different rider). The rider is small (about 9%) in segment 1 and medium (about 18%) in segment 2. The rope sometimes arcs slack in the air (1.8, 2.2, 5.1, 5.5 s), so the rider may not hold it the whole time. The board style is unclear: it could be wakeboarding.",
+  "duration_s": 7.01,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-005",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 3.2
+   }
+  ],
+  "falls": [
+   {
+    "t": 3.18,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.7,
+    "note": "Leans far back with the board kicked up at 3.2 to 3.4 s and hits the water about 3.5 s. The head and shoulders are visible in the water from 3.6 to 3.8 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: Rides without a rope for most of the run. The rope reappears near the rider from about 2.7 s and may have been grabbed just before the fall. | B: The rider holds the handle (seen in a zoomed crop at 1.0 s), and the rope is visible from 2.7 s. The board stays at the feet during the fall (3.3 s), which could mean bindings and therefore wakeboarding. I labeled it wakesurf with low certainty.",
+  "duration_s": 3.9,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-006",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.25
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.25,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.89,
+    "note": "Leans back at 1.2 s, falls by 1.3 s, body visible in the water at 1.4 s, then hidden by a large splash."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Camera fixed at the boat's corner. The rider holds the rope throughout. | B: Fixed boat-mounted camera, rider on the rope behind the boat.",
+  "duration_s": 2.14,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-007",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   2.45
+  ],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.35
+   },
+   {
+    "t0": 2.45,
+    "t1": 3.65
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.33,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.1,
+    "note": "Shot 1: the board shoots out ahead and the rider falls backward at 1.3 to 1.5 s, hitting the water about 1.7 s. Briefly visible in the splash."
+   },
+   {
+    "t": 3.58,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.22,
+    "note": "Shot 2: the same kind of fall, the board shoots out at 3.6 to 3.7 s and the rider is in the water about 4.0 s, briefly visible."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Hard cut at about 2.45 s. Shot 2 looks like a replay of the same run and fall at normal speed, with nearly identical framing. Counted as a separate segment per the instructions. | B: Hard cut at ~2.45 s to a replay of the same run/fall. The replay looks mildly slowed (about 0.8x), so slow_motion applies only to the second segment.",
+  "duration_s": 4.87,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-008",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.9
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.88,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.74,
+    "note": "Leans back with arms up from 1.8 to 1.9 s, falls backward at 2.0 to 2.1 s and hits the water about 2.2 s. The body is visible in the splash at 2.2 to 2.3 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": false,
+  "notes": "A: The rope trails slack in the water and the rider's hands look free, so the run appears ropeless. | B: Rider holds the rope handle up in one hand.",
+  "duration_s": 2.64,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-009",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.75
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.75,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": false,
+    "footage_after_s": 1.25,
+    "note": "The rider sits back onto the tail at 1.75 to 1.85 s and goes into the water about 1.9 s. Afterwards only the board, rope and spray are visible, with backlighting from the low sun."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Strong backlight from the sun in frame. The rider holds the handle in one hand. | B: Backlit, sun in frame.",
+  "duration_s": 3,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-010",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.05
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.08,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.69,
+    "note": "The board pitches up at the wave lip from 0.6 to 1.0 s, the rider's feet come off at about 1.05 to 1.1 s, then the rider crouches and goes in about 1.3 s. Briefly visible in the water at 1.3 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Backlit by the sun. The handle is visible in the rider's hand at 1.15 to 1.2 s. The board pitching up may be a trick attempt. | B: Backlit silhouette. The camera jolts at 1.4-1.5.",
+  "duration_s": 1.74,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-011",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.1
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.08,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.1,
+    "note": "Lets go of the handle at about 1.0 s, leans back at 1.1 s and falls backward at 1.15 to 1.25 s. The head is visible in the water at about 2.15 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Holds the rope until about 1.0 s. | B: ",
+  "duration_s": 2.2,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-012",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 3.5
+   }
+  ],
+  "falls": [
+   {
+    "t": 3.5,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1,
+    "note": "Backlit silhouette early; camera pans and exposure shifts around 2.0 and 2.4 but it looks continuous. Rider pitches forward around 3.4-3.6 with the board kicking out and goes down into whitewater by 3.9-4.0. Rider briefly visible in the splash at 4.0, then hidden."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Rope-assisted wakesurf, filmed from the boat. Rider shrinks from about 45% to about 25% of frame height as the camera exposure and framing change. | B: Handheld phone camera that pans a lot (framing jumps near 1.2, 2.0 and 2.8 look like fast pans rather than hard cuts). Strong backlight early.",
+  "duration_s": 4.5,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-013",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.5
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.45,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.3,
+    "note": "Rider leans back with one arm up at 1.4 and sits back off the board at 1.5. Splash from 1.7 to 2.2, and the rider is visible in the water at 2.4-2.6."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "small",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Hazy GoPro-style shot from the boat stern, rider small and far back. Rope is held throughout the ride. | B: ",
+  "duration_s": 2.8,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-014",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.8
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.8,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.4,
+    "note": "Leg kicks back and the rider pitches forward around 1.7-1.8, the handle flies off around 2.3, and the body is in the water by 2.4. Legs visible at 2.5, after that only splash and the floating rope."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Same fall as Scene-015, which looks like a slow-motion replay of it. | B: Handheld camera with pans; no hard cuts seen.",
+  "duration_s": 3.2,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-015",
+  "kind": "wakesurf",
+  "slow_motion": true,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.1
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.1,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.7,
+    "note": "Appears to be a roughly 0.5-0.6x replay of the Scene-014 fall: this clip's 0.0 matches 014's 1.2. Leg kicks out around 1.0-1.1, the rider topples from 1.3 to 1.9, and legs are visible at 2.0."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Slow-motion duplicate of Scene-014. I inferred the slow motion by matching poses between the two clips. | B: Looks like the same session as Scene-014, possibly the same fall from another take or angle. The fall onset (0.8-1.2) is ambiguous.",
+  "duration_s": 2.84,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-016",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.8
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.83,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.74,
+    "note": "Young rider crouches forward onto a knee around 1.7-1.8 while still holding the handle, then topples backward 2.2-2.4. Legs are up out of the water at 2.4-2.5."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Rope-held wakesurf, a child or teen rider, close to the boat. | B: Handheld phone, rider faces the camera.",
+  "duration_s": 2.54,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-017",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.5
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.6,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 2.67,
+    "note": "Board separates from the rider around 1.5-1.6 (board visible beside him), he stays upright in the spray until 1.9, then falls back with an arm up 2.0-2.4. Head visible swimming far back at 3.9-4.1."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   3.9
+  ],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Backlit, low sun. Rope handle floats near the camera at the end. | B: Backlit handheld shot with a pan around 2.5; no hard cut. The swimming time of 4.0 is low confidence (a small dark head far behind). The released rope handle shows in the foreground at 4.0.",
+  "duration_s": 4.17,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-018",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.8
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.8,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.14,
+    "note": "Rider drops the handle around 2.3-2.4, surfs without the rope briefly, then leans back with an arm up at 2.7-2.8 and falls backward, sitting on the board at 3.2 and in the water by 3.4. Head and arm visible at 3.5 and 3.9."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Held the rope for most of the ride (0-2.3), then ropeless for about 0.5 s before falling. | B: Evening lake session. Rider holds the handle at chest level early on; the rope stays attached throughout.",
+  "duration_s": 3.94,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-019",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.5
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.5,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.77,
+    "note": "Rider hits the wake spray at 1.3-1.4, drops the handle and twists off the board at 1.5, is airborne and falling at 1.6-1.8, with legs up at 1.9. The board is launched into the air at 2.1-2.7."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Scene-020 shows the same fall, probably a replay or re-cut. | B: The same fall appears in Scene-020, which looks like a replay or duplicate of this shot.",
+  "duration_s": 3.27,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-020",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.5
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.5,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.64,
+    "note": "Same event as Scene-019: handle dropped and the rider twists off at 1.5, falls at 1.6-1.9, with legs up at 2.0. The board flies through the air at 2.2-3.0."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Near-duplicate or replay of Scene-019 at about normal speed, starting slightly later in the run. | B: Near-duplicate of Scene-019 (replay of the same fall). rider_visible_after is marginal: only limbs show in the spray right after impact.",
+  "duration_s": 3.14,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-021",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.6
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.6,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.7,
+    "note": "Rider drops the rope around 1.5-1.6 and surfs ropeless, then crouches at 2.5, leans back and falls backward at 2.6-2.7, and is in the water at 2.8-2.9."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Held the rope for 0-1.5 s, then ropeless until the fall, so 'holding rope' covers only a slight majority of the ride. | B: Holds the handle from 0 to about 1.5 (just over half of the ride), then lets go. The rider shrinks from about 45% to about 15% of frame height as the boat pulls away.",
+  "duration_s": 3.3,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-022",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.05,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.57,
+    "note": "Rider leans back at 1.9-2.0, the board shoots out and the handle flies up at 2.1-2.2, and the rider sits back into the water at 2.3-2.4. Then a large splash, with the rider partly visible around 2.4-2.9."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Rope-held wakesurf, close to the boat. | B: Holding the handle throughout the ride.",
+  "duration_s": 3.57,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-023",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [
+   2.7
+  ],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.3
+   },
+   {
+    "t0": 2.7,
+    "t1": 4.9
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.3,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.4,
+    "note": "Segment 1: rider crouches with arms out at 1.3, falls back at 1.4, and is in the whitewater at 1.5-1.6. Head visible in the water at 2.2-2.6 before the cut."
+   },
+   {
+    "t": 4.95,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.71,
+    "note": "Segment 2 (after the cut at 2.7): rider bends over at 4.4-4.7, the handle comes loose at 4.8, he pitches forward at 4.9-5.1 and is in the water at 5.2. Head visible swimming from 5.7 to the end."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   2.3,
+   5.8
+  ],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: The scene splitter missed a hard cut at 2.7; the two runs look like the same rider with different backgrounds. Each segment ends in a wipeout. | B: Hard cut at about 2.65 (2.6 shows the rider swimming, 2.7 shows a new shot with the rider up). It looks like the same rider in two different runs.",
+  "duration_s": 6.61,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-024",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.5
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.5,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.34,
+    "note": "Rider climbs the wave face, board shoots forward and he falls backward holding the handle (1.5 to 1.7); body in the water by 1.9 and lost in the whitewater. A small dark shape (likely head or arm) appears in the wake around 2.5 to 2.7, low certainty."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Rider height is about 25 to 29% of the frame, on the medium/large boundary. Rope stays in hand until he is in the water. | B: Hazy daytime session, different from the evening clips. The rope is visible from the boat. The rider is about 25-30% of frame height, close to the medium boundary.",
+  "duration_s": 2.84,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-025",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.8
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.85,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 2.44,
+    "note": "Rider turns away from the boat around 2.3 to 2.7, then drops into a crouch and goes down on one knee with the board tipping up (2.8 to 2.9). Chest-deep at 3.0, then a large splash at 3.1 to 3.5 as he goes under the wave. Could be a gentle sink, but the splash and the loose board point to a loss of balance. Board floats free from 3.6; head visible in the water from about 4.4 to the end."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   4.4
+  ],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Camera pans and tilts to follow the rider. Rider shrinks to tiny (head only) once in the water. | B: The fall looks like a failed trick rather than a deliberate sink, but the sinking motion is gentle, so the type could arguably be step_off_or_sink.",
+  "duration_s": 5.24,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-026",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 3.4
+   }
+  ],
+  "falls": [
+   {
+    "t": 3.4,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.24,
+    "note": "Rider turns around (spin attempt) at 2.8 to 3.2, loses balance with arms flung out and rope released around 3.3 to 3.4, falls backward into the water at 3.6 to 3.8. Body visible lying in the water at 3.8 and a hand at 3.9 to 4.0, then hidden by whitewater."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Handle and rope trail in the wake after the fall. | B: Holds the handle until the fall.",
+  "duration_s": 4.64,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-027",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.4
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.4,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.8,
+    "note": "Rider carves up the face, leans back with arms flailing at 1.4 to 1.6 and drops into the wave around 1.7 (splash 1.8 to 2.0). A small dark head is visible in the wake around 2.8 to 3.2."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   2.8
+  ],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Boat stern visible at the bottom of frame. Rider is about 27 to 31% of frame height, near the medium/large boundary. Swimming time is uncertain because the head is tiny. | B: Hazy session. The boat's rear deck and seat are visible at the bottom of the frame. The rider is about 27-31% of frame height, close to the medium boundary.",
+  "duration_s": 3.2,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-028",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 6.2
+   }
+  ],
+  "falls": [
+   {
+    "t": 6.18,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 1.47,
+    "note": "Board nose lifts and wobbles at 5.6 to 5.9. Rider is thrown off balance around 6.1 to 6.2, with spray at 6.3 to 6.5 as he falls toward the left edge of frame, and is in the water by 6.8. Head visible in the whitewater at 7.4 to 7.6, and the handle floats free."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   7.4
+  ],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Long, clean ride that fills a large part of the frame. Background moves as the boat turns; no hard cuts. | B: Long continuous ride with the camera panning and zooming. The jump at 5.5-5.6 is a zoom or camera move, not a cut (checked in grabs at 5.47, 5.53 and 5.6).",
+  "duration_s": 7.67,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-029",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 1.6
+   }
+  ],
+  "falls": [
+   {
+    "t": 1.63,
+    "confidence": "high",
+    "type": "wipeout",
+    "rider_visible_after": false,
+    "footage_after_s": 1.54,
+    "note": "Rider over-rotates and her feet come off the board at 1.6 to 1.7, she drops the rope, the board separates at 1.8 and she falls forward into the water at 2.0 to 2.1. After the splash she is hidden by whitewater for the rest of the clip; nothing clearly identifiable as the rider is seen."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Rope handle visible floating after the fall. | B: Evening session. The handle floats free after the fall.",
+  "duration_s": 3.14,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-030",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 0.1
+   }
+  ],
+  "falls": [
+   {
+    "t": 0.05,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 2.04,
+    "note": "Clip opens mid-fall: the rider is already leaning far back with the board kicking out at 0.0 to 0.2, hits the water at 0.3 to 0.5, and the onset was probably just before the clip starts. Head visible in the water from about 1.0 to 2.0 while the handle floats nearer the boat."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   1
+  ],
+  "rider_size": "medium",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: Very short clip: only the end of the ride is visible, so the 0 to 0.1 riding interval is nominal. Rider is about 30% of the frame while upright, but only a tiny head for most of the clip. | B: Phone footage from the boat at normal speed. Rider fills about 35% of frame height before the fall; afterwards only a tiny head is visible in the wake.",
+  "duration_s": 2.04,
+  "agreement": "both annotators agreed"
+ },
+ {
+  "clip_id": "m1tMNU1tzPA-Scene-031",
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat",
+  "cuts": [],
+  "riding": [
+   {
+    "t0": 0,
+    "t1": 2.2
+   }
+  ],
+  "falls": [
+   {
+    "t": 2.2,
+    "confidence": "medium",
+    "type": "wipeout",
+    "rider_visible_after": true,
+    "footage_after_s": 0.9,
+    "note": "Board digs into the whitewater at 1.7 to 2.0, with spray and the board partly submerged. Rider throws an arm back at 2.2 to 2.3 and crumples into the water at 2.5 to 2.7, still holding the rope. Visible in the water at 2.7 to 2.8 before the shot fades to black."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "rider_size": "large",
+  "other_people_in_frame": false,
+  "holding_rope": true,
+  "notes": "A: The shot fades to black from about 2.8, fully black by 3.1 to 3.4. This is a fade, not a hard cut. Onset could be read as early as 1.7, when the board catches. | B: The fade to black at the end (2.8 to 3.1 s) is a transition, not a hard cut. The swimming time is approximate because the rider is barely settled before the fade.",
+  "duration_s": 3.44,
+  "agreement": "both annotators agreed"
+ }
+]

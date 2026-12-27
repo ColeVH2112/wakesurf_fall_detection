@@ -1,0 +1,1592 @@
+[
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b00",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 1177,
+  "f1": 1694,
+  "fps": 15.0,
+  "duration_s": 34.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    9.53,
+    34.46
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   9.53
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 34.46,
+    "ride": 1,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    9.53,
+    21.13
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 9.53,
+    "start_kind": "deep_water_start_seen",
+    "end": 34.46,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 0 of the window, file time 78.47-112.93 s (the program cuts to other cameras before and after). 1 ride(s), 0.42 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b01",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 1935,
+  "f1": 2309,
+  "fps": 15.0,
+  "duration_s": 24.93,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 1 of the window, file time 129.0-153.93 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b02",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 3508,
+  "f1": 3801,
+  "fps": 15.0,
+  "duration_s": 19.53,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    19.53
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 19.53,
+    "ride": 2,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    0.0,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 2,
+    "start": 0.0,
+    "start_kind": "unclear",
+    "end": 19.53,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 2 of the window, file time 233.87-253.4 s (the program cuts to other cameras before and after). 1 ride(s), 0.33 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b03",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 4105,
+  "f1": 4752,
+  "fps": 15.0,
+  "duration_s": 43.13,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 3 of the window, file time 273.67-316.8 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b04",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 6371,
+  "f1": 7718,
+  "fps": 15.0,
+  "duration_s": 89.8,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    0.4
+   ]
+  ],
+  "falls": [
+   {
+    "t": 0.4,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 89.4,
+    "pre_ride_s": 0.4,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 9.37,
+    "end_type": "deliberate_drop",
+    "ride": 3,
+    "note": "every frame (blind relabel 425.40): standing with the handle 424.67-425.07, handle lowered 425.13-425.33, water at the shorts 425.40, waist 425.47 Label fix after review: moved to 425.13, where torso- and head-aligned crops show the whitewater already climbing his legs (see changes)."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    0.67
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 3,
+    "start": 0.0,
+    "start_kind": "unclear",
+    "end": 0.4,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 4 of the window, file time 424.73-514.53 s (the program cuts to other cameras before and after). 1 ride(s), 0.01 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b05",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 9744,
+  "f1": 10331,
+  "fps": 15.0,
+  "duration_s": 39.13,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 5 of the window, file time 649.6-688.73 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b06",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 11296,
+  "f1": 11496,
+  "fps": 15.0,
+  "duration_s": 13.33,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    4.53
+   ]
+  ],
+  "falls": [
+   {
+    "t": 4.53,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 8.8,
+    "pre_ride_s": 4.53,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 8.8,
+    "end_type": "deliberate_drop",
+    "ride": 4,
+    "note": "every frame: behind the wave, which hides his lower legs; knees under about 757.53-757.60, thighs 757.67, waist 758.00 (kept, +-0.2 s)"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    0.13
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 4,
+    "start": 0.0,
+    "start_kind": "unclear",
+    "end": 4.53,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 6 of the window, file time 753.07-766.4 s (the program cuts to other cameras before and after). 1 ride(s), 0.08 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b07",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 13551,
+  "f1": 14207,
+  "fps": 15.0,
+  "duration_s": 43.73,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    8.6
+   ]
+  ],
+  "falls": [
+   {
+    "t": 8.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 35.13,
+    "pre_ride_s": 8.6,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.9,
+    "end_type": "wipeout",
+    "ride": 5,
+    "note": "0.1 s sheet: airborne trick 911.60-911.87, landing with the board gone from under him 912.00, shin-deep 912.07, waist 912.20; his head is in the wake to about 915.6 on 0.4 s crops"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 5,
+    "start": 0.0,
+    "start_kind": "unclear",
+    "end": 8.6,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 7 of the window, file time 903.4-947.13 s (the program cuts to other cameras before and after). 1 ride(s), 0.14 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b22",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 15566,
+  "f1": 16863,
+  "fps": 15.0,
+  "duration_s": 86.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    72.6,
+    86.47
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   72.6
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 86.47,
+    "ride": 6,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    72.6,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 6,
+    "start": 72.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 86.47,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 22 of the window, file time 1037.73-1124.2 s (the program cuts to other cameras before and after). 1 ride(s), 0.23 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b23",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 17325,
+  "f1": 18309,
+  "fps": 15.0,
+  "duration_s": 65.6,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    52.87,
+    65.6
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   52.87
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 65.6,
+    "ride": 7,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    52.87,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 7,
+    "start": 52.87,
+    "start_kind": "deep_water_start_seen",
+    "end": 65.6,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 23 of the window, file time 1155.0-1220.6 s (the program cuts to other cameras before and after). 1 ride(s), 0.21 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b24",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 18616,
+  "f1": 18861,
+  "fps": 15.0,
+  "duration_s": 16.33,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 24 of the window, file time 1241.07-1257.4 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b25",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 19546,
+  "f1": 21539,
+  "fps": 15.0,
+  "duration_s": 132.87,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    10.83,
+    20.83
+   ],
+   [
+    91.73,
+    94.63
+   ]
+  ],
+  "falls": [
+   {
+    "t": 20.83,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 112.04,
+    "pre_ride_s": 10.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2,
+    "end_type": "wipeout",
+    "ride": 8,
+    "note": "0.1 s sheet: riding 1323.80, bent and leaning 1323.87, macroblocked tumble 1324.00-1324.27, waist-deep 1324.40"
+   },
+   {
+    "t": 94.63,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 38.24,
+    "pre_ride_s": 2.9,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.5,
+    "end_type": "wipeout",
+    "ride": 9,
+    "note": "0.1 s sheet: deep crouch with a hand in the water 1397.33-1397.60, pitching forward 1397.73-1397.87, legs in the air 1398.00"
+   }
+  ],
+  "starts": [
+   10.83,
+   91.73
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    10.83,
+    null
+   ],
+   [
+    91.73,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 8,
+    "start": 10.83,
+    "start_kind": "deep_water_start_seen",
+    "end": 20.83,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 9,
+    "start": 91.73,
+    "start_kind": "deep_water_start_seen",
+    "end": 94.63,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 25 of the window, file time 1303.07-1435.93 s (the program cuts to other cameras before and after). 2 ride(s), 0.21 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b26",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 23066,
+  "f1": 25638,
+  "fps": 15.0,
+  "duration_s": 171.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    46.77,
+    99.6
+   ],
+   [
+    168.07,
+    171.47
+   ]
+  ],
+  "falls": [
+   {
+    "t": 99.6,
+    "type": "drop",
+    "confidence": "low",
+    "post_s": 71.87,
+    "pre_ride_s": 52.83,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.4,
+    "end_type": "unclear_fall",
+    "ride": 10,
+    "note": "0.1 s sheet: held frame to 1637.13 shows him crouched riding; the picture jumps at 1637.33 (macroblocked, no upright rider); wake empty from 1637.93"
+   }
+  ],
+  "starts": [
+   46.77,
+   168.07
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [
+   [
+    69.2,
+    70.93
+   ],
+   [
+    75.6,
+    76.93
+   ],
+   [
+    86.87,
+    99.4
+   ]
+  ],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 171.47,
+    "ride": 11,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    46.77,
+    68.87
+   ],
+   [
+    168.07,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 10,
+    "start": 46.77,
+    "start_kind": "deep_water_start_seen",
+    "end": 99.6,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 11,
+    "start": 168.07,
+    "start_kind": "deep_water_start_seen",
+    "end": 171.47,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 26 of the window, file time 1537.73-1709.2 s (the program cuts to other cameras before and after). 2 ride(s), 0.94 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b27",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 27599,
+  "f1": 29286,
+  "fps": 15.0,
+  "duration_s": 112.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    5.4
+   ],
+   [
+    76.37,
+    104.14
+   ]
+  ],
+  "falls": [
+   {
+    "t": 5.4,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 107.07,
+    "pre_ride_s": 5.4,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.8,
+    "end_type": "wipeout",
+    "ride": 12,
+    "note": "0.1 s sheet: standing taller 1845.13-1845.20, board sliding out to the left 1845.33-1845.40, board alone 1845.60"
+   },
+   {
+    "t": 104.14,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 8.33,
+    "pre_ride_s": 27.77,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.33,
+    "end_type": "deliberate_drop",
+    "ride": 13,
+    "note": "0.1 s sheet: standing on flat water 1943.87-1944.00, legs shorter 1944.13, knees 1944.27, waist 1944.53 (blind relabel 1944.07; kept, 0.17 s) Label fix after review: moved to 1944.07 (see changes)."
+   }
+  ],
+  "starts": [
+   76.37
+  ],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ],
+   [
+    76.37,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 12,
+    "start": 0.0,
+    "start_kind": "unclear",
+    "end": 5.4,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 13,
+    "start": 76.37,
+    "start_kind": "deep_water_start_seen",
+    "end": 104.14,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 27 of the window, file time 1839.93-1952.4 s (the program cuts to other cameras before and after). 2 ride(s), 0.55 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b28",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 29584,
+  "f1": 29831,
+  "fps": 15.0,
+  "duration_s": 16.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 28 of the window, file time 1972.27-1988.73 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b29",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 31056,
+  "f1": 32053,
+  "fps": 15.0,
+  "duration_s": 66.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    40.7,
+    66.47
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   40.7
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 66.47,
+    "ride": 14,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    40.7,
+    54.5
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 14,
+    "start": 40.7,
+    "start_kind": "deep_water_start_seen",
+    "end": 66.47,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 29 of the window, file time 2070.4-2136.87 s (the program cuts to other cameras before and after). 1 ride(s), 0.43 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b30",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 32432,
+  "f1": 32593,
+  "fps": 15.0,
+  "duration_s": 10.73,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 30 of the window, file time 2162.13-2172.87 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b31",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 32985,
+  "f1": 33590,
+  "fps": 15.0,
+  "duration_s": 40.33,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    18.8,
+    35.67
+   ]
+  ],
+  "falls": [
+   {
+    "t": 35.67,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 4.66,
+    "pre_ride_s": 16.87,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1,
+    "end_type": "unclear_fall",
+    "ride": 15,
+    "note": "0.1 s sheet: held frame 2232.73-2234.60 shows him crouched riding; the first live frame 2234.67 shows him down in the whitewater"
+   }
+  ],
+  "starts": [
+   18.8
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [
+   [
+    23.8,
+    25.67
+   ],
+   [
+    28.0,
+    29.67
+   ],
+   [
+    33.73,
+    35.67
+   ]
+  ],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    18.8,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 15,
+    "start": 18.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 35.67,
+    "end_type": "unclear_fall"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 31 of the window, file time 2199.0-2239.33 s (the program cuts to other cameras before and after). 1 ride(s), 0.28 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b32",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 33641,
+  "f1": 34645,
+  "fps": 15.0,
+  "duration_s": 66.93,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 32 of the window, file time 2242.73-2309.67 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "vIOAf5-dbwQ_9000_b33",
+  "clip_id": "vIOAf5-dbwQ_9000",
+  "source": "cwsa-stream-vIOAf5-dbwQ",
+  "path": "data/raw/cwsa_streams/vIOAf5-dbwQ_9000.mp4",
+  "f0": 34788,
+  "f1": 35038,
+  "fps": 15.0,
+  "duration_s": 16.67,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 1, the same event, boat and transom camera as ELolgpfpTAw_180), overcast. A produced broadcast, not one continuous camera: the fixed wide-angle transom camera (swim platform across the bottom, looking aft, 1280x720) is on screen 1120.5 s of 2400 s in 34 spans, cut with a drone or chase camera, full-screen studio commentators (1745.5-1785.0 and 2376.9-2400.0) and a sponsor promo (1436.0-1537.7); 73 hard cuts, and 1014.1-1037.7 flips between transom and drone every 1 to 20 frames. non_boat lists the other 1279.5 s. Rides are labeled only on the boat camera: a cut away while the rider is still up ends the ride as left_frame at the last boat-camera frame (7 rides), a ride already under way when the program cuts back starts as unclear at the first boat-camera frame (6 rides), and same_shot_after_s runs to the next cut. Falls seen only on the drone are not labeled (about 19-20, 115.3, 269.6-270.0, 648.9-649.1, 1143.7, 1226-1238, 1730-1732, 2158.2-2158.6 and 2356-2358); at 649.53 the boat camera comes back 0.4-0.6 s after one of them with the fallen rider's head in view. Broadcast overlays on the boat camera: a commentator picture-in-picture at x1012-1267 y8-151 (969 s on screen, 409.1 s of it on the boat camera) and a rider-name lower third at x50-572 y573-670 (1397 s, 558.9 s on the boat camera); neither hides a labeled ride end. Stream freezes of 1 s or more (mean abs difference < 1.0 on 160x90 gray for 15+ frames): 44 (107.6 s), 20 of them on the boat camera (63.2 s, longest 14.93 s at 1421.0-1435.9); not_visible inside a ride lists them (rides 10 and 15, whose falls are hidden in a freeze).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    16.67
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 16.67,
+    "ride": 16,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    0.0,
+    13.5
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 16,
+    "start": 0.0,
+    "start_kind": "unclear",
+    "end": 16.67,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 51 edit(s) in the window",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 1, stream time 9000-11400 s. Boat-camera stretch 33 of the window, file time 2319.2-2335.87 s (the program cuts to other cameras before and after). 1 ride(s), 0.28 riding minutes.",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ },
+ {
+  "seg_id": "R47XgXu6dK8_15480",
+  "clip_id": "R47XgXu6dK8_15480",
+  "source": "cwsa-stream-R47XgXu6dK8",
+  "path": "data/raw/cwsa_streams/R47XgXu6dK8_15480.mp4",
+  "f0": 0,
+  "f1": 36000,
+  "fps": 15.0,
+  "duration_s": 2400.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Sava River, Obrenovac, Serbia; 2026 CWSA European Championship Day 1, the same stream, camera and venue as R47XgXu6dK8_2280, 10380 s later), overcast. One phone or action camera at the stern of the tow boat looking aft over the swim platform; it swings with the boat in turns, and crew, riders on the platform and the tow rope often fill the foreground. 1278x720. No cuts, graphics, overlays or black frames. Stream freezes of 1 s or more (same scan): 2, 5.9 s in total (875.13-876.33 and 2380.73-2385.47, longest 4.73 s), both outside rides, so no ride has a not_visible interval; held frames shorter than 1 s follow the ride 14 fall (2187.3-2193.7). Riders wear numbered bibs (rides 1-3 bib 01, 4-6 bib 43, 7-10 bib 36, 11-14 bib 33; 01 and the bib on rides 3-5 read loosely) and there are no lower thirds.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    43.6
+   ],
+   [
+    179.33,
+    221.5
+   ],
+   [
+    347.6,
+    403.0
+   ],
+   [
+    508.07,
+    568.87
+   ],
+   [
+    720.27,
+    761.5
+   ],
+   [
+    817.33,
+    835.0
+   ],
+   [
+    1127.4,
+    1177.13
+   ],
+   [
+    1232.0,
+    1260.6
+   ],
+   [
+    1303.6,
+    1356.87
+   ],
+   [
+    1413.8,
+    1461.67
+   ],
+   [
+    1860.53,
+    1890.33
+   ],
+   [
+    1954.8,
+    1994.53
+   ],
+   [
+    2053.8,
+    2103.87
+   ],
+   [
+    2159.53,
+    2186.13
+   ]
+  ],
+  "falls": [
+   {
+    "t": 43.6,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 2356.4,
+    "pre_ride_s": 43.6,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.5,
+    "end_type": "deliberate_drop",
+    "ride": 1,
+    "note": "0.1 s sheet: board under the feet 43.33-43.47, feet into the foam 43.60, knees 44.13 (blind relabel 43.67)"
+   },
+   {
+    "t": 221.5,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 2178.5,
+    "pre_ride_s": 42.17,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.9,
+    "end_type": "unclear_fall",
+    "ride": 2,
+    "note": "0.1 s sheet: legs into the whitewater 221.33-221.47, knees 221.60, twisting sink 221.73-221.87"
+   },
+   {
+    "t": 403.0,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1997.0,
+    "pre_ride_s": 55.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.6,
+    "end_type": "deliberate_drop",
+    "ride": 3,
+    "note": "0.1 s sheet: board under the feet 402.80, feet into the foam 402.93-403.00, shins 403.07-403.20 (blind relabel 403.07)"
+   },
+   {
+    "t": 568.87,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1831.13,
+    "pre_ride_s": 60.8,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 12.8,
+    "end_type": "wipeout",
+    "ride": 4,
+    "note": "0.1 s sheet: crouched with the board tilting 568.67, board kicking out 568.80-568.87, in the water 569.00"
+   },
+   {
+    "t": 761.5,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1638.5,
+    "pre_ride_s": 41.23,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 7.4,
+    "end_type": "unclear_fall",
+    "ride": 5,
+    "note": "0.1 s sheet: board under the feet 761.07, arms out 761.33-761.40, feet into the whitewater 761.47, shins 761.60-761.67, waist 761.87 (blind relabel 761.73 from a crop that hid the feet; kept)"
+   },
+   {
+    "t": 835.0,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 1565.0,
+    "pre_ride_s": 17.67,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 8.5,
+    "end_type": "wipeout",
+    "ride": 6,
+    "note": "every frame: board under the feet to 834.87, board hidden and feet in the foam 834.93, legs in the foam to mid-shin 835.00, thighs 835.33, topple 835.47-835.73 (moved from 835.2)"
+   },
+   {
+    "t": 1177.13,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1222.87,
+    "pre_ride_s": 49.73,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.4,
+    "end_type": "wipeout",
+    "ride": 7,
+    "note": "0.1 s sheet: arms out, leaning back 1176.80-1177.07, falling backward 1177.20, in the water 1177.53"
+   },
+   {
+    "t": 1260.6,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 1139.4,
+    "pre_ride_s": 28.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.9,
+    "end_type": "deliberate_drop",
+    "ride": 8,
+    "note": "0.1 s sheet: board under the feet 1260.40-1260.53, feet into the foam 1260.60, knees bending 1260.67-1260.80, waist 1261.13 (blind relabel 1260.53)"
+   },
+   {
+    "t": 1356.87,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1043.13,
+    "pre_ride_s": 53.27,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 9.9,
+    "end_type": "wipeout",
+    "ride": 9,
+    "note": "blind relabel 1356.87 (board gone from under her feet)"
+   },
+   {
+    "t": 1461.67,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 938.33,
+    "pre_ride_s": 47.87,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.3,
+    "end_type": "deliberate_drop",
+    "ride": 10,
+    "note": "0.1 s sheet: legs full length 1461.40-1461.47, shorter 1461.60, knees 1461.67, sitting 1461.87 (blind relabel 1461.53; kept, 0.14 s)"
+   },
+   {
+    "t": 1890.33,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 509.67,
+    "pre_ride_s": 29.8,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 7.7,
+    "end_type": "deliberate_drop",
+    "ride": 11,
+    "note": "0.1 s sheet: hands at the face, legs visible 1889.73-1890.20, knees 1890.33, thighs 1890.40-1890.53, waist 1890.60"
+   },
+   {
+    "t": 1994.53,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 405.47,
+    "pre_ride_s": 39.73,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 11.1,
+    "end_type": "deliberate_drop",
+    "ride": 12,
+    "note": "every frame: board under the feet 1994.13-1994.20, feet in the foam 1994.27-1994.47, shins and knees bending 1994.53, waist 1994.67"
+   },
+   {
+    "t": 2103.87,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 296.13,
+    "pre_ride_s": 50.07,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 9.9,
+    "end_type": "wipeout",
+    "ride": 13,
+    "note": "0.1 s sheet: airborne trick 2103.60-2103.67, landing knees up 2103.80-2103.87, sitting in the air 2104.00, in the water 2104.07"
+   },
+   {
+    "t": 2186.13,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 213.87,
+    "pre_ride_s": 26.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 13.5,
+    "end_type": "wipeout",
+    "ride": 14,
+    "note": "0.1 s sheet: trick with the board under him 2185.80-2186.00, board tilting away 2186.13, airborne without the board 2186.20"
+   }
+  ],
+  "starts": [
+   179.33,
+   347.6,
+   508.07,
+   720.27,
+   817.33,
+   1127.4,
+   1303.6,
+   1860.53,
+   1954.8,
+   2053.8,
+   2159.53
+  ],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ],
+   [
+    179.33,
+    198.6
+   ],
+   [
+    347.6,
+    355.87
+   ],
+   [
+    508.07,
+    516.13
+   ],
+   [
+    720.27,
+    731.1
+   ],
+   [
+    817.33,
+    820.93
+   ],
+   [
+    1127.4,
+    1137.5
+   ],
+   [
+    1232.0,
+    1237.4
+   ],
+   [
+    1303.6,
+    1310.6
+   ],
+   [
+    1413.8,
+    1422.3
+   ],
+   [
+    1860.53,
+    1873.6
+   ],
+   [
+    1954.8,
+    1961.4
+   ],
+   [
+    2053.8,
+    2060.3
+   ],
+   [
+    2159.53,
+    2165.7
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 0.0,
+    "start_kind": "already_riding_at_chunk_start",
+    "end": 43.6,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 2,
+    "start": 179.33,
+    "start_kind": "deep_water_start_seen",
+    "end": 221.5,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 3,
+    "start": 347.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 403.0,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 4,
+    "start": 508.07,
+    "start_kind": "deep_water_start_seen",
+    "end": 568.87,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 5,
+    "start": 720.27,
+    "start_kind": "deep_water_start_seen",
+    "end": 761.5,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 6,
+    "start": 817.33,
+    "start_kind": "deep_water_start_seen",
+    "end": 835.0,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 7,
+    "start": 1127.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 1177.13,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 8,
+    "start": 1232.0,
+    "start_kind": "unclear",
+    "end": 1260.6,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 9,
+    "start": 1303.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 1356.87,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 10,
+    "start": 1413.8,
+    "start_kind": "unclear",
+    "end": 1461.67,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 11,
+    "start": 1860.53,
+    "start_kind": "deep_water_start_seen",
+    "end": 1890.33,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 12,
+    "start": 1954.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 1994.53,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 13,
+    "start": 2053.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 2103.87,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 14,
+    "start": 2159.53,
+    "start_kind": "deep_water_start_seen",
+    "end": 2186.13,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent: every ride end on 0.1 s sheets, every visible deep-water start on 0.2 s sheets, cache cross-check; 6 edit(s)",
+  "note": "2026 CWSA European Championship - Day 1, stream time 15480-17880 s. 14 rides, 9.78 riding minutes; 0 ride end(s) out of view (left_frame).",
+  "dataset": "streamsdev4",
+  "role": "dev4"
+ }
+]

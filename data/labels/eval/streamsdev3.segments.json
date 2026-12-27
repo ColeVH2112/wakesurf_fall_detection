@@ -1,0 +1,922 @@
+[
+ {
+  "seg_id": "R47XgXu6dK8_2280",
+  "clip_id": "R47XgXu6dK8_2280",
+  "source": "cwsa-stream-R47XgXu6dK8",
+  "path": "data/raw/cwsa_streams/R47XgXu6dK8_2280.mp4",
+  "f0": 0,
+  "f1": 36000,
+  "fps": 15.0,
+  "duration_s": 2400.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Sava River, Obrenovac, Serbia; 2026 CWSA European Championship Day 1), overcast. One phone or action camera on the tow boat, low near the swim platform, looking aft; it pans, follows the rider and is sometimes moved by hand. Crew and waiting riders on the platform often fill the foreground and the rope often crosses the lens. 1278x720. No cuts, graphics, overlays or black frames. The live uplink stalls: the picture freezes and the next new frame skips ahead, so file time is not real time around a stall. 39 freezes of 1 s or more, 82.7 s in total, longest 6.8 s at 30.0-36.8 (frame-difference scan, mean abs difference < 1.0 on 160x90 gray for 15+ frames). The first minute is the worst (11.1-41.1 s is nearly a slideshow). not_visible inside a ride here lists those freezes (the rider is in the held frame, but the live view is missing); a fall or a rise can also fall inside a single-frame skip (rides 1 and 2).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    46.6
+   ],
+   [
+    74.6,
+    88.67
+   ],
+   [
+    209.2,
+    235.6
+   ],
+   [
+    295.3,
+    313.4
+   ],
+   [
+    906.3,
+    962.4
+   ],
+   [
+    1029.9,
+    1041.53
+   ],
+   [
+    1168.9,
+    1226.1
+   ],
+   [
+    1289.9,
+    1314.9
+   ],
+   [
+    1674.5,
+    1701.9
+   ],
+   [
+    1767.4,
+    1786.9
+   ],
+   [
+    1959.6,
+    2003.7
+   ],
+   [
+    2069.4,
+    2092.8
+   ],
+   [
+    2297.3,
+    2360.5
+   ]
+  ],
+  "falls": [
+   {
+    "t": 46.6,
+    "type": "drop",
+    "confidence": "low",
+    "post_s": 2353.4,
+    "pre_ride_s": 46.6,
+    "starts_riding": true,
+    "rider_visible_after": false,
+    "rider_visible_after_s": null,
+    "end_type": "unclear_fall",
+    "ride": 1,
+    "note": "0.1 s sheet and full frames: riding mid-frame at 46.53, stream skip, and at 46.60 the same wave is in view with no rider on it; the boat is turning by 48.53 and a rider in the same top restarts at 74.6. A fall inside the skip, timed at the first frame without her"
+   },
+   {
+    "t": 88.67,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 2311.33,
+    "pre_ride_s": 14.07,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.7,
+    "end_type": "wipeout",
+    "ride": 2,
+    "note": "0.1 s sheet: upright at 88.60, stream skip to 88.67 shows the board fin-up and no rider (fall inside the skip)"
+   },
+   {
+    "t": 235.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2164.4,
+    "pre_ride_s": 26.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.9,
+    "end_type": "wipeout",
+    "ride": 3,
+    "note": "crouching low 235.47, toppling 235.60-235.73"
+   },
+   {
+    "t": 313.4,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 2086.6,
+    "pre_ride_s": 18.1,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.6,
+    "end_type": "deliberate_drop",
+    "ride": 4,
+    "note": "every frame: upright 313.27, sink starts 313.33-313.40, upper body only 313.60"
+   },
+   {
+    "t": 962.4,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 1437.6,
+    "pre_ride_s": 56.1,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.4,
+    "end_type": "unclear_fall",
+    "ride": 5,
+    "note": "every frame: arms flailing 961.87-962.20, upright 962.27-962.40, legs into the spray 962.47 (kept, 0.07 s)"
+   },
+   {
+    "t": 1041.53,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1358.47,
+    "pre_ride_s": 11.63,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.5,
+    "end_type": "wipeout",
+    "ride": 6,
+    "note": "upright 1041.40, falling back 1041.53, body down 1041.60 (blind relabel 1041.47)"
+   },
+   {
+    "t": 1226.1,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1173.9,
+    "pre_ride_s": 57.2,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.1,
+    "end_type": "wipeout",
+    "ride": 7,
+    "note": "board slides out 1226.13, underside up 1226.20"
+   },
+   {
+    "t": 1314.9,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1085.1,
+    "pre_ride_s": 25.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 7.5,
+    "end_type": "unclear_fall",
+    "ride": 8,
+    "note": "every frame: board under and shins in the water from 1314.93, upright sink to 1315.47, bends and flops forward 1315.53-1315.87 (blind relabel 1315.80 timed the forward flop; kept the sink start)"
+   },
+   {
+    "t": 1701.9,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 698.1,
+    "pre_ride_s": 27.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 7.1,
+    "end_type": "wipeout",
+    "ride": 9,
+    "note": "crouched 1701.87, pitching forward 1702.00"
+   },
+   {
+    "t": 1786.9,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 613.1,
+    "pre_ride_s": 19.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 10.1,
+    "end_type": "wipeout",
+    "ride": 10,
+    "note": "leaning back 1786.80, falling backward 1786.93, board out 1787.13"
+   },
+   {
+    "t": 2003.7,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 396.3,
+    "pre_ride_s": 44.1,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.3,
+    "end_type": "unclear_fall",
+    "ride": 11,
+    "note": "held frame 2002.07-2003.20; sinking 2003.73-2003.80, shoulders only 2003.87 (blind relabel 2003.80)"
+   },
+   {
+    "t": 2092.8,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 307.2,
+    "pre_ride_s": 23.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.1,
+    "end_type": "unclear_fall",
+    "ride": 12,
+    "note": "every frame: upright on the board to 2092.73, feet into the spray 2092.80, shins 2092.87, waist 2093.60"
+   },
+   {
+    "t": 2360.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 39.5,
+    "pre_ride_s": 63.2,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 7.5,
+    "end_type": "wipeout",
+    "ride": 13,
+    "note": "tilting 2360.40, dropping 2360.53, shoulders only 2360.73"
+   }
+  ],
+  "starts": [
+   74.6,
+   209.2,
+   295.3,
+   906.3,
+   1029.9,
+   1168.9,
+   1289.9,
+   1674.5,
+   1767.4,
+   1959.6,
+   2069.4,
+   2297.3
+  ],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [
+   [
+    5.27,
+    6.53
+   ],
+   [
+    11.07,
+    19.47
+   ],
+   [
+    20.87,
+    22.2
+   ],
+   [
+    24.4,
+    36.8
+   ],
+   [
+    37.13,
+    41.07
+   ],
+   [
+    43.73,
+    45.0
+   ],
+   [
+    85.0,
+    86.47
+   ],
+   [
+    1031.2,
+    1035.0
+   ],
+   [
+    2002.07,
+    2003.2
+   ]
+  ],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ],
+   [
+    74.6,
+    83.3
+   ],
+   [
+    209.2,
+    218.9
+   ],
+   [
+    295.3,
+    303.0
+   ],
+   [
+    906.3,
+    920.7
+   ],
+   [
+    1029.9,
+    1036.1
+   ],
+   [
+    1168.9,
+    1192.3
+   ],
+   [
+    1289.9,
+    1294.3
+   ],
+   [
+    1674.5,
+    1684.8
+   ],
+   [
+    1767.4,
+    1773.3
+   ],
+   [
+    1959.6,
+    1985.2
+   ],
+   [
+    2069.4,
+    2078.3
+   ],
+   [
+    2297.3,
+    2305.5
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 0.0,
+    "start_kind": "already_riding_at_chunk_start",
+    "end": 46.6,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 2,
+    "start": 74.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 88.67,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 3,
+    "start": 209.2,
+    "start_kind": "deep_water_start_seen",
+    "end": 235.6,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 4,
+    "start": 295.3,
+    "start_kind": "deep_water_start_seen",
+    "end": 313.4,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 5,
+    "start": 906.3,
+    "start_kind": "deep_water_start_seen",
+    "end": 962.4,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 6,
+    "start": 1029.9,
+    "start_kind": "deep_water_start_seen",
+    "end": 1041.53,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 7,
+    "start": 1168.9,
+    "start_kind": "deep_water_start_seen",
+    "end": 1226.1,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 8,
+    "start": 1289.9,
+    "start_kind": "deep_water_start_seen",
+    "end": 1314.9,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 9,
+    "start": 1674.5,
+    "start_kind": "deep_water_start_seen",
+    "end": 1701.9,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 10,
+    "start": 1767.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 1786.9,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 11,
+    "start": 1959.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 2003.7,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 12,
+    "start": 2069.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 2092.8,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 13,
+    "start": 2297.3,
+    "start_kind": "deep_water_start_seen",
+    "end": 2360.5,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent: every ride end on 0.1 s sheets, every visible deep-water start on 0.2 s sheets, cache cross-check; 27 edit(s)",
+  "note": "2026 CWSA European Championship - Day 1, stream time 2280-4680 s. 13 rides, 7.21 riding minutes; 0 ride end(s) out of view (left_frame).",
+  "dataset": "streamsdev3",
+  "role": "dev3"
+ },
+ {
+  "seg_id": "ELolgpfpTAw_180",
+  "clip_id": "ELolgpfpTAw_180",
+  "source": "cwsa-stream-ELolgpfpTAw",
+  "path": "data/raw/cwsa_streams/ELolgpfpTAw_180.mp4",
+  "f0": 0,
+  "f1": 36000,
+  "fps": 15.0,
+  "duration_s": 2400.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Big Sandy Lake, McGregor, Minnesota; 2026 CWSA North American Championship Part 2), overcast. Fixed wide-angle camera low at the transom, swim platform across the bottom of the frame, looking aft; riders surf both waves in the upper half of the frame. 1280x720. No cuts or black frames. Broadcast overlays sit on top of the boat camera: a commentator picture-in-picture at the top right (x1012-1267, y8-151, on screen about 1159 s) and a rider-name lower third at the bottom left (x50-572, y573-670, about 1083 s); no labeled ride end is hidden by either. Stream freezes: 45 of 1 s or more, 71.4 s in total, longest 1.9 s (same scan as the other test window); not_visible inside a ride lists them.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    162.8,
+    208.4
+   ],
+   [
+    297.4,
+    326.9
+   ],
+   [
+    409.6,
+    456.1
+   ],
+   [
+    525.2,
+    553.3
+   ],
+   [
+    804.0,
+    835.1
+   ],
+   [
+    904.2,
+    920.5
+   ],
+   [
+    1015.6,
+    1043.9
+   ],
+   [
+    1117.7,
+    1156.5
+   ],
+   [
+    1407.3,
+    1433.93
+   ],
+   [
+    1511.0,
+    1559.5
+   ],
+   [
+    1737.5,
+    1741.4
+   ],
+   [
+    1902.6,
+    1953.1
+   ],
+   [
+    2117.1,
+    2156.0
+   ],
+   [
+    2223.9,
+    2252.4
+   ]
+  ],
+  "falls": [
+   {
+    "t": 208.4,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 2191.6,
+    "pre_ride_s": 45.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 10.8,
+    "end_type": "deliberate_drop",
+    "ride": 1,
+    "note": "every frame: on the board to 208.53, shins going under 208.60, waist 208.87 (kept, 0.2 s)"
+   },
+   {
+    "t": 326.9,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2073.1,
+    "pre_ride_s": 29.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.3,
+    "end_type": "wipeout",
+    "ride": 2,
+    "note": "board kicks out 326.93, falling 327.00-327.20"
+   },
+   {
+    "t": 456.1,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1943.9,
+    "pre_ride_s": 46.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 9.4,
+    "end_type": "deliberate_drop",
+    "ride": 3,
+    "note": "blind relabel 456.07 (sink start)"
+   },
+   {
+    "t": 553.3,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1846.7,
+    "pre_ride_s": 28.1,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.3,
+    "end_type": "wipeout",
+    "ride": 4,
+    "note": "crouched 553.20, pitching 553.33 (blind relabel 553.40)"
+   },
+   {
+    "t": 835.1,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1564.9,
+    "pre_ride_s": 31.1,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.7,
+    "end_type": "wipeout",
+    "ride": 5,
+    "note": "arms flailing 834.53-834.93, knees down 835.07, splash 835.33"
+   },
+   {
+    "t": 920.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1479.5,
+    "pre_ride_s": 16.3,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.7,
+    "end_type": "wipeout",
+    "ride": 6,
+    "note": "board shoots out 920.53, horizontal 920.60"
+   },
+   {
+    "t": 1043.9,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1356.1,
+    "pre_ride_s": 28.3,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.9,
+    "end_type": "wipeout",
+    "ride": 7,
+    "note": "board kicks forward 1043.73-1043.80, falling back 1043.93 (kept, 0.1 s)"
+   },
+   {
+    "t": 1156.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1243.5,
+    "pre_ride_s": 38.8,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 13.1,
+    "end_type": "wipeout",
+    "ride": 8,
+    "note": "every-frame crop: upright to 1156.27, arms out and board sliding out 1156.33-1156.47, board out ahead 1156.53-1156.60, falling back 1156.80, in the water 1157.00"
+   },
+   {
+    "t": 1433.93,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 966.07,
+    "pre_ride_s": 26.63,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2,
+    "end_type": "wipeout",
+    "ride": 9,
+    "note": "held frame 1432.07-1433.93 shows her riding; first new frame 1433.93 shows her waist deep; board tumbling in the air 1435.13-1435.80"
+   },
+   {
+    "t": 1559.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 840.5,
+    "pre_ride_s": 48.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.7,
+    "end_type": "wipeout",
+    "ride": 10,
+    "note": "arms out 1559.33-1559.40, falling back 1559.47, sitting into the water 1559.60"
+   },
+   {
+    "t": 1741.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 658.6,
+    "pre_ride_s": 3.9,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.2,
+    "end_type": "wipeout",
+    "ride": 11,
+    "note": "board slides forward 1741.20-1741.33, pitching back still holding the rope 1741.40; she falls while still holding the rope, 3.9 s after getting up, and 1.6 s of that is a frozen picture (about 2.3 s of riding is visible)"
+   },
+   {
+    "t": 1953.1,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 446.9,
+    "pre_ride_s": 50.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.7,
+    "end_type": "unclear_fall",
+    "ride": 12,
+    "note": "blind relabel 1953.13 (sink start)"
+   },
+   {
+    "t": 2156.0,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 244.0,
+    "pre_ride_s": 38.9,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.6,
+    "end_type": "wipeout",
+    "ride": 13,
+    "note": "spinning 2155.47-2155.87, pitching sideways 2156.00"
+   },
+   {
+    "t": 2252.4,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 147.6,
+    "pre_ride_s": 28.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.8,
+    "end_type": "wipeout",
+    "ride": 14,
+    "note": "leaning back 2252.27, sitting back with the board out front 2252.40, lying back 2252.53"
+   }
+  ],
+  "starts": [
+   162.8,
+   297.4,
+   409.6,
+   525.2,
+   804.0,
+   904.2,
+   1015.6,
+   1117.7,
+   1407.3,
+   1511.0,
+   1737.5,
+   1902.6,
+   2117.1,
+   2223.9
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [
+   [
+    1140.33,
+    1141.93
+   ],
+   [
+    1146.33,
+    1147.93
+   ],
+   [
+    1148.8,
+    1149.93
+   ],
+   [
+    1428.33,
+    1429.93
+   ],
+   [
+    1432.07,
+    1433.93
+   ],
+   [
+    1738.33,
+    1739.93
+   ]
+  ],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    162.8,
+    176.3
+   ],
+   [
+    297.4,
+    310.3
+   ],
+   [
+    409.6,
+    428.1
+   ],
+   [
+    525.2,
+    538.1
+   ],
+   [
+    804.0,
+    813.7
+   ],
+   [
+    904.2,
+    913.8
+   ],
+   [
+    1015.6,
+    1028.3
+   ],
+   [
+    1117.7,
+    1127.1
+   ],
+   [
+    1407.3,
+    1422.2
+   ],
+   [
+    1511.0,
+    1524.3
+   ],
+   [
+    1737.5,
+    1741.7
+   ],
+   [
+    1902.6,
+    1914.2
+   ],
+   [
+    2117.1,
+    2132.9
+   ],
+   [
+    2223.9,
+    2234.2
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 162.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 208.4,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 2,
+    "start": 297.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 326.9,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 3,
+    "start": 409.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 456.1,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 4,
+    "start": 525.2,
+    "start_kind": "deep_water_start_seen",
+    "end": 553.3,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 5,
+    "start": 804.0,
+    "start_kind": "deep_water_start_seen",
+    "end": 835.1,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 6,
+    "start": 904.2,
+    "start_kind": "deep_water_start_seen",
+    "end": 920.5,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 7,
+    "start": 1015.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 1043.9,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 8,
+    "start": 1117.7,
+    "start_kind": "deep_water_start_seen",
+    "end": 1156.5,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 9,
+    "start": 1407.3,
+    "start_kind": "deep_water_start_seen",
+    "end": 1433.93,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 10,
+    "start": 1511.0,
+    "start_kind": "deep_water_start_seen",
+    "end": 1559.5,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 11,
+    "start": 1737.5,
+    "start_kind": "deep_water_start_seen",
+    "end": 1741.4,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 12,
+    "start": 1902.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 1953.1,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 13,
+    "start": 2117.1,
+    "start_kind": "deep_water_start_seen",
+    "end": 2156.0,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 14,
+    "start": 2223.9,
+    "start_kind": "deep_water_start_seen",
+    "end": 2252.4,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent: every ride end on 0.1 s sheets, every visible deep-water start on 0.2 s sheets, cache cross-check; 15 edit(s)",
+  "note": "2026 CWSA North American Championship | Towed by @VarattiBoats - Part 2, stream time 180-2580 s. 14 rides, 7.69 riding minutes; 0 ride end(s) out of view (left_frame).",
+  "dataset": "streamsdev3",
+  "role": "dev3"
+ }
+]

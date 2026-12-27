@@ -1,0 +1,3156 @@
+{
+ "about": "CWSA passes, second set (cwsa2). One entry per pass; times are absolute video seconds (frame / fps). scripts/cwsa/build_segments.py turns this into cwsa2.segments.json. See `fields` for the format.",
+ "fields": {
+  "id": "YouTube video id = data/raw/cwsa/<id>.mp4; frame bounds f_start/f_end come from data/cwsa/passes.csv",
+  "usable": "false drops the pass from the segments (give unusable_reason)",
+  "camera": "steady | handheld | mixed",
+  "end_type": "wipeout | deliberate_drop | unclear | upright_at_cut. unclear with a fall_t is scored as a low-confidence drop; unclear without fall_t has no event",
+  "fall_t": "when the rider is irrecoverably going down (board lost / body committed), absolute s",
+  "fall_confidence": "high | medium | low",
+  "rider_visible_after": "rider still visible in the water after the fall",
+  "footage_after_s": "annotator's estimate; the builder recomputes post_s from the frame bounds",
+  "riding_start_t / riding_end_t": "one riding interval; for edited compilations give `riding` as a list of [start, end] instead",
+  "riding": "optional explicit riding intervals (overrides riding_start_t/riding_end_t)",
+  "rope_until_t": "rider lets go of the handle",
+  "not_visible": "intervals where the rider is out of frame, hidden, or the edit cuts away; NOT removed from riding",
+  "other_falls": "falls before the final one: {t, type (wipeout|drop), confidence, end_t (where that footage ends: dissolve/cut), note}",
+  "starts": "optional list of times a (re)start from the water begins (rider not yet riding)",
+  "rider_size": "annotator's eyeball estimate (the segments carry a measured size instead)",
+  "backlit_or_dark": "rider is a silhouette or the picture is dark",
+  "changes": "review edits: {field, from, to, why}"
+ },
+ "passes": [
+  {
+   "id": "xidBQSpChm4",
+   "stratum": "inperson",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "mixed",
+   "end_type": "wipeout",
+   "fall_t": 117.7,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.58,
+   "riding_start_t": 0,
+   "riding_end_t": 117.7,
+   "rope_until_t": 2.1,
+   "not_visible": [
+    [
+     19.5,
+     27.5
+    ],
+    [
+     43.0,
+     44.0
+    ],
+    [
+     83.0,
+     85.5
+    ]
+   ],
+   "other_people": true,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Broadcast-style edit of a long (118 s) run, handheld from the boat. Cutaways to the commentary booth about 19.5-27.5 and 83-85.5 while the rider is still riding. Brief angle changes around 44-46 (rider holding the rope again) and 100-104 (red rope in frame). Wipeout at the end: rider is in spray from 117.62, board lost and legs sinking from about 117.7, pitching forward at 117.95, in the water under the outro fade at 118.16.",
+   "other_falls": [],
+   "changes": [
+    {
+     "field": "riding",
+     "from": null,
+     "to": [
+      [
+       0.0,
+       19.5
+      ],
+      [
+       27.5,
+       43.0
+      ],
+      [
+       44.0,
+       83.0
+      ],
+      [
+       85.5,
+       117.7
+      ]
+     ],
+     "why": "Broadcast edit: 19.5-27.5 and 83-85.5 cut to the commentary booth (two commentators detected as large persons), 43.0-44.0 is a dissolve into a new shot. That footage is not from the boat, so riding is split there; the intervals stay in not_visible.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "not_visible",
+     "from": [
+      [
+       19.5,
+       27.5
+      ],
+      [
+       83,
+       85.5
+      ]
+     ],
+     "to": [
+      [
+       19.5,
+       27.5
+      ],
+      [
+       43.0,
+       44.0
+      ],
+      [
+       83.0,
+       85.5
+      ]
+     ],
+     "why": "Added the 43.0-44.0 dissolve.",
+     "by": "review (detections + frames)"
+    }
+   ],
+   "riding": [
+    [
+     0.0,
+     19.5
+    ],
+    [
+     27.5,
+     43.0
+    ],
+    [
+     44.0,
+     83.0
+    ],
+    [
+     85.5,
+     117.7
+    ]
+   ]
+  },
+  {
+   "id": "3kJqTnGfZ-o",
+   "stratum": "inperson",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": false,
+   "unusable_reason": "multi-shot edit, mostly filmed from shore or a chase boat; only about 12-44 and 54-62 are filmed from the towing boat looking aft",
+   "camera": "mixed",
+   "end_type": "deliberate_drop",
+   "fall_t": 113.9,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 1.01,
+   "riding_start_t": 12,
+   "riding_end_t": 113.9,
+   "not_visible": [],
+   "other_people": true,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "note": "Intro shots of the boat (0-12) and a side view of the rider holding the rope (46-52). The final shot is from a chase boat alongside: the rider sinks slowly into the water at about 113.9-114.7 with an arm out, which looks like a deliberate end-of-run sink. A jet ski is in frame near the end.",
+   "changes": []
+  },
+  {
+   "id": "JKY9TUylmyM",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "rider_visible_after": true,
+   "riding_start_t": 0.03,
+   "riding_end_t": 39.81,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Boat-mounted camera with the boat corner and tow rope fixed in frame (rope hangs from the tower, not held). Skim board. Ends upright with a fade to black from about 39.45.",
+   "changes": []
+  },
+  {
+   "id": "nUab10UzA4U",
+   "stratum": "random_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 55.82,
+   "rope_until_t": 1.2,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Boat-mounted camera, lime boat deck at the bottom. Skim board. Rider holds the rope handle at the start and drops it around 1.1-1.3. Ends upright with a fade to black from about 55.5.",
+   "changes": []
+  },
+  {
+   "id": "ejybYebYMIQ",
+   "stratum": "inperson",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 2,
+   "riding_end_t": 55.72,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": true,
+   "note": "Fixed stern camera looking into a low sun, so the rider is a small dark silhouette. Wake only for 0.03-1.8; the rider comes into frame holding the rope around 2.0 and is towed until about 4. Ends upright with a fade from about 55.5.",
+   "changes": []
+  },
+  {
+   "id": "jl58YMp0BHs",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "mixed",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 40.11,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "note": "Backlit, dark rider. At the end the rider airs at 39.37-39.47 and lands on the board about 39.67. He is still crouched on the board when the fade ends at 40.07. Treated as upright with medium confidence, since the landing is only seen in the fade.",
+   "changes": []
+  },
+  {
+   "id": "9J6y3FgchMw",
+   "stratum": "inperson",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": false,
+   "unusable_reason": "drone footage from above and beside the boat, not from the towing boat; intro and subscribe overlays",
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 8,
+   "riding_end_t": 66.9,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "note": "Aerial drone footage with a subscribe overlay at 4-8. Rider is still upright as the drone footage fades to black at about 66.6-66.9.",
+   "changes": []
+  },
+  {
+   "id": "9rsp_GjDJII",
+   "stratum": "random_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 72.3,
+   "not_visible": [
+    [
+     72.3,
+     72.57
+    ]
+   ],
+   "other_people": true,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Handheld from the boat at dusk. A child in the boat is often large in the foreground (2-10, 42-62, 70-72) and coils the rope at 2-10. At the end the camera swings onto the boat interior at about 72.2-72.5 with the rider still up.",
+   "changes": []
+  },
+  {
+   "id": "_6frv5CLm9U",
+   "stratum": "random_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 42.2,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 1.21,
+   "riding_start_t": 0.07,
+   "riding_end_t": 42.2,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Junior on a skim board. Wipeout at the end: the board kicks out and up from 42.13, he is irrecoverable by about 42.2 with the board on edge, and is in the water by 42.5. Visible in the water and spray until the fade at about 43.1.",
+   "changes": []
+  },
+  {
+   "id": "SaH8FKZmlEU",
+   "stratum": "short_continental",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 45,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.58,
+   "riding_start_t": 0.07,
+   "riding_end_t": 45,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Skim. Rope handle is visible at the start. Wipeout at the end: the board is lost in spray around 44.9-45.0, and he sits back into the water from 45.1 to 45.25. Visible through the fade (no outro).",
+   "changes": []
+  },
+  {
+   "id": "xWPRP15V97I",
+   "stratum": "random_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 50.42,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Tow rope hangs at the left and is not held. Ends upright with a fade from about 50.15.",
+   "changes": []
+  },
+  {
+   "id": "RYb72A1UVro",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 36.77,
+   "not_visible": [
+    [
+     35.6,
+     36
+    ]
+   ],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "note": "Backlit, dark rider. Big air at the end (35.3-36.1), and the upper body leaves the top of the frame about 35.6-36.0. He lands upright by 36.3-36.5 and is still riding in the fade. The board is also briefly off-frame at the top around 10.",
+   "changes": []
+  },
+  {
+   "id": "SH5y2FbXkjI",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 38.2,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 2.34,
+   "riding_start_t": 0.03,
+   "riding_end_t": 38.2,
+   "rope_until_t": 1,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Skim. Holds the rope at the start. Wipeout at the end: he pitches forward over the board at about 38.2 and goes into the wave at 38.3-38.5. His head is visible small in the whitewater 38.9-39.4, then only empty wake until the fade at about 40.3.",
+   "changes": []
+  },
+  {
+   "id": "cMvZUSm_bVQ",
+   "stratum": "random_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 56.82,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Tow rope hangs at the right and is not held. The camera reframes to a lower angle around 30-34. Ends upright with a fade from about 56.5.",
+   "changes": []
+  },
+  {
+   "id": "UfTnZuVkDhs",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "deliberate_drop",
+   "riding_start_t": 0.07,
+   "riding_end_t": 36.9,
+   "not_visible": [
+    [
+     37.45,
+     38.77
+    ]
+   ],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Low, fixed GoPro on the boat corner, with a large wave face filling the lower frame and the rider often near the top-left edge. She drifts back off the wave from about 34, claps at 36.3-36.5, stands upright and sinks behind the crest from about 36.9: knee deep at 37.0, head only at 37.35, gone from 37.45. No tumble, so this reads as an intentional end of the pass.",
+   "changes": [
+    {
+     "field": "end_type",
+     "from": "unclear",
+     "to": "deliberate_drop",
+     "why": "The label said she rode out of the picture at 34.2. Read frame by frame, she stays in view, up on the board, until about 36.85 and then sinks upright behind the wave.",
+     "by": "review of the rider-check training crops (frames), 2026-12-26"
+    },
+    {
+     "field": "riding_end_t",
+     "from": 34.2,
+     "to": 36.9,
+     "why": "Last frames standing on the board at full height.",
+     "by": "review of the rider-check training crops (frames), 2026-12-26"
+    },
+    {
+     "field": "fall_t",
+     "from": null,
+     "to": 36.9,
+     "why": "The sink starts here.",
+     "by": "review of the rider-check training crops (frames), 2026-12-26"
+    },
+    {
+     "field": "not_visible",
+     "from": [
+      [
+       34.2,
+       38.77
+      ]
+     ],
+     "to": [
+      [
+       37.45,
+       38.77
+      ]
+     ],
+     "why": "She is hidden behind the crest from 37.45, not from 34.2.",
+     "by": "review of the rider-check training crops (frames), 2026-12-26"
+    },
+    {
+     "field": "note",
+     "from": "Low, fixed GoPro on the boat corner, with a large wave face filling the lower frame and the rider often near the top-left edge. The rider rides out of frame to the left at about 34.2 and never returns. The last 4.5 s show only the wake, then the fade. The pass is short (38.8 s), so a fall off-frame is possible, but nothing is seen.",
+     "to": "Low, fixed GoPro on the boat corner, with a large wave face filling the lower frame and the rider often near the top-left edge. She drifts back off the wave from about 34, claps at 36.3-36.5, stands upright and sinks behind the crest from about 36.9: knee deep at 37.0, head only at 37.35, gone from 37.45. No tumble, so this reads as an intentional end of the pass.",
+     "why": "Matches the corrected times.",
+     "by": "review of the rider-check training crops (frames), 2026-12-26"
+    }
+   ],
+   "fall_t": 36.9,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 1.9
+  },
+  {
+   "id": "MlU_HJvbdbI",
+   "stratum": "short_continental",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 39.41,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Overcast lake, and the camera reframes several times. Ends upright with a fade from about 39.2 (no outro).",
+   "changes": []
+  },
+  {
+   "id": "wl6c7n768Mg",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 39.84,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Skim. The rider is large in frame around 6 s and smaller later. Ends upright with a fade from about 39.6.",
+   "changes": []
+  },
+  {
+   "id": "ep-BTLWhIbQ",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 26.93,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "note": "Into a sunset, so the rider is a dark silhouette. Boat corner fixed, rope hangs at left. Air at 25.4-25.9, then landing in spray at 26.0-26.4. He is still standing in stance at 26.6-26.85, with the board hidden behind the wave, as the fade ends. Upright with medium confidence. The pass is short (27 s).",
+   "changes": []
+  },
+  {
+   "id": "-9NrGtNtDS4",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 33.8,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.4,
+   "riding_start_t": 0.07,
+   "riding_end_t": 33.8,
+   "not_visible": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Overcast. A large layback/air sequence at 32.7-33.6, then he loses the board and sits back into the wave at about 33.8. He is in the water at 33.9-34.07 during the fade.",
+   "changes": []
+  },
+  {
+   "id": "YQ3cJJJeY48",
+   "stratum": "short_online",
+   "batch": 1,
+   "labeled_by": "annotator, batch 1",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "unclear",
+   "riding_start_t": 0.03,
+   "riding_end_t": 31.15,
+   "not_visible": [
+    [
+     31.2,
+     32.16
+    ]
+   ],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Low camera on the boat stern looking up the wave face. From about 30.4 the rider drifts back behind the wave crest, still standing and getting smaller, as if off the wave or deliberately pulling out. The last view is at about 31.15, then he is hidden by the wave until the fade at 31.8. No fall is seen. The pass is short (32 s).",
+   "changes": []
+  },
+  {
+   "id": "ZT4Yvw2UPlM",
+   "stratum": "random_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 56.49,
+   "rope_until_t": 0.4,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim. Already riding at fade-in, rope handle let go by ~0.4 s. Rider stays up and centered, fades to black from ~56.2 while still riding.",
+   "changes": []
+  },
+  {
+   "id": "zvl11i07Wus",
+   "stratum": "short_continental",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 42,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 1.6,
+   "riding_start_t": 0.03,
+   "riding_end_t": 42,
+   "rope_until_t": 0.5,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Arms flail 41.9, body pitches back and away from the board 42.0, hits the water 42.1-42.2. After that only spray and the loose board (42.7-43.2) are visible, then fade to 43.6. The no_outro clip ends on the fall.",
+   "changes": []
+  },
+  {
+   "id": "6mqUT6NgYhw",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 40.11,
+   "rope_until_t": 0.9,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim, overcast. Holds the rope until ~0.9 s. Short pass (40 s) but the rider is clearly riding through the fade at 39.9-40.1, so there is no fall. Tow rope dangles at right during the pass.",
+   "changes": []
+  },
+  {
+   "id": "N5w-L0l-rSI",
+   "stratum": "random_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "deliberate_drop",
+   "fall_t": 42.9,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 1.4,
+   "riding_start_t": 0.07,
+   "riding_end_t": 42.9,
+   "rope_until_t": 0.4,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Rider pinches his nose with one hand from ~42.6 and kicks the board away with his back leg at ~42.9 while at the right edge of the frame (partly cut off 42.4-43.1). That reads as a deliberate step-off. Head is visible in the water 43.2-43.5, then the camera holds on the wake until the fade at 44.3.",
+   "changes": []
+  },
+  {
+   "id": "PeiIglNcVos",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 36.54,
+   "rope_until_t": 0.5,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim, white wetsuit, overcast with brown water. Rope handle released ~0.5 s and the loose red rope trails at right edge for much of the pass. Short (36.6 s) but the rider is riding through the fade at 36.2-36.5.",
+   "changes": []
+  },
+  {
+   "id": "tOUEzznAgUY",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 30.56,
+   "rope_until_t": 0.3,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Short pass (30.6 s) but the rider is upright and riding through the fade at 30.3-30.56, so no fall is visible.",
+   "changes": []
+  },
+  {
+   "id": "d9qROdomG90",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "deliberate_drop",
+   "fall_t": 33.1,
+   "fall_confidence": "low",
+   "rider_visible_after": true,
+   "footage_after_s": 0.37,
+   "riding_start_t": 0.07,
+   "riding_end_t": 33.1,
+   "rope_until_t": 0.2,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim. Boat stern rail and a tower post stay fixed at the bottom of the frame. At the end the rider goes down into the water calmly with one hand reaching to the water at 33.1-33.3, during the fade (33.2-33.47). It looks like a controlled sink, but a fall cannot be ruled out. Only 0.37 s of footage after.",
+   "changes": []
+  },
+  {
+   "id": "_qzILRZIfXY",
+   "stratum": "inperson",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "deliberate_drop",
+   "fall_t": 48.95,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 0.3,
+   "riding_start_t": 0.27,
+   "riding_end_t": 48.95,
+   "rope_until_t": 0.4,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Frame 0.03 is a handwritten name card held to the lens. Rider is up with the rope handle by 0.27. At the end he calmly steps back off the tail with arms out, so the board stands vertical (48.9-49.2) as he goes into the water during the fade. This is the typical deliberate end. long_tail: the cut comes 0.3 s after.",
+   "changes": []
+  },
+  {
+   "id": "5EQqC_zDEgM",
+   "stratum": "inperson",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 52.8,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 3.8,
+   "riding_start_t": 2.5,
+   "riding_end_t": 52.8,
+   "rope_until_t": 6.3,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [
+    [
+     0.03,
+     2.5
+    ]
+   ],
+   "other_falls": [],
+   "note": "0.03-1.4: a printed name card held to the lens. 1.4-2.4: camera points at the boat's seat cushion. Rider first seen up at ~2.5 and holds the rope until ~6.3. Big airs at ~14 and ~26 are landed. At the end he falls backward into the wave face at 52.8-53.0. His body is visible in the whitewater 53.0-54.3, then he is hidden behind the wake while the camera holds on the wave until the fade at 56.6 (long tail). The not_visible interval is the card/boat shot at the start, before riding was confirmed.",
+   "changes": []
+  },
+  {
+   "id": "h8F4fSBPA-0",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 39.6,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 0.47,
+   "riding_start_t": 0.03,
+   "riding_end_t": 39.6,
+   "rope_until_t": 0.5,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": true,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Shot into the low sun, rider mostly a silhouette. She crouches low in heavy spray 39.0-39.5, the board leaves her feet by ~39.6, and she pitches forward and twists through the air 39.7-40.0 as the frame fades. Looks like an involuntary pitch-over rather than a planned dive, but the dark fade limits certainty.",
+   "changes": []
+  },
+  {
+   "id": "eyBirAQXQ3A",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 35.6,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 1.7,
+   "riding_start_t": 0.07,
+   "riding_end_t": 35.6,
+   "rope_until_t": 0.4,
+   "other_people": true,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Rider's head and upper body are cut off at the top of the frame 34.4-35.2 (partial view only). Knees buckle and he falls back at 35.6-35.7 and is in the water by 35.8. He is visible in the foam until ~36.3, then the camera swings down to the boat interior (36.8-37.3, occupant's bare feet in frame) before the fade.",
+   "changes": []
+  },
+  {
+   "id": "IHJhg2bovCk",
+   "stratum": "random_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 72.84,
+   "rope_until_t": 0.7,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Pro women skim, long pass (72.9 s). A dog in the boat appears at the lower left from ~52 s to the end and could be a stray detection. Rider is riding through the fade at 72.6-72.84.",
+   "changes": []
+  },
+  {
+   "id": "Px5y-g0zsrg",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "unclear",
+   "fall_t": 38.9,
+   "fall_confidence": "low",
+   "rider_visible_after": true,
+   "footage_after_s": 1.7,
+   "riding_start_t": 0.07,
+   "riding_end_t": 38.9,
+   "rope_until_t": 0.1,
+   "other_people": true,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Rope is reeled in by a boat occupant whose arm and hand appear at the right edge at 0.3-1.3 and 6-22 s. At the end the rider, crouched, slides down the back of the wave and sinks into the whitewater at 38.9-39.2 with a calm posture. It looks like she lost the wave or sank on purpose, not a violent fall, but it is not decidable. Head is visible to ~39.5, then hidden by the wake. The camera holds on the wave until the fade at 40.5.",
+   "changes": []
+  },
+  {
+   "id": "JBF1VkI8pt4",
+   "stratum": "random_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 50.02,
+   "rope_until_t": 0.4,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Fixed boat-mounted wide view with the stern at bottom left. The tow rope hangs from the tower across the left of the frame for the whole pass (not held after ~0.4). Rider is small on the right wake and riding through the fade at 49.8-50.0.",
+   "changes": []
+  },
+  {
+   "id": "POYMKbn0xsg",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 39.21,
+   "rope_until_t": 0.3,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim. Short (39.2 s) but the rider is standing tall and riding at 38.9-39.2 as the camera tilts and fades, so there is no fall. The loose rope reappears at the end.",
+   "changes": []
+  },
+  {
+   "id": "NMkN7NeqqLI",
+   "stratum": "short_continental",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 44.88,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Wide-angle fixed mount with a tilted horizon and the boat edge at lower left. No rope visible at the start. Rider is small on the left wake and riding through the fade at 44.6-44.88 (no_outro).",
+   "changes": []
+  },
+  {
+   "id": "T2vWQq0ZPUQ",
+   "stratum": "inperson",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.27,
+   "riding_end_t": 54.95,
+   "rope_until_t": 4.8,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Name overlay on screen to ~5 s. Rider holds the rope until ~4.8 and throws it at 5.0. A wobble at 53.5-54.0 (board tilts and splashes) is recovered. Rider is riding through the fade at 54.6-54.95.",
+   "changes": []
+  },
+  {
+   "id": "tUuDTxyM8F0",
+   "stratum": "random_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 55.42,
+   "rope_until_t": 0.2,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Rider is large and close, often near half the frame height, with brown water and overcast sky. Loose rope trails at the right edge. Rider is upright at the cut (55.42).",
+   "changes": []
+  },
+  {
+   "id": "vgD56OMG99Q",
+   "stratum": "short_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 39.84,
+   "rope_until_t": 0.7,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": true,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Hazy, bright sky with a black wetsuit, so the rider is near-silhouette and small (especially 36-40 s, far up the wake). The yellow rope trails at left at times. Rider is upright through the fade at 39.6-39.84.",
+   "changes": []
+  },
+  {
+   "id": "KmrzVMe1zXo",
+   "stratum": "random_online",
+   "batch": 2,
+   "labeled_by": "annotator, batch 2",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 52.99,
+   "rope_until_t": 0.6,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Black wetsuit against a bright cloudy sky, so the rider is dark and silhouetted. Holds the rope to ~0.6. Hard cut at 53.02 with the rider still riding (no fade).",
+   "changes": []
+  },
+  {
+   "id": "4-CgScl3r7Y",
+   "stratum": "random_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.03,
+   "riding_end_t": 54.3,
+   "fall_t": 54.3,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 1.5,
+   "rope_until_t": 0.5,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Masters surf, silhouetted rider against bright sky. Aerial at 53.8-54.2, lands crouched 54.29, pitches forward 54.39 and is underwater by 54.7; only the board and spray visible after; fade to black 55.5-55.8.",
+   "changes": []
+  },
+  {
+   "id": "hX2l1b8aKio",
+   "stratum": "inperson",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 0.6,
+   "riding_end_t": 130.7,
+   "fall_t": 130.7,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 1.4,
+   "rope_until_t": 5.5,
+   "other_people": true,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [
+    [
+     0.0,
+     2.0
+    ],
+    [
+     69.6,
+     71.3
+    ]
+   ],
+   "other_falls": [
+    {
+     "t": 29.2,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 31.3,
+     "note": "Board shoots out from under her about 29.1-29.3; she stands in the wash then sinks by 30.9. Cross-dissolve 31.3-31.6 to a deep-water restart with the rope."
+    },
+    {
+     "t": 65.6,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 66.7,
+     "note": "Pitches forward 65.6-65.7, full wipeout by 65.9, board airborne 66.2-66.7. Dissolve at about 66.7 to her in the water with the rope, restart about 68-69."
+    },
+    {
+     "t": 94.4,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 94.7,
+     "note": "Bends forward and falls into the foam 94.4-94.6. Dissolve 94.7-95.1 to a deep-water restart (a jet ski is visible in the background)."
+    },
+    {
+     "t": 110.9,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 111.3,
+     "note": "Off balance from 110.5, falls forward 110.9-111.1. Dissolve 111.3-111.6 to her in the water with the rope, restart about 112-113."
+    }
+   ],
+   "note": "An edited 132 s compilation, not one continuous pass: four falls each followed by a cross-dissolve to a deep-water restart (rope held again during each restart), and a final crouched wipeout at 130.7-130.8 before the outro card at 132.0. There is also an apparent cut or camera jump at about 48.5. Outro cards are overlaid from 132.0.",
+   "changes": [
+    {
+     "field": "riding_start_t",
+     "from": 1.5,
+     "to": 0.6,
+     "why": "Frames 0.58-1.79 show the rider standing on the board at the right frame edge (legs in view); she is fully in frame from about 2.0.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "not_visible",
+     "from": [
+      [
+       69.6,
+       71.3
+      ]
+     ],
+     "to": [
+      [
+       0.0,
+       2.0
+      ],
+      [
+       69.6,
+       71.3
+      ]
+     ],
+     "why": "Added 0-2.0: rider mostly out of frame at the right edge.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "riding",
+     "from": null,
+     "to": [
+      [
+       0.6,
+       29.2
+      ],
+      [
+       34.7,
+       65.6
+      ],
+      [
+       67.8,
+       94.4
+      ],
+      [
+       95.5,
+       110.9
+      ],
+      [
+       113.0,
+       130.7
+      ]
+     ],
+     "why": "Edited compilation: riding split at each fall; after each cross-dissolve the restart is from deep water, and frames show her standing again at about 34.7, 67.8, 95.5 and 113.0.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "other_falls",
+     "from": [
+      {
+       "t": 29.2,
+       "note": "Board shoots out from under her about 29.1-29.3; she stands in the wash then sinks by 30.9. Cross-dissolve 31.3-31.6 to a deep-water restart with the rope."
+      },
+      {
+       "t": 65.6,
+       "note": "Pitches forward 65.6-65.7, full wipeout by 65.9, board airborne 66.2-66.7. Dissolve at about 66.7 to her in the water with the rope, restart about 68-69."
+      },
+      {
+       "t": 94.4,
+       "note": "Bends forward and falls into the foam 94.4-94.6. Dissolve 94.7-95.1 to a deep-water restart (a jet ski is visible in the background)."
+      },
+      {
+       "t": 110.9,
+       "note": "Off balance from 110.5, falls forward 110.9-111.1. Dissolve 111.3-111.6 to her in the water with the rope, restart about 112-113."
+      }
+     ],
+     "to": [
+      {
+       "t": 29.2,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 31.3,
+       "note": "Board shoots out from under her about 29.1-29.3; she stands in the wash then sinks by 30.9. Cross-dissolve 31.3-31.6 to a deep-water restart with the rope."
+      },
+      {
+       "t": 65.6,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 66.7,
+       "note": "Pitches forward 65.6-65.7, full wipeout by 65.9, board airborne 66.2-66.7. Dissolve at about 66.7 to her in the water with the rope, restart about 68-69."
+      },
+      {
+       "t": 94.4,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 94.7,
+       "note": "Bends forward and falls into the foam 94.4-94.6. Dissolve 94.7-95.1 to a deep-water restart (a jet ski is visible in the background)."
+      },
+      {
+       "t": 110.9,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 111.3,
+       "note": "Off balance from 110.5, falls forward 110.9-111.1. Dissolve 111.3-111.6 to her in the water with the rope, restart about 112-113."
+      }
+     ],
+     "why": "Added type, confidence and end_t (start of the cross-dissolve that ends that footage) after checking each fall by eye.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "starts",
+     "from": null,
+     "to": [
+      31.6,
+      66.9,
+      95.0,
+      111.6
+     ],
+     "why": "Each dissolve opens on a deep-water restart with the rope (rider in the water).",
+     "by": "review (detections + frames)"
+    }
+   ],
+   "riding": [
+    [
+     0.6,
+     29.2
+    ],
+    [
+     34.7,
+     65.6
+    ],
+    [
+     67.8,
+     94.4
+    ],
+    [
+     95.5,
+     110.9
+    ],
+    [
+     113.0,
+     130.7
+    ]
+   ],
+   "starts": [
+    31.6,
+    66.9,
+    95.0,
+    111.6
+   ]
+  },
+  {
+   "id": "akazlC-a-ug",
+   "stratum": "random_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "deliberate_drop",
+   "riding_start_t": 0.07,
+   "riding_end_t": 59.4,
+   "fall_t": 59.4,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 8.3,
+   "rope_until_t": 0.4,
+   "other_people": true,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [
+    [
+     1.3,
+     2.1
+    ]
+   ],
+   "other_falls": [],
+   "note": "Rider crouches low from about 54.7, then sits or sinks into the water at 59.3-59.5. No violent fall, so this reads as an end-of-pass sink, but a slow loss of the wave can't be ruled out. Rope tossed toward her at about 59.3. She stays visible lying or swimming in the wash until the fade at 67.4-67.7. The camera swings into the boat interior at 1.3-2.1. Boat occupants' hands appear at 44-46 and 57.",
+   "changes": []
+  },
+  {
+   "id": "gGQ2I11qIAo",
+   "stratum": "short_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 0.03,
+   "riding_end_t": 38.3,
+   "fall_t": 38.3,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 0.8,
+   "rope_until_t": 0.3,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim. A board flip or shuvit at 37.8-38.2 does not land: at 38.3 the board is no longer under him, at 38.4-38.5 he falls into the spray, and he is hidden in the splash by 38.6. Fade 38.8-39.1. Short 39 s pass.",
+   "changes": []
+  },
+  {
+   "id": "5terrN2LMLA",
+   "stratum": "short_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 37.5,
+   "fall_t": 37.5,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 0.9,
+   "rope_until_t": 0.8,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Air at 35.6-36.0, rides on, then leans back and falls behind the lip at 37.4-37.6; only spray visible from 37.8. Fade 38.1-38.37. Short 38 s pass.",
+   "changes": []
+  },
+  {
+   "id": "FiHmI_57XeM",
+   "stratum": "random_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 45.5,
+   "fall_t": 45.5,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 1.6,
+   "rope_until_t": 0.6,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Masters surf, overcast. Air with the board off his feet at 44.9-45.2, lands at 45.4, then goes down into the foam at 45.5-45.7; after that only spray and the loose board (46.6). Fade 46.9-47.1.",
+   "changes": []
+  },
+  {
+   "id": "fbD0GX1-Mzc",
+   "stratum": "short_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 29.2,
+   "fall_t": 29.2,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 0.8,
+   "rope_until_t": 1.3,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Air at 28.6-29.0, lands but falls back at 29.2-29.3 and goes into the water; mostly hidden in spray by 29.5. Fade 29.7-30.0. Very short 30 s pass.",
+   "changes": []
+  },
+  {
+   "id": "mWwx_ZTUUDo",
+   "stratum": "inperson",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 0.03,
+   "riding_end_t": 65.6,
+   "fall_t": 65.6,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 3.5,
+   "rope_until_t": 5,
+   "other_people": true,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Tower-mounted wide-angle GoPro looking aft over the stern, pillarboxed, with the red tow rope across frame. Rider small and far. Hop at 65.5, board separates at 65.6 and is flipped by 65.7, rider in the water by 66.0. Board drifts away in the wake 66.3-66.9 and the rider is not clearly visible after. A spotter's head sits at bottom right throughout. A title overlay covers the top for about 0-5 s.",
+   "changes": []
+  },
+  {
+   "id": "Nd-Ai-L6kds",
+   "stratum": "random_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 57.8,
+   "rope_until_t": 1.1,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim. Ends upright with a fade 57.5-57.8. The tow rope hangs from the tower at left all pass (not held). Good long negative.",
+   "changes": []
+  },
+  {
+   "id": "8BpYbv3-bko",
+   "stratum": "inperson",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "deliberate_drop",
+   "riding_start_t": 1,
+   "riding_end_t": 106.8,
+   "fall_t": 106.8,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 1.85,
+   "rope_until_t": 10,
+   "other_people": true,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "not_visible": [
+    [
+     13.4,
+     14.6
+    ]
+   ],
+   "other_falls": [
+    {
+     "t": 17.3,
+     "type": "wipeout",
+     "confidence": "medium",
+     "end_t": 18.3,
+     "note": "Tips sideways off the wave 17.3-17.5, splash by 17.9. Cross-dissolve 18.3-18.9 to a restart holding the rope."
+    },
+    {
+     "t": 39.9,
+     "type": "drop",
+     "confidence": "low",
+     "end_t": 40.8,
+     "note": "Drifts off the back of the wave and sinks at 39.9-40.2 while small and far, gone by 40.5; low drama, could be a lost-wave sink. Dissolve 40.8-41.5 to another restart with the rope."
+    }
+   ],
+   "note": "Masters. An edited 108 s compilation of several runs with cross-dissolves and an underexposed, dim image. Starts with a deep-water start (rope until about 10; a jet ski is behind him at 0-2 and 44). A boat occupant blocks part of the view at 13.4-14.6. Name-graphic overlays at 10, 12-30 and 103-108. Ends with him settling waist-deep at about 106.8 as the boat slows and the rope is pulled in, which looks deliberate.",
+   "changes": [
+    {
+     "field": "riding",
+     "from": null,
+     "to": [
+      [
+       1.0,
+       17.3
+      ],
+      [
+       18.9,
+       39.9
+      ],
+      [
+       41.5,
+       106.8
+      ]
+     ],
+     "why": "Edited compilation: after each dissolve the rider is already standing with the rope (19.0, 41.5).",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "other_falls",
+     "from": [
+      {
+       "t": 17.3,
+       "note": "Tips sideways off the wave 17.3-17.5, splash by 17.9. Cross-dissolve 18.3-18.9 to a restart holding the rope."
+      },
+      {
+       "t": 39.9,
+       "note": "Drifts off the back of the wave and sinks at 39.9-40.2 while small and far, gone by 40.5; low drama, could be a lost-wave sink. Dissolve 40.8-41.5 to another restart with the rope."
+      }
+     ],
+     "to": [
+      {
+       "t": 17.3,
+       "type": "wipeout",
+       "confidence": "medium",
+       "end_t": 18.3,
+       "note": "Tips sideways off the wave 17.3-17.5, splash by 17.9. Cross-dissolve 18.3-18.9 to a restart holding the rope."
+      },
+      {
+       "t": 39.9,
+       "type": "drop",
+       "confidence": "low",
+       "end_t": 40.8,
+       "note": "Drifts off the back of the wave and sinks at 39.9-40.2 while small and far, gone by 40.5; low drama, could be a lost-wave sink. Dissolve 40.8-41.5 to another restart with the rope."
+      }
+     ],
+     "why": "17.3 tips off the wave into the water (wipeout); 39.9 is a small, far sink off the back of the wave (low-confidence drop). end_t = dissolve start.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "starts",
+     "from": null,
+     "to": [
+      0.0
+     ],
+     "why": "Opens on a deep-water start; standing by about 1.0.",
+     "by": "review (detections + frames)"
+    }
+   ],
+   "riding": [
+    [
+     1.0,
+     17.3
+    ],
+    [
+     18.9,
+     39.9
+    ],
+    [
+     41.5,
+     106.8
+    ]
+   ],
+   "starts": [
+    0.0
+   ]
+  },
+  {
+   "id": "CflCI7elmP8",
+   "stratum": "short_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 40.5,
+   "rope_until_t": 0.8,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Still riding at the cut despite the short 40.5 s length; fade 40.3-40.5. The dropped rope handle trails in frame until about 4 s and again at 37-38.",
+   "changes": []
+  },
+  {
+   "id": "-lOZsULu0Qs",
+   "stratum": "short_continental",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "unclear",
+   "riding_start_t": 0.07,
+   "riding_end_t": 45.1,
+   "fall_t": 45.1,
+   "fall_confidence": "low",
+   "rider_visible_after": true,
+   "footage_after_s": 1.85,
+   "rope_until_t": 0.9,
+   "other_people": true,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim, hazy backlight with a large name banner bottom-left. Rider crouches low from 44.0, then at 45.0-45.2 sinks to a seated position in the foam and stays chest-deep and visible until the fade (46.7-46.95). Smooth, so it may be a deliberate sink, but it could be a slow loss of the wave; not decidable. A boat occupant is partly visible at right. No outro.",
+   "changes": []
+  },
+  {
+   "id": "9_YK9jvMAog",
+   "stratum": "short_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 31.13,
+   "rope_until_t": 0.8,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": true,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim at dusk, rider silhouetted against a pale sky. Still riding at the cut despite the short 31 s length; fade 30.9-31.13.",
+   "changes": []
+  },
+  {
+   "id": "wuIf5u6Jc0I",
+   "stratum": "short_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 32.63,
+   "rope_until_t": 1,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim, low camera with the blue boat deck in the foreground. Rider small and far, especially 24-29 s (tiny on the wave). Upright at the cut; fade 32.3-32.6. Short 32.7 s pass.",
+   "changes": []
+  },
+  {
+   "id": "ovjDubukpXE",
+   "stratum": "random_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 50.52,
+   "rope_until_t": 0.8,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Overcast lake. Ends upright with a fade 50.3-50.5. The tow rope hangs from the tower at left (not held).",
+   "changes": []
+  },
+  {
+   "id": "X7sK5-FBgtQ",
+   "stratum": "random_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 41.17,
+   "rope_until_t": 0.3,
+   "other_people": true,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "not_visible": [
+    [
+     0.5,
+     1.4
+    ]
+   ],
+   "other_falls": [],
+   "note": "Phone video inset in a black frame, filmed by a passenger whose knees are in the foreground all pass. At 0.5-1.4 the camera points at the passenger's legs and the rider is hidden. Upright at the cut; fade 40.9-41.2.",
+   "changes": []
+  },
+  {
+   "id": "aPlEiTW9l10",
+   "stratum": "short_continental",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.03,
+   "riding_end_t": 38.4,
+   "fall_t": 38.4,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.4,
+   "rope_until_t": 1.1,
+   "other_people": true,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim. Spin or shuvit at 37.5-38.2, board sideways under a crouched rider at 38.4, falls into the water at 38.5, briefly visible in the splash at 38.6 before the fade (38.6-38.84). A red kayak is in the background at 3-6 s. No outro.",
+   "changes": []
+  },
+  {
+   "id": "Ise_dJTXMZs",
+   "stratum": "short_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.03,
+   "riding_end_t": 38,
+   "fall_t": 38,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.67,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim. Spin at 36.8-37.9, board separates with arms up at 38.0, falls backward at 38.1-38.2, in the water at 38.3-38.4 (partly visible). Fade 38.4-38.67. Already riding without the rope at the first frame.",
+   "changes": []
+  },
+  {
+   "id": "HgjUqF-1K8k",
+   "stratum": "short_continental",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 41.3,
+   "fall_t": 41.3,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.74,
+   "rope_until_t": 1.4,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Skim at golden hour. Arm up and tipping over at 41.24-41.34, going down sideways at 41.4, in the water at 41.5-41.6; fade 41.7-42.0. The tow rope hangs from the tower at left. Large name overlay at bottom-left. No outro.",
+   "changes": []
+  },
+  {
+   "id": "EIL0DHHcmac",
+   "stratum": "short_online",
+   "batch": 3,
+   "labeled_by": "annotator, batch 3",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 36.04,
+   "rope_until_t": 0.9,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Pro women skim. Upright at the cut despite the short 36 s length; fade 35.8-36.04. The rope coil on the boat deck is in the lower right foreground.",
+   "changes": []
+  },
+  {
+   "id": "C1zBoUJgpO8",
+   "stratum": "short_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 39.11,
+   "rope_until_t": 1.2,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Low-angle camera, rider centered against blue sky. Holds rope until ~1.1 then throws it. Rides upright through a fade to black from ~38.8 to the cut at 39.14.",
+   "changes": []
+  },
+  {
+   "id": "5-i3tc14tlQ",
+   "stratum": "short_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 38.2,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 0.8,
+   "riding_start_t": 0.03,
+   "riding_end_t": 38.2,
+   "rope_until_t": 0.4,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Skim. Leans back on the wave 37.9-38.1, falls backward from 38.2 and hits the water at 38.4 (board still under the feet at first). Splash 38.5-38.6, then fade to black. Rider not clearly visible in the water after.",
+   "changes": []
+  },
+  {
+   "id": "bkdBQ3sfCQs",
+   "stratum": "inperson",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": false,
+   "camera": "mixed",
+   "end_type": "unclear",
+   "unusable_reason": "Multi-camera edited compilation: shore and long-lens shots, drone and in-boat angles intercut, with jet skis and other boats in frame. Not a continuous view from the towing boat.",
+   "other_people": true,
+   "note": "Mixed shore, drone and boat angles of one rider over several runs. A fall appears around 108-110 s, filmed from a shore or chase angle. Not labeled further.",
+   "changes": []
+  },
+  {
+   "id": "cX8ylAYoy1Q",
+   "stratum": "random_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 52.42,
+   "rope_until_t": 0.4,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Skim. Horizon tilts and a tower pole sometimes shows at the right edge. Rider throws the rope at ~0.4 and ends upright through the fade (52.2-52.45).",
+   "changes": []
+  },
+  {
+   "id": "d8GqZsTHvSg",
+   "stratum": "random_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 55.05,
+   "rope_until_t": 0.4,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Skim. Boat deck visible at the bottom, and a tow rope hangs from the tower across the left side for the whole pass (not held). Upright through the fade at 54.8-55.09.",
+   "changes": []
+  },
+  {
+   "id": "pr6AdFm6MJU",
+   "stratum": "short_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 36.4,
+   "rope_until_t": 0.6,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Tall rider who fills much of the frame height. Throws the rope at ~0.6 and rides upright through the fade from ~36.2.",
+   "changes": []
+  },
+  {
+   "id": "YyLatIuWObo",
+   "stratum": "short_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "unclear",
+   "fall_t": 30.3,
+   "fall_confidence": "low",
+   "rider_visible_after": true,
+   "footage_after_s": 0.15,
+   "riding_start_t": 0.07,
+   "riding_end_t": 30.3,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": true,
+   "note": "Sunset, rider backlit and silhouetted. Short pass (30.5 s). From ~29.3 the rider stands relaxed with arms down and drifts back off the wave, getting smaller. At 30.3 he is sinking behind the lip, knees going under, during the fade to the cut at 30.46. Not decidable between lost wave and deliberate end. No rope seen at start.",
+   "changes": []
+  },
+  {
+   "id": "LD4OdTi0Vig",
+   "stratum": "random_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 46.55,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.6,
+   "riding_start_t": 0.07,
+   "riding_end_t": 46.55,
+   "rope_until_t": 0.6,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Catches the lip at 46.45 and pitches forward from 46.55, diving head-first by 46.75. In the water with the board launched at 46.85-46.95, then fade to the cut at 47.18. A rolled-up pad or hose lies on the swim deck at the bottom from ~24-30 s.",
+   "changes": []
+  },
+  {
+   "id": "YJoH0HPSPKk",
+   "stratum": "random_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 49.95,
+   "rope_until_t": 0.6,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Junior rider with the boat deck at the bottom. Throws the rope at ~0.6 and it falls onto the deck. Mid-carve with arms out at 49.75 but still up through the fade to the cut at 49.98.",
+   "changes": []
+  },
+  {
+   "id": "nxNPo-xX3m8",
+   "stratum": "random_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 49.52,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Already riding with no rope at the start. Brief wobble at ~48.1 (one foot near the water), recovered by 48.2. Crouched and still on the board through the fade at 49.3-49.55.",
+   "changes": []
+  },
+  {
+   "id": "8akP5LdTw-c",
+   "stratum": "short_continental",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 41.6,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 1.6,
+   "riding_start_t": 0.07,
+   "riding_end_t": 41.6,
+   "rope_until_t": 0.6,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Skim, no outro. Loses balance at 41.5 with arms flung up, falling into the wave by 41.6 and in the water by 41.8. Hidden in spray after; the loose board is visible 42.1-42.4. Fade to black to the cut at 43.18. A large name lower-third covers the rider's legs and board for most of the pass.",
+   "changes": []
+  },
+  {
+   "id": "K7z207NGeHo",
+   "stratum": "inperson",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "mixed",
+   "end_type": "wipeout",
+   "fall_t": 89,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 0.55,
+   "riding_start_t": 0,
+   "riding_end_t": 89,
+   "rope_until_t": 2.2,
+   "not_visible": [
+    [
+     33.6,
+     35.2
+    ],
+    [
+     36.2,
+     38.6
+    ],
+    [
+     64,
+     64.5
+    ]
+   ],
+   "other_falls": [
+    {
+     "t": 35.3,
+     "type": "drop",
+     "confidence": "low",
+     "end_t": 38.1,
+     "note": "End of run 1: rider rides over the back of the wave at ~33.5. Head and torso are cut off by the top of the frame 33.6-35.2. She sinks upright to chest depth behind the wave 35.2-35.9 and is far behind by 36.2. Lost wave vs deliberate sink not decidable (low confidence). Empty water follows, then a cross-dissolve at ~38.1-38.6 into run 2, which starts with the rope (held until ~39.7)."
+    },
+    {
+     "t": 63.4,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 64.0,
+     "note": "End of run 2: off balance in the whitewater at 63.3, falls at 63.4 and is in the water by 63.56. Briefly visible in the splash, then gone by 63.8 (high confidence). Cross-dissolve at ~64.0-64.5 into run 3, which starts with the rope (held until ~66.4)."
+    }
+   ],
+   "other_people": true,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Edited in-person video: three runs by the same rider joined by cross-dissolves at ~38.3 and ~64.2 (shot detection missed them), with animated graphic overlays. Final run: crouched low from 88.0, sits back onto the board at 89.0 and goes in by 89.13. This could be a deliberate sit-down, but it looks like a backward fall. A jet ski is in the background around 34-36 s. Riding intervals are roughly 0-35.2, 38.6-63.4 and 64.5-89.0.",
+   "changes": [
+    {
+     "field": "riding",
+     "from": null,
+     "to": [
+      [
+       0.0,
+       35.2
+      ],
+      [
+       38.6,
+       63.4
+      ],
+      [
+       64.5,
+       89.0
+      ]
+     ],
+     "why": "Three runs joined by cross-dissolves (annotator gave these intervals in the note); riding split at each run end.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "other_falls",
+     "from": [
+      {
+       "t": 35.3,
+       "note": "End of run 1: rider rides over the back of the wave at ~33.5. Head and torso are cut off by the top of the frame 33.6-35.2. She sinks upright to chest depth behind the wave 35.2-35.9 and is far behind by 36.2. Lost wave vs deliberate sink not decidable (low confidence). Empty water follows, then a cross-dissolve at ~38.1-38.6 into run 2, which starts with the rope (held until ~39.7)."
+      },
+      {
+       "t": 63.4,
+       "note": "End of run 2: off balance in the whitewater at 63.3, falls at 63.4 and is in the water by 63.56. Briefly visible in the splash, then gone by 63.8 (high confidence). Cross-dissolve at ~64.0-64.5 into run 3, which starts with the rope (held until ~66.4)."
+      }
+     ],
+     "to": [
+      {
+       "t": 35.3,
+       "type": "drop",
+       "confidence": "low",
+       "end_t": 38.1,
+       "note": "End of run 1: rider rides over the back of the wave at ~33.5. Head and torso are cut off by the top of the frame 33.6-35.2. She sinks upright to chest depth behind the wave 35.2-35.9 and is far behind by 36.2. Lost wave vs deliberate sink not decidable (low confidence). Empty water follows, then a cross-dissolve at ~38.1-38.6 into run 2, which starts with the rope (held until ~39.7)."
+      },
+      {
+       "t": 63.4,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 64.0,
+       "note": "End of run 2: off balance in the whitewater at 63.3, falls at 63.4 and is in the water by 63.56. Briefly visible in the splash, then gone by 63.8 (high confidence). Cross-dissolve at ~64.0-64.5 into run 3, which starts with the rope (held until ~66.4)."
+      }
+     ],
+     "why": "Typed from the frames: 35.3 is a slow sink behind the wave (lost wave vs deliberate, low), 63.4 a clear fall. end_t = dissolve start.",
+     "by": "review (detections + frames)"
+    }
+   ],
+   "riding": [
+    [
+     0.0,
+     35.2
+    ],
+    [
+     38.6,
+     63.4
+    ],
+    [
+     64.5,
+     89.0
+    ]
+   ]
+  },
+  {
+   "id": "aKVax8_wwFg",
+   "stratum": "short_continental",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 44.8,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 1.2,
+   "riding_start_t": 0.03,
+   "riding_end_t": 44.8,
+   "rope_until_t": 0.1,
+   "not_visible": [
+    [
+     0.03,
+     1.4
+    ]
+   ],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": true,
+   "note": "No outro, golden-hour backlight with the rider fairly dark. The camera frames only the legs for the first ~1.4 s (torso out of frame), and the rope handle is barely visible at 0.03. Leans back reaching for the water 44.6-44.8, falls backward 44.9-45.0 and is in the water by 45.1-45.2. Spray only after 45.3; fade to the cut at 46.01.",
+   "changes": []
+  },
+  {
+   "id": "hDrxtvHGLRs",
+   "stratum": "short_continental",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 39.24,
+   "rope_until_t": 0.6,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "No outro. Overcast. The tow rope from the tower swings into the right edge at times (not held). Upright through the fade from ~39.0 to the cut at 39.27.",
+   "changes": []
+  },
+  {
+   "id": "NVNh6AscigI",
+   "stratum": "inperson",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 56.7,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 1.65,
+   "riding_start_t": 0.03,
+   "riding_end_t": 56.7,
+   "rope_until_t": 5.5,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Holds the rope for the first ~5.5 s, with a CWSA online series banner over the top until ~5. A sponsor chevron logo overlays the board area. Leans back after a hack at 56.6 and is swallowed by the lip at 56.7-56.8. Only spray follows, with the loose board visible 57.6-58.2. Long tail to the cut at 58.36.",
+   "changes": []
+  },
+  {
+   "id": "NGXoYgMeDfg",
+   "stratum": "short_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "unclear",
+   "fall_t": 39.6,
+   "fall_confidence": "low",
+   "rider_visible_after": true,
+   "footage_after_s": 0.35,
+   "riding_start_t": 0.07,
+   "riding_end_t": 39.6,
+   "rope_until_t": 0.9,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "note": "Skim, low sun and partly backlit. A loose tow rope lies across the bottom of the frame all pass. Crouched spinning trick in heavy whitewater 38.8-39.4, still on the board at 39.3. At 39.7-39.9 she is upright but sunk to the waist in foam, arms out, with no board visible. Could be a fall or still riding low in the foam during the fade to the cut at 39.97.",
+   "changes": []
+  },
+  {
+   "id": "jxL5tJ0Rq-M",
+   "stratum": "short_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 30.63,
+   "rope_until_t": 0.4,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Short pass (30.7 s) but the rider is still upright at the cut. Throws the rope at ~0.4, and the tow rope later hangs in at the left edge. Fade from ~30.4.",
+   "changes": []
+  },
+  {
+   "id": "SKARLMbh4ME",
+   "stratum": "random_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 58.73,
+   "rope_until_t": 1.1,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "note": "Pro skim. Wide fixed-looking camera with the rider small and moving around the frame. Rope trails off at the right after ~1.1. Upright through the fade from ~58.5 to the cut at 58.76.",
+   "changes": []
+  },
+  {
+   "id": "OFFNTsGVAQg",
+   "stratum": "short_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "fall_t": 38.4,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.5,
+   "riding_start_t": 0.07,
+   "riding_end_t": 38.4,
+   "rope_until_t": 0.6,
+   "not_visible": [],
+   "other_falls": [],
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Shove-it attempt: the board spins out ahead at 38.3 and the rider lands beside it in the water at 38.4. Waist-deep and visible 38.45-38.77, then fade to the cut at 38.91. The thrown rope swings across the frame 0.6-1.9.",
+   "changes": []
+  },
+  {
+   "id": "goOoufKIs6M",
+   "stratum": "short_online",
+   "batch": 4,
+   "labeled_by": "annotator, batch 4",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "unclear",
+   "fall_t": 30.1,
+   "fall_confidence": "low",
+   "rider_visible_after": true,
+   "footage_after_s": 1.1,
+   "riding_start_t": 0.07,
+   "riding_end_t": 30.1,
+   "rope_until_t": 0.5,
+   "not_visible": [
+    [
+     0.75,
+     0.9
+    ]
+   ],
+   "other_falls": [],
+   "other_people": true,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Short pass (31.2 s). A boat occupant's head and arms are in frame 0.6-2.3 coiling the rope and briefly block the rider at ~0.8. Crouched low 28.8-29.9, she slips over the back of the wave and kneels into the water by 30.1-30.2, smiling. Head and shoulders stay visible behind the wave until the fade at 31.0. Lost wave vs deliberate sink is not decidable.",
+   "changes": []
+  },
+  {
+   "id": "aZgCY2N8ebU",
+   "stratum": "random_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 68.4,
+   "rope_until_t": 0.8,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Pro men skim, overcast lake. Holds handle until ~0.8 s then tosses it. Rider kept centered and large the whole pass. Rides upright into the fade-out from ~68.2 s, last tile 68.40 still standing.",
+   "changes": []
+  },
+  {
+   "id": "Vf2ogwTMT0c",
+   "stratum": "random_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "steady",
+   "riding_start_t": 0.03,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 49.62,
+   "rope_until_t": 1,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Pro women surf, hazy gray sky. Rope thrown away 0.77-1.03 s. Crouches low on several turns (12, 36 s), not falls. Upright through the fade from ~49.3 s.",
+   "changes": []
+  },
+  {
+   "id": "aXPW7EqRLKU",
+   "stratum": "random_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.03,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 55.22,
+   "rope_until_t": 0.8,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Pro men skim, brown water and overcast sky, close framing (rider often more than a third of frame height). Handle released ~0.6-0.8 s. Upright through the fade from ~55.0 s.",
+   "changes": []
+  },
+  {
+   "id": "EGCos2SLtac",
+   "stratum": "short_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "wipeout",
+   "fall_t": 36.8,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.5,
+   "riding_end_t": 36.8,
+   "rope_until_t": 0.7,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Amateur men surf. Rope tossed ~0.6-0.8 s. Short pass ending in a forward wipeout: 36.70 pitched forward over the nose, 36.80 board separating and body going down, 36.97 rider in the water with the board loose; video fades and cuts at 37.30.",
+   "changes": []
+  },
+  {
+   "id": "GN21Ewf43mw",
+   "stratum": "short_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.03,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 37,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Outlaw men skim. Rope hangs from the tower through the whole pass (not held, no rope_until). Boat side is in the lower right of the frame. Short pass (37 s) but the rider is still standing on the board through the fade (36.8-36.9), so the edit probably trimmed it rather than a fall.",
+   "changes": []
+  },
+  {
+   "id": "4UYsSwR_sPU",
+   "stratum": "inperson",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 64.98,
+   "rope_until_t": 9.8,
+   "other_people": true,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Sunny reservoir with a beach. Rider holds the rope much longer than usual (still holding at 9.5 s, rope flying at 10.0 s). Beachgoers and a jet ski are tiny in the background early on. Ends standing upright, relaxed, with a 'FOLLOW US NOW' overlay fading in; no fade to black before the cut at 65.02.",
+   "changes": []
+  },
+  {
+   "id": "nA8pgGNO-Pc",
+   "stratum": "inperson",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": false,
+   "unusable_reason": "Multi-shot promo edit: shots from shore and from a second boat (towing boat seen side-on), a black gap at ~30 s, the rider in the water at ~40-46 s, crowd shots and an outro of a boat bow. Not a single continuous aft-facing pass from the towing boat.",
+   "camera": "mixed",
+   "end_type": "unclear",
+   "other_people": true,
+   "note": "Pro women surf highlight edit with many cuts (the NEW SHOT flag at 31.99 s plus several others). Only ~10-28 s is aft-facing from the towing boat. Could be cut into a short segment, but not labeled as a pass.",
+   "changes": []
+  },
+  {
+   "id": "9fJ8Om3-6vA",
+   "stratum": "short_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "steady",
+   "riding_start_t": 0.07,
+   "end_type": "unclear",
+   "fall_t": 39.55,
+   "fall_confidence": "low",
+   "rider_visible_after": true,
+   "footage_after_s": 0.22,
+   "riding_end_t": 39.55,
+   "rope_until_t": 0.9,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Amateur women skim, teal water. The boat's stern deck is fixed at the bottom of the frame. Rope released ~0.8-1.07 s. At the very end the rider leans back with the back foot coming off the board (39.54) and sits down toward the water (39.64-39.74) as the fade and cut hit at 39.77. Fall or deliberate sit-down cannot be told from 0.2 s of footage, so the end is unclear. The short 39.8 s pass hints it ended early.",
+   "changes": []
+  },
+  {
+   "id": "M6TWs37I6sQ",
+   "stratum": "short_continental",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "steady",
+   "riding_start_t": 0.07,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 38.1,
+   "rope_until_t": 0.7,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Masters men surf. Low camera shooting into the sun, so the rider is a dark silhouette for the whole pass with heavy spray. Rope released ~0.6-0.8 s. Upright through the fade (37.8-38.1). No outro card, just a fade.",
+   "changes": []
+  },
+  {
+   "id": "NSu-EA5-xRE",
+   "stratum": "short_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "steady",
+   "riding_start_t": 0.03,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 35.57,
+   "rope_until_t": 0.7,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Masters men skim. The boat's brown upholstered stern is fixed in the lower frame, and the red tow rope hangs from the tower across the right side all pass. Handle tossed ~0.77 s. Rider fairly small and mid-frame. Upright through the fade from ~35.3 s.",
+   "changes": []
+  },
+  {
+   "id": "PwsAUtqlrW4",
+   "stratum": "inperson",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.03,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 45.71,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Masters women skim. Portrait phone video pillarboxed in a 16:9 frame (picture only about 610 px wide in the center), with the boat stern in the lower third. No rope visible at the start. Rider upright in the last frame (45.71). No fade, hard cut (long_tail).",
+   "changes": []
+  },
+  {
+   "id": "Q7aiW7I740c",
+   "stratum": "short_continental",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "steady",
+   "riding_start_t": 0.03,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 43.51,
+   "rope_until_t": 0.3,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Amateur women surf. Low camera against a bright overcast sky, so the rider in a dark wetsuit is near-silhouette. The name overlay covers the board area much of the time. Rope released ~0.27 s. Near the end (42.5-43.4) the rider stands tall and drifts a little further back, but stays on the board through the fade. No outro.",
+   "changes": []
+  },
+  {
+   "id": "kF13aNrw9oU",
+   "stratum": "random_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 55.62,
+   "rope_until_t": 0.4,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Pro men skim, gray overcast. NEW SHOT flags appear at 0.30, 2.07, 49.72 and 52.72 s, but the footage looks continuous there (probably exposure jumps), worth checking. Rope released ~0.3-0.5 s. Ends upright with no fade; last tile 55.62 shows the rider still standing.",
+   "changes": []
+  },
+  {
+   "id": "ipYkctoEQOo",
+   "stratum": "short_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "wipeout",
+   "fall_t": 37.4,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 1.34,
+   "riding_end_t": 37.4,
+   "rope_until_t": 1.3,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Outlaw men surf. Footage is badly overexposed (washed-out white water and sky; the board is barely visible), a hard case for the detector. Rope visible until ~1.3 s. Big air at ~36.0 s, lands crouched around 36.6, then pitches forward and falls behind the wave (shrinks fast 37.1-37.5), twisting into the water by 37.5-37.7; head and shoulders in the water at 37.8-38.1, then whited out. The exact moment the board is lost is hard to see because of the exposure.",
+   "changes": []
+  },
+  {
+   "id": "hkt-dEtOgB0",
+   "stratum": "short_continental",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 44.28,
+   "rope_until_t": 0.7,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Amateur men surf. Square video pillarboxed in a 16:9 frame (picture about 560 px wide) under a dark cloudy sky. Handle tossed ~0.6-0.8 s. Upright through the fade from ~44.0 s. No outro.",
+   "changes": []
+  },
+  {
+   "id": "qvbV4z4S1W4",
+   "stratum": "random_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 50.02,
+   "rope_until_t": 0.7,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Masters women skim, sunny. Rope released ~0.6-0.8 s. Rides crouched low for the last ~3 s (47-50 s), which is not a fall. Still on the board through the fade (49.8-50.0).",
+   "changes": []
+  },
+  {
+   "id": "aWsZco6AE-A",
+   "stratum": "short_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 28.83,
+   "rope_until_t": 0.6,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Pro men surf. The video is a small window (about 800x400 px) in the middle of a black frame, so the rider is tiny in absolute pixels. A boat occupant's arm is briefly in frame at ~2.3 s. Very short pass (28.9 s), but grabbed frames at 28.55 and 28.80 show the rider still standing on the board into the fade, so it was trimmed, not a fall.",
+   "changes": []
+  },
+  {
+   "id": "6aglV8A3jPM",
+   "stratum": "short_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "deliberate_drop",
+   "fall_t": 38.9,
+   "fall_confidence": "low",
+   "rider_visible_after": true,
+   "footage_after_s": 0.24,
+   "riding_end_t": 38.9,
+   "rope_until_t": 1.3,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Outlaw women skim. Holds the rope until ~1.3 s, and it stays slack in frame for a while. At the end the board turns (38.7), the rider stands upright on the tail (38.85), then sinks to thigh and waist depth (39.0-39.1) as the video fades and cuts at 39.14. The upright, controlled posture suggests a deliberate sink-out, but losing the wave cannot be ruled out in 0.24 s, so treat it as a rider-down event either way.",
+   "changes": []
+  },
+  {
+   "id": "Rp3Tp7po8EM",
+   "stratum": "short_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.07,
+   "end_type": "upright_at_cut",
+   "riding_end_t": 37.64,
+   "rope_until_t": 0.6,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Amateur women skim, hazy evening light. Rope released ~0.6-0.8 s. At ~3.5-4.1 s the rider is at the left edge and partly cut off (still visible). Crouched riding at 34-36 s, then upright through the fade (37.4-37.6).",
+   "changes": []
+  },
+  {
+   "id": "dBg6zZvfKTs",
+   "stratum": "random_online",
+   "batch": 5,
+   "labeled_by": "annotator, batch 5",
+   "usable": true,
+   "camera": "handheld",
+   "riding_start_t": 0.03,
+   "end_type": "deliberate_drop",
+   "fall_t": 60.8,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 5.3,
+   "riding_end_t": 60.8,
+   "rope_until_t": 1.5,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "not_visible": [],
+   "other_falls": [],
+   "note": "Amateur women skim, sunny river. Holds the handle until ~1.5 s. From ~57 s the rider stands tall with hands on her head (looks like an end-of-pass gesture) and drifts back off the wave. She sinks into the water behind the wave at ~60.8 s (thigh-deep at 60.9, nearly hidden behind the whitewater at 61.15). After that the camera keeps filming the empty wake, with the rider only a distant dot at times, until the cut at 66.10. Over 5 s of post-drop footage, useful for alert latency.",
+   "changes": []
+  },
+  {
+   "id": "b0kb7Th9LVw",
+   "stratum": "inperson",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0,
+   "riding_end_t": 88.96,
+   "rope_until_t": 0.5,
+   "not_visible": [
+    [
+     55.2,
+     56
+    ]
+   ],
+   "other_falls": [
+    {
+     "t": 19.85,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 21.3,
+     "note": "WIPEOUT, not a recovery: board kicks out on a turn at 19.8-19.9, rider airborne and into the water by 20.3, loose board flies at 20.5. Shot then cross-dissolves (21.3-22.2) into a NEW pass where the rider is up on the rope. Unflagged multi-shot compilation."
+    }
+   ],
+   "other_people": true,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "note": "Multi-shot compilation (not flagged): three shots of the same rider joined by dissolves at ~21.3-22.2 and ~55.2-56.0. Shot 1 (0-20.3) ends in a wipeout at ~19.85. Shot 2 (22.0-55.2) holds the rope until ~26, then rides and is still up at the dissolve. Shot 3 (56.0-89.0) holds the rope until ~68, gets dusky and dark, and is upright at the hard cut after a spin at 87.9-88.4 (crouch at 88.4, not a fall). Jet ski in the background from 14 to 54 s.",
+   "changes": [
+    {
+     "field": "riding",
+     "from": null,
+     "to": [
+      [
+       0.0,
+       19.85
+      ],
+      [
+       22.2,
+       55.2
+      ],
+      [
+       56.0,
+       88.96
+      ]
+     ],
+     "why": "Three shots joined by dissolves (21.3-22.2, 55.2-56.0); the first ends in a wipeout. Riding split at the dissolves.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "other_falls",
+     "from": [
+      {
+       "t": 19.85,
+       "note": "WIPEOUT, not a recovery: board kicks out on a turn at 19.8-19.9, rider airborne and into the water by 20.3, loose board flies at 20.5. Shot then cross-dissolves (21.3-22.2) into a NEW pass where the rider is up on the rope. Unflagged multi-shot compilation."
+      }
+     ],
+     "to": [
+      {
+       "t": 19.85,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 21.3,
+       "note": "WIPEOUT, not a recovery: board kicks out on a turn at 19.8-19.9, rider airborne and into the water by 20.3, loose board flies at 20.5. Shot then cross-dissolves (21.3-22.2) into a NEW pass where the rider is up on the rope. Unflagged multi-shot compilation."
+      }
+     ],
+     "why": "Confirmed by eye (in the water by 20.5); end_t = dissolve start.",
+     "by": "review (detections + frames)"
+    }
+   ],
+   "riding": [
+    [
+     0.0,
+     19.85
+    ],
+    [
+     22.2,
+     55.2
+    ],
+    [
+     56.0,
+     88.96
+    ]
+   ]
+  },
+  {
+   "id": "WFE-3U9S5iw",
+   "stratum": "short_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 22.4,
+   "fall_t": 22.4,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 0.45,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Short pass (22.9 s). Rider loses balance with arms flailing from ~22.3 and falls backward off the board by 22.56. Fade to black starts ~22.6, so the rider is visible only dimly going into the water. Rope swings from the tower and is not held.",
+   "changes": []
+  },
+  {
+   "id": "YjY8Ein6ODI",
+   "stratum": "short_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 38.57,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Short pass (38.6 s), but the rider is still standing at the fade (38.3-38.6), feet in spray with the board barely visible. A sink right after the cut cannot be ruled out. Low confidence that this is a clean upright end.",
+   "changes": []
+  },
+  {
+   "id": "xD1ID3_tYi4",
+   "stratum": "short_continental",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 41.7,
+   "fall_t": 41.7,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 2.95,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "note": "Skim. Air trick at 41.2-41.5, the landing fails at 41.6, the rider falls backward into the wave face at ~41.7 and is swallowed by whitewater by 42.0. The camera keeps filming the empty wave until the fade at 44.4. Boat-mounted view with the boat side visible at right.",
+   "changes": []
+  },
+  {
+   "id": "-Ik4ag_4-Bc",
+   "stratum": "random_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 52.85,
+   "fall_t": 52.85,
+   "fall_confidence": "high",
+   "rider_visible_after": false,
+   "footage_after_s": 1.7,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "note": "Rider slips back off the board at ~52.85 and is in the water by 53.0. Briefly visible in the whitewater until ~53.2, then hidden by the wave. Boat-fixed camera with the stern in the foreground. The rope hangs from the tower and is not held.",
+   "changes": []
+  },
+  {
+   "id": "pbnO-4SV-bE",
+   "stratum": "random_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "deliberate_drop",
+   "riding_start_t": 0.07,
+   "riding_end_t": 61.3,
+   "fall_t": 61.3,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 1.3,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": true,
+   "note": "Skim. The rider waves with an arm up at 61.1-61.3, then sits and sinks into the wake (61.36-61.5). This reads as an intentional end of the pass. Backlit, dark wetsuit. Low tricks and crouches at 40-42 are not falls.",
+   "changes": []
+  },
+  {
+   "id": "dwOMxptkTkU",
+   "stratum": "random_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 59.33,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Ends upright, with a fade from ~59.1. Low camera with a clear sky.",
+   "changes": []
+  },
+  {
+   "id": "v1nfI-VHZmc",
+   "stratum": "short_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 0.03,
+   "riding_end_t": 39.95,
+   "fall_t": 39.95,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 0.2,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Short pass (40.2 s). Spin at 39.3-39.6, the rider lands off-balance and crouches at 39.8-39.9, then topples into the water at ~39.95. The fade starts ~39.9, so there is very little footage after the fall.",
+   "changes": []
+  },
+  {
+   "id": "8wq8LGh7fX0",
+   "stratum": "inperson",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 3.9,
+   "riding_end_t": 61.56,
+   "rope_until_t": 4.9,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "0.03-3.9 is an intro shot of the rider holding a name card (not riding, a different scene). Hard cut to riding at ~3.9, holding the rope until ~4.9. Ends upright at the hard cut.",
+   "changes": []
+  },
+  {
+   "id": "Ub1q67bbX4I",
+   "stratum": "short_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 31.1,
+   "fall_t": 31.1,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 1.2,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Skim. Rider loses balance after a turn and lip move (30.4-31.0), falls backward at ~31.1, and is in the water 31.3-31.9 near the board. Fade from ~32.0. Short pass (32.3 s).",
+   "changes": []
+  },
+  {
+   "id": "8BxDviiyXsU",
+   "stratum": "short_continental",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 3,
+   "riding_end_t": 36.15,
+   "fall_t": 36.15,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 2.35,
+   "rope_until_t": 1,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Starts with the rider lying prone on the board holding the rope (0.07-~1.0, then rope tossed), stands up ~3.0. Board slips out at ~36.15 and the rider steps or falls into the water by 36.3. Visible in the water to ~36.6, then hidden behind the wave until the fade. A board flip trick at ~30 brings the board large into the foreground (not a fall).",
+   "changes": [
+    {
+     "field": "starts",
+     "from": null,
+     "to": [
+      0.07
+     ],
+     "why": "Rider lies or kneels on the board holding the rope until standing at about 3.0 (detector boxes him from 0.07, hence the riding-start conflict).",
+     "by": "review (detections + frames)"
+    }
+   ],
+   "starts": [
+    0.07
+   ]
+  },
+  {
+   "id": "-zvswIeApmY",
+   "stratum": "short_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0.07,
+   "riding_end_t": 32.95,
+   "fall_t": 32.95,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.7,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Skim. Failed shove-it or board trick at 32.7-32.9: the board kicks out and the rider falls forward into the foam at ~32.95, in the water by 33.3, with a loose board visible at 33.4. Fade from ~33.35. Close camera, so the rider's head is often cut off at the top of the frame.",
+   "changes": []
+  },
+  {
+   "id": "AGG2ooQ2Go4",
+   "stratum": "inperson",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 49.78,
+   "rope_until_t": 0.8,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "note": "Overcast. Rider small and distant beyond a large wave face. Ends upright, with a fade from ~49.6.",
+   "changes": []
+  },
+  {
+   "id": "QxB5zmZPbME",
+   "stratum": "inperson",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "wipeout",
+   "riding_start_t": 0,
+   "riding_end_t": 101.3,
+   "fall_t": 101.3,
+   "fall_confidence": "high",
+   "rider_visible_after": true,
+   "footage_after_s": 0.95,
+   "other_falls": [
+    {
+     "t": 35.3,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 36.0,
+     "note": "WIPEOUT (no recovery): rider bends forward and goes down into the whitewater at ~35.3. Shot then dissolves (36.0-36.5) into a new shot already riding."
+    },
+    {
+     "t": 44.8,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 45.6,
+     "note": "WIPEOUT (no recovery): same pattern, falls forward into the wave at ~44.8 and is in the water by 45.0. Dissolve 45.6-46.5 into a new pass with the rider up on the rope."
+    },
+    {
+     "t": 81.7,
+     "type": "wipeout",
+     "confidence": "high",
+     "end_t": 82.1,
+     "note": "WIPEOUT (no recovery): loses balance at ~81.6 and falls into the water at ~81.7, with a loose board in the air at 82.0. Dissolve with interview overlay 82.1-82.8 into a new pass on the rope."
+    }
+   ],
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Multi-shot compilation of one rider: shots joined by dissolves at ~36.0-36.5, ~45.6-46.5 and ~82.1-82.8, plus a hard cut at 99.31. The rider holds the rope at 0-2, 46-56 and 84-88. Four wipeouts in total (35.3, 44.8, 81.7, final 101.3). Final fall: arms flailing at 101.0-101.2, falls backward into the wave at ~101.3, in the water at 101.5-101.7. The outro card fades in from ~102.1.",
+   "changes": [
+    {
+     "field": "riding",
+     "from": null,
+     "to": [
+      [
+       0.0,
+       35.3
+      ],
+      [
+       36.5,
+       44.8
+      ],
+      [
+       46.5,
+       81.7
+      ],
+      [
+       82.8,
+       101.3
+      ]
+     ],
+     "why": "Compilation: riding split at each wipeout and its dissolve (36.0-36.5, 45.6-46.5, 82.1-82.8); the cut at 99.31 is inside one ride.",
+     "by": "review (detections + frames)"
+    },
+    {
+     "field": "other_falls",
+     "from": [
+      {
+       "t": 35.3,
+       "note": "WIPEOUT (no recovery): rider bends forward and goes down into the whitewater at ~35.3. Shot then dissolves (36.0-36.5) into a new shot already riding."
+      },
+      {
+       "t": 44.8,
+       "note": "WIPEOUT (no recovery): same pattern, falls forward into the wave at ~44.8 and is in the water by 45.0. Dissolve 45.6-46.5 into a new pass with the rider up on the rope."
+      },
+      {
+       "t": 81.7,
+       "note": "WIPEOUT (no recovery): loses balance at ~81.6 and falls into the water at ~81.7, with a loose board in the air at 82.0. Dissolve with interview overlay 82.1-82.8 into a new pass on the rope."
+      }
+     ],
+     "to": [
+      {
+       "t": 35.3,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 36.0,
+       "note": "WIPEOUT (no recovery): rider bends forward and goes down into the whitewater at ~35.3. Shot then dissolves (36.0-36.5) into a new shot already riding."
+      },
+      {
+       "t": 44.8,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 45.6,
+       "note": "WIPEOUT (no recovery): same pattern, falls forward into the wave at ~44.8 and is in the water by 45.0. Dissolve 45.6-46.5 into a new pass with the rider up on the rope."
+      },
+      {
+       "t": 81.7,
+       "type": "wipeout",
+       "confidence": "high",
+       "end_t": 82.1,
+       "note": "WIPEOUT (no recovery): loses balance at ~81.6 and falls into the water at ~81.7, with a loose board in the air at 82.0. Dissolve with interview overlay 82.1-82.8 into a new pass on the rope."
+      }
+     ],
+     "why": "All three confirmed by eye; end_t = dissolve start.",
+     "by": "review (detections + frames)"
+    }
+   ],
+   "riding": [
+    [
+     0.0,
+     35.3
+    ],
+    [
+     36.5,
+     44.8
+    ],
+    [
+     46.5,
+     81.7
+    ],
+    [
+     82.8,
+     101.3
+    ]
+   ]
+  },
+  {
+   "id": "NbAyatM4O4A",
+   "stratum": "short_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "steady",
+   "end_type": "wipeout",
+   "riding_start_t": 0.03,
+   "riding_end_t": 39.55,
+   "fall_t": 39.55,
+   "fall_confidence": "medium",
+   "rider_visible_after": true,
+   "footage_after_s": 0.35,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "note": "Skim, filmed from the stern corner with the boat deck large in the foreground. Rider leans back with an arm up through 39.1-39.5, then falls backward and lies in the water by ~39.6 during the fade. Rope hangs from the tower and is not held. Short pass (39.9 s).",
+   "changes": []
+  },
+  {
+   "id": "8UJG8WBsg4I",
+   "stratum": "random_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 49.78,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Skim. Ends upright, with a fade from ~49.5. Rope visible at the fade-in only.",
+   "changes": []
+  },
+  {
+   "id": "p37xz2SbkGU",
+   "stratum": "random_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 54.35,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": true,
+   "note": "Skim. Into the sun, so the rider is partly backlit. Holds the rope at fade-in, and the rope dangles at left at times. Ends upright, with a fade from ~54.1.",
+   "changes": []
+  },
+  {
+   "id": "Oy4WW7NADkY",
+   "stratum": "short_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.07,
+   "riding_end_t": 35.04,
+   "other_people": false,
+   "rider_size": "small",
+   "backlit_or_dark": false,
+   "note": "Short pass (35.1 s) but still upright at the fade (34.8-35.0). A green tow rope hangs vertically through the middle of the frame for the whole pass and sometimes overlaps the rider. Overcast.",
+   "changes": []
+  },
+  {
+   "id": "Sh0QsCVwmJw",
+   "stratum": "random_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 49.52,
+   "other_people": false,
+   "rider_size": "large",
+   "backlit_or_dark": false,
+   "note": "Skim. Many low crouches (8-10, 24-26, 32-34, 42-44) that are tricks, not falls. Arms raised at 46-47. Ends upright, with a fade from ~49.3.",
+   "changes": []
+  },
+  {
+   "id": "_actXhecQdg",
+   "stratum": "short_online",
+   "batch": 6,
+   "labeled_by": "annotator, batch 6",
+   "usable": true,
+   "camera": "handheld",
+   "end_type": "upright_at_cut",
+   "riding_start_t": 0.03,
+   "riding_end_t": 35.37,
+   "other_people": false,
+   "rider_size": "medium",
+   "backlit_or_dark": false,
+   "note": "Low camera with a tilted horizon. Short pass (35.4 s) but upright at the fade (35.1-35.4).",
+   "changes": []
+  }
+ ]
+}

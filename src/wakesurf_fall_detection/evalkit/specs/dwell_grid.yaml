@@ -1,0 +1,25 @@
+# Example sweep over the dwell rule's main timing constants and the detector
+# threshold. 4 x 4 x 3 x 3 = 144 settings, ranked on every tuning set: most
+# warned falls, then most alerted falls, then fewest false alarms while riding.
+# The sealed test sets (cwsa2test, streamstest6) are not listed, and a sweep
+# would skip them if they were.
+# Run from the repo root:
+#   .venv/bin/python -m wakesurf_fall_detection.evalkit sweep \
+#       --spec src/wakesurf_fall_detection/evalkit/specs/dwell_grid.yaml
+tag: yolov8n-960
+config: configs/default.yaml
+base:
+  decision.logic: dwell
+  rider_lock.policy: age
+evaluations:
+  - {name: clips_warm, datasets: [clips], mode: warm}
+  - {name: clips_cold, datasets: [clips], mode: cold}
+  - {name: cwsa_cold, datasets: [cwsa], mode: cold}
+  - {name: cwsa2dev_cold, datasets: [cwsa2dev], mode: cold}
+  - {name: streamsdev_cold, datasets: [streamsdev], mode: cold}
+grid:
+  dwell.vanish_s: [0.1, 0.2, 0.3, 0.4]
+  dwell.confirm_s: [0.3, 0.5, 0.8, 1.2]
+  dwell.return_s: [0.2, 0.3, 0.5]
+  detector.conf: [0.15, 0.25, 0.35]
+decode: never

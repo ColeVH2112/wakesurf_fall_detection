@@ -1,0 +1,845 @@
+[
+ {
+  "seg_id": "Zk8tlCUhqHw",
+  "clip_id": "Zk8tlCUhqHw",
+  "source": "cwsa-Zk8tlCUhqHw",
+  "path": "data/raw/cwsa/Zk8tlCUhqHw.mp4",
+  "f0": 2,
+  "f1": 1578,
+  "fps": 29.97002997002997,
+  "duration_s": 52.586,
+  "kind": "wakesurf",
+  "camera": "handheld (rider kept centered, horizon tilts)",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.389,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    52.586
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Same rider and boat as qqOAsKhFSqs. Ends upright; fade to black from ~52.9. Tow rope hangs from the tower at left (not held).",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1591,
+   "fade_t": 52.686,
+   "cut_t": 52.586
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "yVlVyPybSTI",
+  "clip_id": "yVlVyPybSTI",
+  "source": "cwsa-yVlVyPybSTI",
+  "path": "data/raw/cwsa/yVlVyPybSTI.mp4",
+  "f0": 2,
+  "f1": 1705,
+  "fps": 29.97002997002997,
+  "duration_s": 56.823,
+  "kind": "wakesurf",
+  "camera": "steady (boat-mounted, bow at bottom fixed)",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.268,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.93,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    56.78
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Holds rope handle until ~1.0 s then drops it.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1718,
+   "fade_t": 56.924,
+   "cut_t": 56.823
+  },
+  "falls_in_fade": [
+   {
+    "t": 56.88,
+    "type": "drop",
+    "confidence": "low",
+    "rider_visible_after": true,
+    "post_s": 0.38,
+    "pre_ride_s": 56.88,
+    "starts_riding": true,
+    "note": "End of pass: rider crouches low 56.6-56.9 then sinks into the spray during the fade-out (57.0-57.2). Fall vs deliberate sink not decidable; 0.37 s of footage after."
+   }
+  ]
+ },
+ {
+  "seg_id": "qqOAsKhFSqs",
+  "clip_id": "qqOAsKhFSqs",
+  "source": "cwsa-qqOAsKhFSqs",
+  "path": "data/raw/cwsa/qqOAsKhFSqs.mp4",
+  "f0": 2,
+  "f1": 1269,
+  "fps": 29.97002997002997,
+  "duration_s": 42.276,
+  "kind": "wakesurf",
+  "camera": "handheld (rider kept centered)",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.33,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    42.276
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Same rider and boat as Zk8tlCUhqHw. Ends upright at a hard cut.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1282,
+   "fade_t": 42.376,
+   "cut_t": 42.276
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "s1VkjTS92qQ",
+  "clip_id": "s1VkjTS92qQ",
+  "source": "cwsa-s1VkjTS92qQ",
+  "path": "data/raw/cwsa/s1VkjTS92qQ.mp4",
+  "f0": 2,
+  "f1": 1778,
+  "fps": 29.97002997002997,
+  "duration_s": 59.259,
+  "kind": "wakesurf",
+  "camera": "steady-ish (boat corner fixed at bottom)",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.295,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.63,
+  "discipline": "skim",
+  "riding": [
+   [
+    1.73,
+    59.259
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   0.0
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "0.07-1.8 rider crouched on the board holding the rope (start); stands at ~1.8. Backlit, dark rider, often half hidden in the wave pocket 39-51 s. Ends upright, fade from 59.4.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1790,
+   "fade_t": 59.359,
+   "cut_t": 59.259
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "DDLvts-DerU",
+  "clip_id": "DDLvts-DerU",
+  "source": "cwsa-DDLvts-DerU",
+  "path": "data/raw/cwsa/DDLvts-DerU.mp4",
+  "f0": 2,
+  "f1": 2134,
+  "fps": 29.97002997002997,
+  "duration_s": 71.138,
+  "kind": "wakesurf",
+  "camera": "handheld, low (rider centered), into the sun with lens flare",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.307,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    71.138
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Ends upright, fade from ~71.3.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 2147,
+   "fade_t": 71.238,
+   "cut_t": 71.138
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "qwOtl4UNh2A",
+  "clip_id": "qwOtl4UNh2A",
+  "source": "cwsa-qwOtl4UNh2A",
+  "path": "data/raw/cwsa/qwOtl4UNh2A.mp4",
+  "f0": 2,
+  "f1": 2097,
+  "fps": 29.97002997002997,
+  "duration_s": 69.903,
+  "kind": "wakesurf",
+  "camera": "handheld (rider fills most of the frame height, head sometimes cut off at top)",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.593,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    69.903
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Very large rider. Ends upright at a hard cut.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 2109,
+   "fade_t": 70.003,
+   "cut_t": 69.903
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "UvBRCUQgVGE",
+  "clip_id": "UvBRCUQgVGE",
+  "source": "cwsa-UvBRCUQgVGE",
+  "path": "data/raw/cwsa/UvBRCUQgVGE.mp4",
+  "f0": 2,
+  "f1": 1678,
+  "fps": 29.97002997002997,
+  "duration_s": 55.923,
+  "kind": "wakesurf",
+  "camera": "handheld, low and tilted",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.327,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    55.923
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Ends upright at a hard cut.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1691,
+   "fade_t": 56.023,
+   "cut_t": 55.923
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "MBMoBCQs2yo",
+  "clip_id": "MBMoBCQs2yo",
+  "source": "cwsa-MBMoBCQs2yo",
+  "path": "data/raw/cwsa/MBMoBCQs2yo.mp4",
+  "f0": 1,
+  "f1": 1413,
+  "fps": 29.97002997002997,
+  "duration_s": 47.114,
+  "kind": "wakesurf",
+  "camera": "handheld phone following the rider",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.441,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    -0.0,
+    47.114
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "CAMERA PAN: at 47.6-47.8 the camera swings down onto the boat seats while the rider is still up; 47.8-48.45 shows only the boat interior.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1452,
+   "fade_t": 47.214,
+   "cut_t": 47.114
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "zHS1TDZgp5Q",
+  "clip_id": "zHS1TDZgp5Q",
+  "source": "cwsa-zHS1TDZgp5Q",
+  "path": "data/raw/cwsa/zHS1TDZgp5Q.mp4",
+  "f0": 3,
+  "f1": 1446,
+  "fps": 29.97002997002997,
+  "duration_s": 48.148,
+  "kind": "wakesurf",
+  "camera": "handheld (rider centered)",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.425,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.9,
+  "discipline": "surf",
+  "riding": [
+   [
+    -0.0,
+    48.148
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Ends upright, fade from 48.3.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1458,
+   "fade_t": 48.248,
+   "cut_t": 48.148
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "hw9k329eFeI",
+  "clip_id": "hw9k329eFeI",
+  "source": "cwsa-hw9k329eFeI",
+  "path": "data/raw/cwsa/hw9k329eFeI.mp4",
+  "f0": 2,
+  "f1": 1236,
+  "fps": 29.97002997002997,
+  "duration_s": 41.174,
+  "kind": "wakesurf",
+  "camera": "steady-ish (boat edge fixed at bottom), backlit silhouette",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.36,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.13,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    39.88
+   ]
+  ],
+  "falls": [
+   {
+    "t": 39.88,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": false,
+    "post_s": 1.294,
+    "pre_ride_s": 39.88,
+    "starts_riding": true,
+    "note": "Air trick 39.3-39.5, lands 39.8, goes down into a large spray burst at ~39.95; only a dark speck (head) visible 40.8-41.1. Fade from 41.4. ~1.8 s of footage after.",
+    "post_s_before_fade_cut": 1.79
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Rope handle in hand at 1.0 s.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1251,
+   "fade_t": 41.275,
+   "cut_t": 41.174
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "71SZzPnXDiQ",
+  "clip_id": "71SZzPnXDiQ",
+  "source": "cwsa-71SZzPnXDiQ",
+  "path": "data/raw/cwsa/71SZzPnXDiQ.mp4",
+  "f0": 2,
+  "f1": 1556,
+  "fps": 29.97002997002997,
+  "duration_s": 51.852,
+  "kind": "wakesurf",
+  "camera": "steady-ish (boat edge at bottom right fixed)",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.483,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.53,
+  "discipline": "surf",
+  "riding": [
+   [
+    2.63,
+    51.852
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   0.0
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "0.07-2.7 rider kneeling/crouched on the board after tossing the rope (start). RIDER LEAVES FRAME: from ~50.9 the head is cut off at the top and by ~52.6 the rider has ridden out of the top-left of the frame while still up; 52.6-53.85 shows empty wake.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1614,
+   "fade_t": 51.952,
+   "cut_t": 51.852
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "jT6IYYANL-Q",
+  "clip_id": "jT6IYYANL-Q",
+  "source": "cwsa-jT6IYYANL-Q",
+  "path": "data/raw/cwsa/jT6IYYANL-Q.mp4",
+  "f0": 1,
+  "f1": 2106,
+  "fps": 29.97002997002997,
+  "duration_s": 70.237,
+  "kind": "wakesurf",
+  "camera": "steady (boat-mounted, bow at bottom fixed)",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.289,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    -0.0,
+    70.237
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Same rider and boat as yVlVyPybSTI. Ends upright, fade from 70.4.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 2119,
+   "fade_t": 70.337,
+   "cut_t": 70.237
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "wqiaXS5Vm3s",
+  "clip_id": "wqiaXS5Vm3s",
+  "source": "cwsa-wqiaXS5Vm3s",
+  "path": "data/raw/cwsa/wqiaXS5Vm3s.mp4",
+  "f0": 2,
+  "f1": 1796,
+  "fps": 29.97002997002997,
+  "duration_s": 59.86,
+  "kind": "wakesurf",
+  "camera": "steady (fixed mount looking aft past the boat side; closest to the deployment view)",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.236,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.93,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    59.86
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Medium-small rider. Ends upright mid-trick at the fade (60.0-60.3).",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1809,
+   "fade_t": 59.96,
+   "cut_t": 59.86
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "JUH7BhZgeMQ",
+  "clip_id": "JUH7BhZgeMQ",
+  "source": "cwsa-JUH7BhZgeMQ",
+  "path": "data/raw/cwsa/JUH7BhZgeMQ.mp4",
+  "f0": 2,
+  "f1": 2005,
+  "fps": 29.97002997002997,
+  "duration_s": 66.833,
+  "kind": "wakesurf",
+  "camera": "steady-ish, low, dark exposure",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.269,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    66.833
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Ends upright at the cut.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 2018,
+   "fade_t": 66.934,
+   "cut_t": 66.833
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "5skBlj9-hZU",
+  "clip_id": "5skBlj9-hZU",
+  "source": "cwsa-5skBlj9-hZU",
+  "path": "data/raw/cwsa/5skBlj9-hZU.mp4",
+  "f0": 2,
+  "f1": 1456,
+  "fps": 29.97002997002997,
+  "duration_s": 48.515,
+  "kind": "wakesurf",
+  "camera": "handheld (rider centered)",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.339,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    48.515
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Ends upright, fade from 48.7.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1469,
+   "fade_t": 48.615,
+   "cut_t": 48.515
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "KCHhFMn-4QA",
+  "clip_id": "KCHhFMn-4QA",
+  "source": "cwsa-KCHhFMn-4QA",
+  "path": "data/raw/cwsa/KCHhFMn-4QA.mp4",
+  "f0": 2,
+  "f1": 2042,
+  "fps": 29.97002997002997,
+  "duration_s": 68.068,
+  "kind": "wakesurf",
+  "camera": "handheld (rider centered)",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.41,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    68.068
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Ends upright (last tile 68.0 riding; end sheet not read).",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 2055,
+   "fade_t": 68.168,
+   "cut_t": 68.068
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "bIkkbDn2kY0",
+  "clip_id": "bIkkbDn2kY0",
+  "source": "cwsa-bIkkbDn2kY0",
+  "path": "data/raw/cwsa/bIkkbDn2kY0.mp4",
+  "f0": 2,
+  "f1": 1422,
+  "fps": 29.97002997002997,
+  "duration_s": 47.381,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.355,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 2.43,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    47.18
+   ]
+  ],
+  "falls": [
+   {
+    "t": 47.23,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.151,
+    "pre_ride_s": 47.23,
+    "starts_riding": true,
+    "note": "Loses balance 47.0-47.2, goes in at ~47.3, board flips up 47.4-47.7; head visible in the spray 47.4-47.5. Fade from 47.6; 0.58 s of footage after.",
+    "post_s_before_fade_cut": 0.58
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Holds the rope until ~2-2.5 s.",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1435,
+   "fade_t": 47.481,
+   "cut_t": 47.381
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "j16wwR1e7Lg",
+  "clip_id": "j16wwR1e7Lg",
+  "source": "cwsa-j16wwR1e7Lg",
+  "path": "data/raw/cwsa/j16wwR1e7Lg.mp4",
+  "f0": 2,
+  "f1": 1252,
+  "fps": 29.97002997002997,
+  "duration_s": 41.708,
+  "kind": "wakesurf",
+  "camera": "handheld (rider mostly centered)",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.384,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    41.48
+   ]
+  ],
+  "falls": [
+   {
+    "t": 41.53,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.178,
+    "pre_ride_s": 41.53,
+    "starts_riding": true,
+    "note": "Air trick 40.7-41.1, lands off balance 41.2-41.5 and goes down at ~41.6; head and arms visible 41.7-41.9 in the fade. 0.58 s of footage after.",
+    "post_s_before_fade_cut": 0.58
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "Tow rope from tower crosses the frame at right early on (not held).",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1264,
+   "fade_t": 41.808,
+   "cut_t": 41.708
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "srt0pX5moUo",
+  "clip_id": "srt0pX5moUo",
+  "source": "cwsa-srt0pX5moUo",
+  "path": "data/raw/cwsa/srt0pX5moUo.mp4",
+  "f0": 2,
+  "f1": 1509,
+  "fps": 29.97002997002997,
+  "duration_s": 50.284,
+  "kind": "wakesurf",
+  "camera": "handheld phone",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.402,
+  "other_people": true,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    50.284
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "CAMERA PAN: at 51.55-51.7 the camera swings onto the boat interior while the rider is still up; 51.7-52.0 shows seats and a passenger's leg/arm. Tow rope hangs in frame at left (not held).",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1559,
+   "fade_t": 50.384,
+   "cut_t": 50.284
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "_6MlQ60VOR8",
+  "clip_id": "_6MlQ60VOR8",
+  "source": "cwsa-_6MlQ60VOR8",
+  "path": "data/raw/cwsa/_6MlQ60VOR8.mp4",
+  "f0": 2,
+  "f1": 1412,
+  "fps": 29.97002997002997,
+  "duration_s": 47.047,
+  "kind": "wakesurf",
+  "camera": "steady (boat edge fixed, rider moves across the frame)",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.254,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.93,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    46.88
+   ]
+  ],
+  "falls": [
+   {
+    "t": 46.98,
+    "type": "drop",
+    "confidence": "low",
+    "rider_visible_after": true,
+    "post_s": 0.067,
+    "pre_ride_s": 46.98,
+    "starts_riding": true,
+    "note": "End of pass: crouches at 46.9 and is down in the spray with the board at 47.1-47.3 during the fade-out. Fall vs deliberate sink not decidable; 0.5 s of footage after.",
+    "post_s_before_fade_cut": 0.5
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single labeller (not blind to the pipeline design)",
+  "note": "",
+  "dataset": "cwsa",
+  "batch": "heldout20",
+  "fade_cut": {
+   "f1_before": 1425,
+   "fade_t": 47.147,
+   "cut_t": 47.047
+  },
+  "falls_in_fade": []
+ }
+]

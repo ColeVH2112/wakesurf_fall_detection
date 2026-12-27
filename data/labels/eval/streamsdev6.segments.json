@@ -1,0 +1,887 @@
+[
+ {
+  "seg_id": "bropeAgDHS8_12300_b00",
+  "clip_id": "bropeAgDHS8_12300",
+  "source": "cwsa-stream-bropeAgDHS8",
+  "path": "data/raw/cwsa_streams/bropeAgDHS8_12300.mp4",
+  "f0": 1,
+  "f1": 29618,
+  "fps": 15.0,
+  "duration_s": 1974.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Lake Pleasant, Arizona; 2026 Wild West Shootout Day 1, World Series of Wake Surfing), gray light with little glare on the water. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The whitewash fills the lower middle of the picture, the rider surfs in the upper middle, and the view swings only when the boat turns: 15 of the 25 fallen riders leave over the left edge. The live picture is on screen 2282.933 s of 2400.067 s in 4 spans; non_boat lists the other 117.134 s, three shots of two commentators in front of a banner. The program goes into and out of them by cross-fades of about 3 frames, and there is no hard cut, replay, slate, ad or black frame. The only overlay on the tower camera is a rider-name banner at the lower left (about x50-800 y540-720) for a few seconds at a time; it hides no labeled start or end. No stream freeze of 1 s or more. A crew member's white cap and hands show at the bottom edge between rides, and a jet ski picks up fallen riders. Riders go out of the picture at the side edges and come back with no cut in rides 5, 11 and 15 (see not_visible), and the rises of rides 1, 6 and 19 are out of the picture. The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    61.8,
+    123.73
+   ],
+   [
+    205.33,
+    246.46
+   ],
+   [
+    295.93,
+    307.93
+   ],
+   [
+    369.33,
+    393.53
+   ],
+   [
+    441.13,
+    487.06
+   ],
+   [
+    522.33,
+    536.73
+   ],
+   [
+    596.63,
+    625.73
+   ],
+   [
+    723.83,
+    766.23
+   ],
+   [
+    813.83,
+    837.33
+   ],
+   [
+    898.43,
+    962.8
+   ],
+   [
+    1007.23,
+    1035.23
+   ],
+   [
+    1078.33,
+    1126.23
+   ],
+   [
+    1177.43,
+    1191.93
+   ],
+   [
+    1240.93,
+    1298.27
+   ],
+   [
+    1442.87,
+    1470.2
+   ],
+   [
+    1512.8,
+    1538.33
+   ],
+   [
+    1609.0,
+    1646.27
+   ],
+   [
+    1689.8,
+    1714.4
+   ],
+   [
+    1782.0,
+    1821.27
+   ],
+   [
+    1862.07,
+    1889.93
+   ],
+   [
+    1954.13,
+    1965.6
+   ]
+  ],
+  "falls": [
+   {
+    "t": 123.73,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1850.74,
+    "pre_ride_s": 61.93,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 9,
+    "end_type": "wipeout",
+    "ride": 1,
+    "note": "every frame: board nose sinks 123.67, legs in the foam 123.73, pitches forward 123.80 (kept); last seen at the left edge 132.8"
+   },
+   {
+    "t": 246.46,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1728.01,
+    "pre_ride_s": 41.13,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.9,
+    "end_type": "wipeout",
+    "ride": 2,
+    "note": "every frame: the board runs out ahead 246.53 (kept), body bent forward 246.60-246.73, in the whitewater 246.87; last seen at the left edge 251.4"
+   },
+   {
+    "t": 307.93,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1666.54,
+    "pre_ride_s": 12.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 8.7,
+    "end_type": "wipeout",
+    "ride": 3,
+    "note": "every frame: lands 307.80-307.93, front foot off the board 308.00 (kept), hips drop 308.07; head beside the jet ski to about 316.7"
+   },
+   {
+    "t": 393.53,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1580.94,
+    "pre_ride_s": 24.2,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.8,
+    "end_type": "wipeout",
+    "ride": 4,
+    "note": "every frame: lands 393.47-393.53, board gone 393.60 (kept), goes over head first 393.73-393.93; last seen at the right edge 398.4"
+   },
+   {
+    "t": 487.06,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 1487.41,
+    "pre_ride_s": 45.93,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 9,
+    "end_type": "deliberate_drop",
+    "ride": 5,
+    "note": "every frame: out at the left edge, seen again from 487.13 upright and knee deep (kept), shorts at the water 487.33-487.47, waist deep 487.60-487.87, no pitch; the sink began out of the picture, so the true onset is earlier; last trace at the right edge 496.13"
+   },
+   {
+    "t": 536.73,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1437.74,
+    "pre_ride_s": 14.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.5,
+    "end_type": "wipeout",
+    "ride": 6,
+    "note": "every frame: bent over on the board to 536.73, hips drop 536.80 (kept); head last seen at the right edge 542.33, the board to 542.53"
+   },
+   {
+    "t": 625.73,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1348.74,
+    "pre_ride_s": 29.1,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 16.8,
+    "end_type": "wipeout",
+    "ride": 7,
+    "note": "every frame: front foot slides off 625.80 (kept), falls back 625.93-626.27; head beside the jet ski to about 642.6"
+   },
+   {
+    "t": 766.23,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1208.24,
+    "pre_ride_s": 42.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.3,
+    "end_type": "wipeout",
+    "ride": 8,
+    "note": "every frame: nose dives 766.27, board gone 766.33 (label 766.3 kept), chest deep 766.40; last seen at the left edge 770.6"
+   },
+   {
+    "t": 837.33,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 1137.14,
+    "pre_ride_s": 23.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 10.4,
+    "end_type": "deliberate_drop",
+    "ride": 9,
+    "note": "every frame: board nose visible to 837.33, feet covered 837.40-837.47 (label 837.4 kept), hands to the board 838.1-838.4, no pitch; last seen at the left edge 847.8"
+   },
+   {
+    "t": 962.8,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 1011.67,
+    "pre_ride_s": 64.37,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 13.0,
+    "end_type": "deliberate_drop",
+    "ride": 10,
+    "note": "blind relabel 962.867: at 962.3 foam covers only the board nose, feet and ankles visible to 962.73, feet under 962.80-962.87, shins 963.13, shorts 963.27, no pitch; end moved from 962.3 to 962.87 (see changes); last seen at the right edge 975.9"
+   },
+   {
+    "t": 1035.23,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 939.24,
+    "pre_ride_s": 28.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.2,
+    "end_type": "wipeout",
+    "ride": 11,
+    "note": "every frame: one foot in the water 1035.27, legs split 1035.33-1035.40 (label 1035.3 kept); last seen at the left edge 1039.5"
+   },
+   {
+    "t": 1126.23,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 848.24,
+    "pre_ride_s": 47.9,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.1,
+    "end_type": "deliberate_drop",
+    "ride": 12,
+    "note": "every frame: ankles visible to 1126.33-1126.40, under 1126.47-1126.53 (label 1126.3 kept, good to about 0.15 s), no pitch; last trace at the left edge 1129.4"
+   },
+   {
+    "t": 1191.93,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 782.54,
+    "pre_ride_s": 14.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.5,
+    "end_type": "wipeout",
+    "ride": 13,
+    "note": "every frame: the board edge digs in 1192.00 (kept, both chunks agree), pitches 1192.07-1192.33; last seen at the left edge 1196.5"
+   },
+   {
+    "t": 1298.27,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 676.2,
+    "pre_ride_s": 57.34,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.1,
+    "end_type": "deliberate_drop",
+    "ride": 14,
+    "note": "every frame: foam at the ankles 1298.0, head lowers 1298.33-1298.40 (kept), waist deep 1298.6, no pitch; last trace at the left edge 1301.4"
+   },
+   {
+    "t": 1470.2,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 504.27,
+    "pre_ride_s": 27.33,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.1,
+    "end_type": "wipeout",
+    "ride": 15,
+    "note": "blind relabel 1470.467 (pitching); board turned out from under him 1470.27 (label 1470.267 kept), foot off 1470.33; head last seen at the left edge 1474.40, the board to 1474.80"
+   },
+   {
+    "t": 1538.33,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 436.14,
+    "pre_ride_s": 25.53,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 7.8,
+    "end_type": "wipeout",
+    "ride": 16,
+    "note": "every frame: feet sink as the board runs out ahead 1538.40 (kept), thigh deep 1538.47; head beside the jet ski to about 1546.2"
+   },
+   {
+    "t": 1646.27,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 328.2,
+    "pre_ride_s": 37.27,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.9,
+    "end_type": "wipeout",
+    "ride": 17,
+    "note": "every frame: nose buried 1646.20-1646.27, pitches 1646.33 (kept); last seen at the left edge 1650.2"
+   },
+   {
+    "t": 1714.4,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 260.07,
+    "pre_ride_s": 24.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.1,
+    "end_type": "wipeout",
+    "ride": 18,
+    "note": "every frame: raises both arms 1714.27-1714.40, leans back 1714.47 (kept), topples backward, flat on his back by 1714.73; type changed to wipeout (see changes); last trace at the left edge 1720.6"
+   },
+   {
+    "t": 1821.27,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 153.2,
+    "pre_ride_s": 39.27,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.7,
+    "end_type": "deliberate_drop",
+    "ride": 19,
+    "note": "every frame: on the back of the wave to 1821.27, shins under 1821.33 (kept), waist deep 1821.67-1821.87, no pitch; last seen at the left edge 1825.0"
+   },
+   {
+    "t": 1889.93,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 84.54,
+    "pre_ride_s": 27.86,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.2,
+    "end_type": "deliberate_drop",
+    "ride": 20,
+    "note": "every frame: calves visible to 1889.93, under 1890.00-1890.07 (kept), shorts 1890.13-1890.20, at the left edge, no pitch seen; last trace at the left edge 1893.2"
+   },
+   {
+    "t": 1965.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 8.87,
+    "pre_ride_s": 11.47,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.5,
+    "end_type": "wipeout",
+    "ride": 21,
+    "note": "blind relabel 1965.667, the same frame as the label; last seen at the left edge 1970.2"
+   }
+  ],
+  "starts": [
+   205.33,
+   295.93,
+   369.33,
+   441.13,
+   596.63,
+   723.83,
+   813.83,
+   898.43,
+   1007.23,
+   1078.33,
+   1177.43,
+   1240.93,
+   1442.87,
+   1512.8,
+   1609.0,
+   1689.8,
+   1862.07,
+   1954.13
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [
+   [
+    485.73,
+    487.06
+   ],
+   [
+    1008.83,
+    1012.06
+   ],
+   [
+    1446.73,
+    1446.87
+   ]
+  ],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    61.8,
+    73.2
+   ],
+   [
+    205.33,
+    212.2
+   ],
+   [
+    295.93,
+    300.06
+   ],
+   [
+    369.33,
+    376.63
+   ],
+   [
+    441.13,
+    447.0
+   ],
+   [
+    522.33,
+    527.53
+   ],
+   [
+    596.63,
+    601.33
+   ],
+   [
+    723.83,
+    729.53
+   ],
+   [
+    813.83,
+    819.63
+   ],
+   [
+    898.43,
+    903.43
+   ],
+   [
+    1007.23,
+    1016.03
+   ],
+   [
+    1078.33,
+    1086.13
+   ],
+   [
+    1177.43,
+    1183.93
+   ],
+   [
+    1240.93,
+    1246.03
+   ],
+   [
+    1442.87,
+    1452.86
+   ],
+   [
+    1512.8,
+    1519.63
+   ],
+   [
+    1609.0,
+    1616.36
+   ],
+   [
+    1689.8,
+    1694.3
+   ],
+   [
+    1782.0,
+    1789.68
+   ],
+   [
+    1862.07,
+    1868.36
+   ],
+   [
+    1954.13,
+    1958.16
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 61.8,
+    "start_kind": "unclear",
+    "end": 123.73,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 2,
+    "start": 205.33,
+    "start_kind": "deep_water_start_seen",
+    "end": 246.46,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 3,
+    "start": 295.93,
+    "start_kind": "deep_water_start_seen",
+    "end": 307.93,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 4,
+    "start": 369.33,
+    "start_kind": "deep_water_start_seen",
+    "end": 393.53,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 5,
+    "start": 441.13,
+    "start_kind": "deep_water_start_seen",
+    "end": 487.06,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 6,
+    "start": 522.33,
+    "start_kind": "unclear",
+    "end": 536.73,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 7,
+    "start": 596.63,
+    "start_kind": "deep_water_start_seen",
+    "end": 625.73,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 8,
+    "start": 723.83,
+    "start_kind": "deep_water_start_seen",
+    "end": 766.23,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 9,
+    "start": 813.83,
+    "start_kind": "deep_water_start_seen",
+    "end": 837.33,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 10,
+    "start": 898.43,
+    "start_kind": "deep_water_start_seen",
+    "end": 962.8,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 11,
+    "start": 1007.23,
+    "start_kind": "deep_water_start_seen",
+    "end": 1035.23,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 12,
+    "start": 1078.33,
+    "start_kind": "deep_water_start_seen",
+    "end": 1126.23,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 13,
+    "start": 1177.43,
+    "start_kind": "deep_water_start_seen",
+    "end": 1191.93,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 14,
+    "start": 1240.93,
+    "start_kind": "deep_water_start_seen",
+    "end": 1298.27,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 15,
+    "start": 1442.87,
+    "start_kind": "deep_water_start_seen",
+    "end": 1470.2,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 16,
+    "start": 1512.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 1538.33,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 17,
+    "start": 1609.0,
+    "start_kind": "deep_water_start_seen",
+    "end": 1646.27,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 18,
+    "start": 1689.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 1714.4,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 19,
+    "start": 1782.0,
+    "start_kind": "unclear",
+    "end": 1821.27,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 20,
+    "start": 1862.07,
+    "start_kind": "deep_water_start_seen",
+    "end": 1889.93,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 21,
+    "start": 1954.13,
+    "start_kind": "deep_water_start_seen",
+    "end": 1965.6,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 22 edit(s) in the window",
+  "note": "2026 Wild West Shootout Day 1, stream time 12300-14700.067 s. Boat-camera stretch 0 of the window, file time 0.07-1974.53 s (the program cuts to other cameras before and after). 21 ride(s), 11.67 riding minutes.",
+  "dataset": "streamsdev6",
+  "role": "dev6"
+ },
+ {
+  "seg_id": "bropeAgDHS8_12300_b01",
+  "clip_id": "bropeAgDHS8_12300",
+  "source": "cwsa-stream-bropeAgDHS8",
+  "path": "data/raw/cwsa_streams/bropeAgDHS8_12300.mp4",
+  "f0": 30149,
+  "f1": 30952,
+  "fps": 15.0,
+  "duration_s": 53.53,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Lake Pleasant, Arizona; 2026 Wild West Shootout Day 1, World Series of Wake Surfing), gray light with little glare on the water. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The whitewash fills the lower middle of the picture, the rider surfs in the upper middle, and the view swings only when the boat turns: 15 of the 25 fallen riders leave over the left edge. The live picture is on screen 2282.933 s of 2400.067 s in 4 spans; non_boat lists the other 117.134 s, three shots of two commentators in front of a banner. The program goes into and out of them by cross-fades of about 3 frames, and there is no hard cut, replay, slate, ad or black frame. The only overlay on the tower camera is a rider-name banner at the lower left (about x50-800 y540-720) for a few seconds at a time; it hides no labeled start or end. No stream freeze of 1 s or more. A crew member's white cap and hands show at the bottom edge between rides, and a jet ski picks up fallen riders. Riders go out of the picture at the side edges and come back with no cut in rides 5, 11 and 15 (see not_visible), and the rises of rides 1, 6 and 19 are out of the picture. The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    26.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 26.8,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 26.73,
+    "pre_ride_s": 26.8,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 19.3,
+    "end_type": "wipeout",
+    "ride": 22,
+    "note": "every frame: leaning 2036.67, going down 2036.73 (kept), on his back 2036.93; head a dark dot beside the jet ski to about 2056.0"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    1.37
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 22,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 26.8,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 22 edit(s) in the window",
+  "note": "2026 Wild West Shootout Day 1, stream time 12300-14700.067 s. Boat-camera stretch 1 of the window, file time 2009.93-2063.47 s (the program cuts to other cameras before and after). 1 ride(s), 0.45 riding minutes.",
+  "dataset": "streamsdev6",
+  "role": "dev6"
+ },
+ {
+  "seg_id": "bropeAgDHS8_12300_b02",
+  "clip_id": "bropeAgDHS8_12300",
+  "source": "cwsa-stream-bropeAgDHS8",
+  "path": "data/raw/cwsa_streams/bropeAgDHS8_12300.mp4",
+  "f0": 31530,
+  "f1": 32701,
+  "fps": 15.0,
+  "duration_s": 78.07,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Lake Pleasant, Arizona; 2026 Wild West Shootout Day 1, World Series of Wake Surfing), gray light with little glare on the water. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The whitewash fills the lower middle of the picture, the rider surfs in the upper middle, and the view swings only when the boat turns: 15 of the 25 fallen riders leave over the left edge. The live picture is on screen 2282.933 s of 2400.067 s in 4 spans; non_boat lists the other 117.134 s, three shots of two commentators in front of a banner. The program goes into and out of them by cross-fades of about 3 frames, and there is no hard cut, replay, slate, ad or black frame. The only overlay on the tower camera is a rider-name banner at the lower left (about x50-800 y540-720) for a few seconds at a time; it hides no labeled start or end. No stream freeze of 1 s or more. A crew member's white cap and hands show at the bottom edge between rides, and a jet ski picks up fallen riders. Riders go out of the picture at the side edges and come back with no cut in rides 5, 11 and 15 (see not_visible), and the rises of rides 1, 6 and 19 are out of the picture. The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.73,
+    56.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 56.8,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 21.27,
+    "pre_ride_s": 56.07,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 11,
+    "end_type": "wipeout",
+    "ride": 23,
+    "note": "every frame: board gone 2158.80 (kept), pitches 2159.07; head from 2160.6, beside the jet ski to about 2169.8"
+   }
+  ],
+  "starts": [
+   0.73
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.73,
+    9.17
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 23,
+    "start": 0.73,
+    "start_kind": "deep_water_start_seen",
+    "end": 56.8,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 22 edit(s) in the window",
+  "note": "2026 Wild West Shootout Day 1, stream time 12300-14700.067 s. Boat-camera stretch 2 of the window, file time 2102.0-2180.07 s (the program cuts to other cameras before and after). 1 ride(s), 0.93 riding minutes.",
+  "dataset": "streamsdev6",
+  "role": "dev6"
+ },
+ {
+  "seg_id": "bropeAgDHS8_12300_b03",
+  "clip_id": "bropeAgDHS8_12300",
+  "source": "cwsa-stream-bropeAgDHS8",
+  "path": "data/raw/cwsa_streams/bropeAgDHS8_12300.mp4",
+  "f0": 33355,
+  "f1": 36000,
+  "fps": 15.0,
+  "duration_s": 176.33,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Lake Pleasant, Arizona; 2026 Wild West Shootout Day 1, World Series of Wake Surfing), gray light with little glare on the water. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The whitewash fills the lower middle of the picture, the rider surfs in the upper middle, and the view swings only when the boat turns: 15 of the 25 fallen riders leave over the left edge. The live picture is on screen 2282.933 s of 2400.067 s in 4 spans; non_boat lists the other 117.134 s, three shots of two commentators in front of a banner. The program goes into and out of them by cross-fades of about 3 frames, and there is no hard cut, replay, slate, ad or black frame. The only overlay on the tower camera is a rider-name banner at the lower left (about x50-800 y540-720) for a few seconds at a time; it hides no labeled start or end. No stream freeze of 1 s or more. A crew member's white cap and hands show at the bottom edge between rides, and a jet ski picks up fallen riders. Riders go out of the picture at the side edges and come back with no cut in rides 5, 11 and 15 (see not_visible), and the rises of rides 1, 6 and 19 are out of the picture. The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    18.6,
+    53.27
+   ],
+   [
+    101.53,
+    122.0
+   ]
+  ],
+  "falls": [
+   {
+    "t": 53.27,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 123.06,
+    "pre_ride_s": 34.67,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.9,
+    "end_type": "wipeout",
+    "ride": 24,
+    "note": "every frame: the board shoots out to the left 2276.93 (kept); last seen at the left edge 2281.8"
+   },
+   {
+    "t": 122.0,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 54.33,
+    "pre_ride_s": 20.47,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 8.9,
+    "end_type": "wipeout",
+    "ride": 25,
+    "note": "every frame: lands 2345.60, sits back 2345.67 (kept), flat on his back 2345.93; last seen beside the jet ski about 2354.6"
+   }
+  ],
+  "starts": [
+   18.6,
+   101.53
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    18.6,
+    22.1
+   ],
+   [
+    101.53,
+    105.03
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 24,
+    "start": 18.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 53.27,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 25,
+    "start": 101.53,
+    "start_kind": "deep_water_start_seen",
+    "end": 122.0,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 22 edit(s) in the window",
+  "note": "2026 Wild West Shootout Day 1, stream time 12300-14700.067 s. Boat-camera stretch 3 of the window, file time 2223.67-2400.0 s (the program cuts to other cameras before and after). 2 ride(s), 0.92 riding minutes.",
+  "dataset": "streamsdev6",
+  "role": "dev6"
+ }
+]

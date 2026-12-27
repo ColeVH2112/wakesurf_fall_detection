@@ -1,0 +1,2740 @@
+[
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b00",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 674,
+  "f1": 1654,
+  "fps": 15.0,
+  "duration_s": 65.33,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    60.6
+   ]
+  ],
+  "falls": [
+   {
+    "t": 60.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 4.73,
+    "pre_ride_s": 60.6,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.87,
+    "end_type": "wipeout",
+    "ride": 1,
+    "note": "blind relabel (every frame, relative labels): 105.47 (board under her feet to 105.33, sliding 105.40, clearly apart to the right 105.47-105.53, she crouches from about 106.07); label 105.53 kept (1 frame). Head in the wake to about 108.4; the yellow board alone to 109.6"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    14.57
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 60.6,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 0 of the window, file time 44.93-110.27 s (the program cuts to other cameras before and after). 1 ride(s), 1.01 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b01",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 3274,
+  "f1": 4155,
+  "fps": 15.0,
+  "duration_s": 58.73,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    54.6
+   ]
+  ],
+  "falls": [
+   {
+    "t": 54.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 4.13,
+    "pre_ride_s": 54.6,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.1,
+    "end_type": "wipeout",
+    "ride": 2,
+    "note": "every frame: on the board 272.60-272.80, board out to the right 272.87-272.93, feet in the water 273.00, pitches forward 273.07-273.27 (kept); head far back 276.07-277.00, to the cut"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    19.83
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 2,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 54.6,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 1 of the window, file time 218.27-277.0 s (the program cuts to other cameras before and after). 1 ride(s), 0.91 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b02",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 5234,
+  "f1": 5682,
+  "fps": 15.0,
+  "duration_s": 29.87,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    29.87
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 29.87,
+    "ride": 3,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    0.0,
+    0.17
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 3,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 29.87,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 2 of the window, file time 348.93-378.8 s (the program cuts to other cameras before and after). 1 ride(s), 0.50 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b03",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 6653,
+  "f1": 7658,
+  "fps": 15.0,
+  "duration_s": 67.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    64.34
+   ]
+  ],
+  "falls": [
+   {
+    "t": 64.34,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.66,
+    "pre_ride_s": 64.34,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.27,
+    "end_type": "wipeout",
+    "ride": 4,
+    "note": "blind relabel: 507.93 (riding low on the board through 507.87, sits back and pitches backward 507.93, in the water 508.07); label 507.87 kept (1 frame). Legs and hands in the splash to 508.13, nothing identifiable after"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    17.77
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 4,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 64.34,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 3 of the window, file time 443.53-510.53 s (the program cuts to other cameras before and after). 1 ride(s), 1.07 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b04",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 9033,
+  "f1": 9702,
+  "fps": 15.0,
+  "duration_s": 44.6,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    26.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 26.2,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 18.4,
+    "pre_ride_s": 26.2,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.4,
+    "end_type": "deliberate_drop",
+    "ride": 5,
+    "note": "every frame, head crop against the bridge: standing in the whitewater to 628.33, head 10 px lower 628.40, 20 px 628.47-628.53, 38 px 628.73; upright sink with a turn, no pitch (kept); head as a dot to about 632.8"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    7.7
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 5,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 26.2,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 4 of the window, file time 602.2-646.8 s (the program cuts to other cameras before and after). 1 ride(s), 0.44 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b05",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 10444,
+  "f1": 11645,
+  "fps": 15.0,
+  "duration_s": 80.07,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    23.6,
+    77.93
+   ]
+  ],
+  "falls": [
+   {
+    "t": 77.93,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.14,
+    "pre_ride_s": 54.33,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.53,
+    "end_type": "wipeout",
+    "ride": 6,
+    "note": "every frame crops: legs in the whitewater 773.80-773.93, leaning left with the arm flung up 774.00-774.13, torso pitched 774.20, falling 774.27-774.67 (kept; the onset could be 774.07); head last seen 774.73"
+   }
+  ],
+  "starts": [
+   23.6
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    23.6,
+    33.23
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 6,
+    "start": 23.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 77.93,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 5 of the window, file time 696.27-776.33 s (the program cuts to other cameras before and after). 1 ride(s), 0.91 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b06",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 12536,
+  "f1": 13068,
+  "fps": 15.0,
+  "duration_s": 35.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    35.47
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 35.47,
+    "ride": 7,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    0.0,
+    5.07
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 7,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 35.47,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 6 of the window, file time 835.73-871.2 s (the program cuts to other cameras before and after). 1 ride(s), 0.59 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b07",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 13961,
+  "f1": 14794,
+  "fps": 15.0,
+  "duration_s": 55.53,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    53.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 53.2,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.33,
+    "pre_ride_s": 53.2,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.5,
+    "end_type": "wipeout",
+    "ride": 8,
+    "note": "every frame: spin trick 983.60-983.80, board under him 983.87, sliding out with his feet shin-deep 983.93, knee-deep 984.00, pitches forward 984.07-984.33 (kept); arm last seen 984.4"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    7.57
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 8,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 53.2,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 7 of the window, file time 930.73-986.27 s (the program cuts to other cameras before and after). 1 ride(s), 0.89 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b08",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 16366,
+  "f1": 16712,
+  "fps": 15.0,
+  "duration_s": 23.07,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    20.93
+   ]
+  ],
+  "falls": [
+   {
+    "t": 20.93,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 2.14,
+    "pre_ride_s": 20.93,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.1,
+    "end_type": "deliberate_drop",
+    "ride": 9,
+    "note": "0.133 s crops 1109.6-1112.4: air 1109.73-1109.87, lands in the foam 1110.00, knee-deep and upright at a steady height 1110.13-1111.87 (on the board, hidden in the foam), stands up straight 1111.73-1111.87, sinks straight down from 1112.00, hips 1112.13; no pitch (kept, deliberate_drop); head far back to 1114.13"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 9,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 20.93,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 8 of the window, file time 1091.07-1114.13 s (the program cuts to other cameras before and after). 1 ride(s), 0.35 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b09",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 17512,
+  "f1": 17953,
+  "fps": 15.0,
+  "duration_s": 29.4,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    27.4
+   ]
+  ],
+  "falls": [
+   {
+    "t": 27.4,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 2.0,
+    "pre_ride_s": 27.4,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.6,
+    "end_type": "wipeout",
+    "ride": 10,
+    "note": "every frame crops: board under his feet to 1194.53, upright with arms spread and feet hidden in the foam 1194.60-1194.80, bends and sinks 1194.87, pitches forward 1195.00-1195.07; fall moved to 1194.867 (see changes); body last seen 1195.47"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    3.43
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 10,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 27.4,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 9 of the window, file time 1167.47-1196.87 s (the program cuts to other cameras before and after). 1 ride(s), 0.46 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b10",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 19043,
+  "f1": 20115,
+  "fps": 15.0,
+  "duration_s": 71.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    68.73
+   ]
+  ],
+  "falls": [
+   {
+    "t": 68.73,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.74,
+    "pre_ride_s": 68.73,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.2,
+    "end_type": "wipeout",
+    "ride": 11,
+    "note": "blind relabel 1337.07 (the board disappears into the foam after a trick landing); every-frame foot crops 1336.87-1338.87: the yellow board shows at his feet at 1337.73-1337.80 and under his right foot at 1338.20-1338.27, then out to the right and apart from 1338.33, so he rode on the hidden board until 1338.27 (label 1338.267 kept); arm last seen 1339.47"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    7.37
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 11,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 68.73,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 10 of the window, file time 1269.53-1341.0 s (the program cuts to other cameras before and after). 1 ride(s), 1.15 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b11",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 21394,
+  "f1": 21679,
+  "fps": 15.0,
+  "duration_s": 19.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    12.4
+   ]
+  ],
+  "falls": [
+   {
+    "t": 12.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 6.6,
+    "pre_ride_s": 12.4,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.4,
+    "end_type": "wipeout",
+    "ride": 12,
+    "note": "every frame: board kicked out in a trick 1438.47-1438.60, clearly away from both feet 1438.67, lands in the foam without it 1438.73-1438.80, in the water by 1439.47 (kept); head as a dot to about 1445.07"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 12,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 12.4,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 11 of the window, file time 1426.27-1445.27 s (the program cuts to other cameras before and after). 1 ride(s), 0.21 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b12",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 22425,
+  "f1": 22740,
+  "fps": 15.0,
+  "duration_s": 21.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    17.6
+   ]
+  ],
+  "falls": [
+   {
+    "t": 17.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 3.4,
+    "pre_ride_s": 17.6,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.6,
+    "end_type": "wipeout",
+    "ride": 13,
+    "note": "every frame: riding 1512.27-1512.40, arm up 1512.47-1512.53, leaning back 1512.60, toppling backward 1512.67-1513.00 (kept); legs last seen about 1513.2, then only the board"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    6.4
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 13,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 17.6,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 12 of the window, file time 1495.0-1516.0 s (the program cuts to other cameras before and after). 1 ride(s), 0.29 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b13",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 24241,
+  "f1": 24722,
+  "fps": 15.0,
+  "duration_s": 32.07,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    27.73
+   ]
+  ],
+  "falls": [
+   {
+    "t": 27.73,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 4.34,
+    "pre_ride_s": 27.73,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.4,
+    "end_type": "wipeout",
+    "ride": 14,
+    "note": "blind relabel 1643.87 (lands from a hop 1643.67, board sliding out to the right 1643.80-1643.87, pitches forward 1643.93); label 1643.8 kept (1 frame); head as a dot to about 1648.13"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    12.9
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 14,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 27.73,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 13 of the window, file time 1616.07-1648.13 s (the program cuts to other cameras before and after). 1 ride(s), 0.46 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b14",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 25517,
+  "f1": 25821,
+  "fps": 15.0,
+  "duration_s": 20.27,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    16.0
+   ]
+  ],
+  "falls": [
+   {
+    "t": 16.0,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 4.27,
+    "pre_ride_s": 16.0,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.33,
+    "end_type": "deliberate_drop",
+    "ride": 15,
+    "note": "every frame crops: standing in the whitewater to 1717.07, water climbing the legs from 1717.13, knees 1717.33, thighs 1717.40, waist 1717.53; upright sink, no pitch (kept, onset +-0.13 s); head as a dot to about 1721.4"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    5.73
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 15,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 16.0,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 14 of the window, file time 1701.13-1721.4 s (the program cuts to other cameras before and after). 1 ride(s), 0.27 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b15",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 27188,
+  "f1": 28313,
+  "fps": 15.0,
+  "duration_s": 75.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    6.67,
+    69.93
+   ]
+  ],
+  "falls": [
+   {
+    "t": 69.93,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 5.07,
+    "pre_ride_s": 63.26,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.13,
+    "end_type": "wipeout",
+    "ride": 16,
+    "note": "every frame: riding 1882.13-1882.33, drops low into the foam 1882.40-1882.47, tilts back and falls 1882.53-1882.87 (kept); head far back 1884.47-1887.53"
+   }
+  ],
+  "starts": [
+   6.67
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    6.67,
+    19.2
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 16,
+    "start": 6.67,
+    "start_kind": "deep_water_start_seen",
+    "end": 69.93,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 15 of the window, file time 1812.53-1887.53 s (the program cuts to other cameras before and after). 1 ride(s), 1.05 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b16",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 29678,
+  "f1": 30567,
+  "fps": 15.0,
+  "duration_s": 59.27,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    55.87
+   ]
+  ],
+  "falls": [
+   {
+    "t": 55.87,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 3.4,
+    "pre_ride_s": 55.87,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.53,
+    "end_type": "wipeout",
+    "ride": 17,
+    "note": "blind relabel 2034.40 (same frame): air 2033.6-2033.8, lands 2033.87-2033.93, crouched in the foam 2034.0-2034.33, pitches backward 2034.40; nothing identifiable after 2034.93"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 17,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 55.87,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 16 of the window, file time 1978.53-2037.8 s (the program cuts to other cameras before and after). 1 ride(s), 0.93 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b17",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 32042,
+  "f1": 32708,
+  "fps": 15.0,
+  "duration_s": 44.4,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    40.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 40.8,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 3.6,
+    "pre_ride_s": 40.8,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.67,
+    "end_type": "wipeout",
+    "ride": 18,
+    "note": "blind relabel 2177.00 (board flipped out in an air 2176.67-2176.87, flat on the water to his left 2176.93, he comes down clear of it 2177.00); label 2176.933 kept (1 frame); head as a dot to about 2180.5"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 18,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 40.8,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 17 of the window, file time 2136.13-2180.53 s (the program cuts to other cameras before and after). 1 ride(s), 0.68 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b18",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 33518,
+  "f1": 34017,
+  "fps": 15.0,
+  "duration_s": 33.27,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    27.33
+   ]
+  ],
+  "falls": [
+   {
+    "t": 27.33,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 5.94,
+    "pre_ride_s": 27.33,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6,
+    "end_type": "wipeout",
+    "ride": 19,
+    "note": "every frame: riding 2261.53-2261.73, feet and board in the foam 2261.80-2261.87, sinking 2261.93-2262.00, topples backward 2262.07-2262.27 (kept); head next to the jet ski to 2267.8"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 19,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 27.33,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 18 of the window, file time 2234.53-2267.8 s (the program cuts to other cameras before and after). 1 ride(s), 0.46 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "HQ93Jh6VLls_32640_b19",
+  "clip_id": "HQ93Jh6VLls_32640",
+  "source": "cwsa-stream-HQ93Jh6VLls",
+  "path": "data/raw/cwsa_streams/HQ93Jh6VLls_32640.mp4",
+  "f0": 35019,
+  "f1": 35743,
+  "fps": 15.0,
+  "duration_s": 48.27,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Han River, Seoul, South Korea; 2026 CWSA Wakesurfing Asian Championship), overcast, a red steel arch bridge and high-rise apartments behind. A produced broadcast, not one continuous camera: the live boat camera is an operated camera at the transom of the tow boat looking aft (brown and white stern cushions in the bottom corners), zoomed on the rider from wide shots to waist-up close-ups and sometimes turned into the boat. It is on screen 915.733 s of 2400 s in 20 spans. The program changes into the boat camera by 7-to-9-frame dissolves and out of it by 32-frame CWSA logo stingers; every boat-camera span is followed by a stinger, a REPLAY of the boat camera (REPLAY badge top left), a second stinger and other cameras (a chase or water-level camera that films most deep-water starts, dock cameras with interviews, a shore camera on the bridge). non_boat lists the other 1484.267 s, replays included. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (18 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (2 rides), and same_shot_after_s runs to the next cut (the director keeps the boat camera on 2.07 to 18.47 s after each fall here). Broadcast overlays on every boat-camera frame: rider-name lower third at x20-380 y637-700, CWSA logo at x1132-1265 y12-122 and rotating sponsor logos at x1050-1275 y640-712; graphics only, no picture-in-picture, and none hides a labeled start or end. No stream freeze of 1 s or more on the boat camera (13 freezes, 37.2 s, all on the dock camera at 654.0-695.7).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    45.27
+   ]
+  ],
+  "falls": [
+   {
+    "t": 45.27,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 3.0,
+    "pre_ride_s": 45.27,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.07,
+    "end_type": "wipeout",
+    "ride": 20,
+    "note": "every frame: hop 2379.53-2379.67, lands 2379.73-2379.80, board sliding out 2379.87, gone from under his feet 2379.93, falls sideways 2380.07-2380.13 (kept); head as a dot to 2382.87"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    6.13
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 20,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 45.27,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 29 edit(s) in the window",
+  "note": "2026 CWSA WAKESURFING ASIAN CHAMPIONSHIP, stream time 32640-35040 s. Boat-camera stretch 19 of the window, file time 2334.6-2382.87 s (the program cuts to other cameras before and after). 1 ride(s), 0.75 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b00",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 1,
+  "f1": 407,
+  "fps": 15.0,
+  "duration_s": 27.07,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    24.0
+   ]
+  ],
+  "falls": [
+   {
+    "t": 24.0,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 3.07,
+    "pre_ride_s": 24.0,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.1,
+    "end_type": "wipeout",
+    "ride": 1,
+    "note": "every frame: riding to 24.00, board tail kicks out to the right 24.07, clear of his feet 24.13, upright in the whitewater 24.27-24.47, down by 24.87 (kept); head to 27.13"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 0.0,
+    "start_kind": "already_riding_at_chunk_start",
+    "end": 24.0,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 0 of the window, file time 0.07-27.13 s (the program cuts to other cameras before and after). 1 ride(s), 0.40 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b01",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 1693,
+  "f1": 2668,
+  "fps": 15.0,
+  "duration_s": 65.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    62.26
+   ]
+  ],
+  "falls": [
+   {
+    "t": 62.26,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.74,
+    "pre_ride_s": 62.26,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.73,
+    "end_type": "wipeout",
+    "ride": 2,
+    "note": "blind relabel 175.20 (arm up 175.13, board tilting out under him and knees buckling 175.20, crouched and falling 175.27-175.33); label 175.13 kept (1 frame); head re-sighted on the wave at 177.60-177.87"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    11.93
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 2,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 62.26,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 1 of the window, file time 112.87-177.87 s (the program cuts to other cameras before and after). 1 ride(s), 1.04 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b02",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 3474,
+  "f1": 4602,
+  "fps": 15.0,
+  "duration_s": 75.2,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    28.6,
+    72.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 72.8,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.4,
+    "pre_ride_s": 44.2,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.3,
+    "end_type": "wipeout",
+    "ride": 3,
+    "note": "every frame: riding 304.07-304.27, legs in spray 304.33, body drops forward 304.40, bent over 304.47-304.53 (kept); body to about 305.7"
+   }
+  ],
+  "starts": [
+   28.6
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    28.6,
+    39.53
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 3,
+    "start": 28.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 72.8,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 2 of the window, file time 231.6-306.8 s (the program cuts to other cameras before and after). 1 ride(s), 0.74 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b03",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 5228,
+  "f1": 5337,
+  "fps": 15.0,
+  "duration_s": 7.27,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 3 of the window, file time 348.53-355.8 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b04",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 5452,
+  "f1": 5958,
+  "fps": 15.0,
+  "duration_s": 33.73,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    29.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 29.8,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 3.93,
+    "pre_ride_s": 29.8,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.1,
+    "end_type": "deliberate_drop",
+    "ride": 4,
+    "note": "every frame crops: legs visible to the knees to 393.13, thighs in the foam 393.20, hips 393.27, sinking upright 393.33-393.80, no pitch (kept; onset 393.20-393.27)"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    6.53
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 4,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 29.8,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 4 of the window, file time 363.47-397.2 s (the program cuts to other cameras before and after). 1 ride(s), 0.50 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b05",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 6987,
+  "f1": 7637,
+  "fps": 15.0,
+  "duration_s": 43.33,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    40.67
+   ]
+  ],
+  "falls": [
+   {
+    "t": 40.67,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.66,
+    "pre_ride_s": 40.67,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.4,
+    "end_type": "wipeout",
+    "ride": 5,
+    "note": "every frame: bent forward on the lip 506.13-506.33, arm up 506.40, torso tips back 506.47, topples 506.53-506.60 (kept); leg visible to 506.87"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    10.6
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 5,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 40.67,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 5 of the window, file time 465.8-509.13 s (the program cuts to other cameras before and after). 1 ride(s), 0.68 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b06",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 8351,
+  "f1": 8734,
+  "fps": 15.0,
+  "duration_s": 25.53,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    22.4
+   ]
+  ],
+  "falls": [
+   {
+    "t": 22.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 3.13,
+    "pre_ride_s": 22.4,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.6,
+    "end_type": "wipeout",
+    "ride": 6,
+    "note": "every frame: riding 578.80-579.00, board shoots forward 579.07, leaning back with the board out 579.13, falling back 579.20-579.27 (kept; onset could be 579.07); body to 579.73"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    4.47
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 6,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 22.4,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 6 of the window, file time 556.73-582.27 s (the program cuts to other cameras before and after). 1 ride(s), 0.37 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b07",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 9575,
+  "f1": 10753,
+  "fps": 15.0,
+  "duration_s": 78.53,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    26.8,
+    75.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 75.8,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 2.73,
+    "pre_ride_s": 49.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.73,
+    "end_type": "wipeout",
+    "ride": 7,
+    "note": "every frame crops: upright on the back of the wave 713.80-714.00, torso tilting forward 714.07, bent forward 714.13, diving 714.20-714.47 (kept); head and pink board re-sighted at 716.40-716.87"
+   }
+  ],
+  "starts": [
+   26.8
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    26.8,
+    38.8
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 7,
+    "start": 26.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 75.8,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 7 of the window, file time 638.33-716.87 s (the program cuts to other cameras before and after). 1 ride(s), 0.82 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b08",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 11400,
+  "f1": 11773,
+  "fps": 15.0,
+  "duration_s": 24.87,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    22.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 22.2,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.67,
+    "pre_ride_s": 22.2,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.7,
+    "end_type": "wipeout",
+    "ride": 8,
+    "note": "every frame: trick 781.87-781.93, back on the board 782.00-782.07, arm up 782.13, board slips and body tilts 782.20, falling 782.27-782.40 (kept); head to 784.87"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    5.27
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 8,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 22.2,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 8 of the window, file time 760.0-784.87 s (the program cuts to other cameras before and after). 1 ride(s), 0.37 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b09",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 12556,
+  "f1": 12723,
+  "fps": 15.0,
+  "duration_s": 11.13,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 9 of the window, file time 837.07-848.2 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b10",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 13063,
+  "f1": 14114,
+  "fps": 15.0,
+  "duration_s": 70.07,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    70.06
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 70.06,
+    "ride": 9,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    0.0,
+    10.26
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 9,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 70.06,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 10 of the window, file time 870.87-940.93 s (the program cuts to other cameras before and after). 1 ride(s), 1.17 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b11",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 14927,
+  "f1": 15661,
+  "fps": 15.0,
+  "duration_s": 48.93,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    45.6
+   ]
+  ],
+  "falls": [
+   {
+    "t": 45.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 3.33,
+    "pre_ride_s": 45.6,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.2,
+    "end_type": "wipeout",
+    "ride": 10,
+    "note": "every frame: upright 1040.40-1040.47, crouched in the foam 1040.53-1040.67, pitches forward 1040.73, bent over and falling 1040.80-1041.13 (kept)"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    14.67
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 10,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 45.6,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 11 of the window, file time 995.13-1044.07 s (the program cuts to other cameras before and after). 1 ride(s), 0.76 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b12",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 16348,
+  "f1": 16850,
+  "fps": 15.0,
+  "duration_s": 33.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    30.33
+   ]
+  ],
+  "falls": [
+   {
+    "t": 30.33,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 3.14,
+    "pre_ride_s": 30.33,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.1,
+    "end_type": "wipeout",
+    "ride": 11,
+    "note": "every frame: riding 1119.87-1120.07, arm up 1120.13, legs splay and body tips 1120.20, falling 1120.27-1120.33 (kept); head to 1123.33"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    7.06
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 11,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 30.33,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 12 of the window, file time 1089.87-1123.33 s (the program cuts to other cameras before and after). 1 ride(s), 0.51 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b13",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 18220,
+  "f1": 19957,
+  "fps": 15.0,
+  "duration_s": 115.8,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    42.73,
+    113.33
+   ]
+  ],
+  "falls": [
+   {
+    "t": 113.33,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2.47,
+    "pre_ride_s": 70.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.53,
+    "end_type": "wipeout",
+    "ride": 12,
+    "note": "blind relabel 1328.00 (same frame): lands 1327.80, arms out 1327.93, sits back with the board running forward 1328.00, falling 1328.07; head in the wake to 1330.47"
+   }
+  ],
+  "starts": [
+   42.73
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    42.73,
+    57.66
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 12,
+    "start": 42.73,
+    "start_kind": "deep_water_start_seen",
+    "end": 113.33,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 13 of the window, file time 1214.67-1330.47 s (the program cuts to other cameras before and after). 1 ride(s), 1.18 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b14",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 21240,
+  "f1": 22065,
+  "fps": 15.0,
+  "duration_s": 55.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    4.2,
+    50.13
+   ]
+  ],
+  "falls": [
+   {
+    "t": 50.13,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 4.87,
+    "pre_ride_s": 45.93,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.93,
+    "end_type": "wipeout",
+    "ride": 13,
+    "note": "every frame: deep crouch 1465.80-1466.07, head and torso pitch forward over the nose 1466.13, diving 1466.20 (kept); head as a dot to about 1470.8-1471.0"
+   }
+  ],
+  "starts": [
+   4.2
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    4.2,
+    19.33
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 13,
+    "start": 4.2,
+    "start_kind": "deep_water_start_seen",
+    "end": 50.13,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 14 of the window, file time 1416.0-1471.0 s (the program cuts to other cameras before and after). 1 ride(s), 0.77 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b15",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 22839,
+  "f1": 23263,
+  "fps": 15.0,
+  "duration_s": 28.27,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    26.87
+   ]
+  ],
+  "falls": [
+   {
+    "t": 26.87,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1.4,
+    "pre_ride_s": 26.87,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.47,
+    "end_type": "wipeout",
+    "ride": 14,
+    "note": "every frame: trick 1549.13-1549.27, back on the board 1549.33-1549.40, board slides out and she leans back 1549.47, board gone 1549.53, falling 1549.60 (kept); head 1550.87"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    10.2
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 14,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 26.87,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 15 of the window, file time 1522.6-1550.87 s (the program cuts to other cameras before and after). 1 ride(s), 0.45 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b16",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 23923,
+  "f1": 24360,
+  "fps": 15.0,
+  "duration_s": 29.13,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [],
+  "rides": [],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 16 of the window, file time 1594.87-1624.0 s (the program cuts to other cameras before and after). 0 ride(s), 0.00 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b17",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 24639,
+  "f1": 26161,
+  "fps": 15.0,
+  "duration_s": 101.47,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    29.0,
+    101.47
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   29.0
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 101.47,
+    "ride": 15,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    29.0,
+    39.13
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 15,
+    "start": 29.0,
+    "start_kind": "deep_water_start_seen",
+    "end": 101.47,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 17 of the window, file time 1642.6-1744.07 s (the program cuts to other cameras before and after). 1 ride(s), 1.21 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b18",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 27431,
+  "f1": 28269,
+  "fps": 15.0,
+  "duration_s": 55.87,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    9.47,
+    49.87
+   ]
+  ],
+  "falls": [
+   {
+    "t": 49.87,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 6.0,
+    "pre_ride_s": 40.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.07,
+    "end_type": "wipeout",
+    "ride": 16,
+    "note": "every frame crops: deep crouch 1878.27-1878.53, lunges forward with the arm reaching 1878.60, torso pitching 1878.67-1878.80, in the water 1878.87-1879.00 (kept); head to 1884.6"
+   }
+  ],
+  "starts": [
+   9.47
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    9.47,
+    24.4
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 16,
+    "start": 9.47,
+    "start_kind": "deep_water_start_seen",
+    "end": 49.87,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 18 of the window, file time 1828.73-1884.6 s (the program cuts to other cameras before and after). 1 ride(s), 0.67 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b19",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 29018,
+  "f1": 29761,
+  "fps": 15.0,
+  "duration_s": 49.53,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    4.27,
+    49.53
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   4.27
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 49.53,
+    "ride": 17,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    4.27,
+    15.47
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 17,
+    "start": 4.27,
+    "start_kind": "deep_water_start_seen",
+    "end": 49.53,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 19 of the window, file time 1934.53-1984.07 s (the program cuts to other cameras before and after). 1 ride(s), 0.75 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b20",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 30919,
+  "f1": 31524,
+  "fps": 15.0,
+  "duration_s": 40.33,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    34.53
+   ]
+  ],
+  "falls": [
+   {
+    "t": 34.53,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 5.8,
+    "pre_ride_s": 34.53,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.87,
+    "end_type": "wipeout",
+    "ride": 18,
+    "note": "every frame crops: board under her feet 2095.53-2095.60, hidden in spray 2095.67, legs tucked 2095.73, arms spread with the legs in the whitewater to the knees and no board seen 2095.80, sinking 2095.87-2096.40, under 2096.47 (kept; board contact not seen after 2095.60)"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    19.06
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 18,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 34.53,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 20 of the window, file time 2061.27-2101.6 s (the program cuts to other cameras before and after). 1 ride(s), 0.58 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b21",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 32048,
+  "f1": 32511,
+  "fps": 15.0,
+  "duration_s": 30.87,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    25.4
+   ]
+  ],
+  "falls": [
+   {
+    "t": 25.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 5.47,
+    "pre_ride_s": 25.4,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.07,
+    "end_type": "wipeout",
+    "ride": 19,
+    "note": "every frame: on the board 2161.60-2161.87, board slides away 2161.93, stepping off and falling back 2162.00-2162.27 (kept)"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    9.2
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 19,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 25.4,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 21 of the window, file time 2136.53-2167.4 s (the program cuts to other cameras before and after). 1 ride(s), 0.42 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b22",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 33724,
+  "f1": 34625,
+  "fps": 15.0,
+  "duration_s": 60.07,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    6.73,
+    54.0
+   ]
+  ],
+  "falls": [
+   {
+    "t": 54.0,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 6.07,
+    "pre_ride_s": 47.27,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.13,
+    "end_type": "wipeout",
+    "ride": 20,
+    "note": "every frame crops: knees bent on the board 2302.00-2302.13, legs into the spray 2302.20, thighs in the foam 2302.27, sinking 2302.33-2302.53, topples back 2302.60-2302.67 (kept)"
+   }
+  ],
+  "starts": [
+   6.73
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    6.73,
+    27.66
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 20,
+    "start": 6.73,
+    "start_kind": "deep_water_start_seen",
+    "end": 54.0,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 22 of the window, file time 2248.27-2308.33 s (the program cuts to other cameras before and after). 1 ride(s), 0.79 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ },
+ {
+  "seg_id": "x_sIJN6phFA_21720_b23",
+  "clip_id": "x_sIJN6phFA_21720",
+  "source": "cwsa-stream-x_sIJN6phFA",
+  "path": "data/raw/cwsa_streams/x_sIJN6phFA_21720.mp4",
+  "f0": 35189,
+  "f1": 36000,
+  "fps": 15.0,
+  "duration_s": 54.07,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "River venue (Edo River, Ichikawa, Chiba, Japan; 2026 CWSA World Championship, day 3), sunny. A produced broadcast with hard cuts only: the live boat camera is hand-held at the stern of the red tow boat looking aft and zoomed on the rider; between runs the red seat cushions, teak platform and tow rope fill the bottom of the frame, and it swings into the boat or the sky for under 1 s when the crew pull the rope in (126.07-126.80, 678.00-678.80, 873.93-874.73). It is on screen 1167.7 s of 2400.067 s in 24 spans; non_boat lists the other 1232.3 s: a water-level or jet-ski camera, a static shore camera on the far bank, the tow boat filmed from outside, and replays of the boat camera marked by a red frame and a red 'Replay' tab. Most deep-water starts are shown on the other cameras. Rides are labeled only on the live boat camera: a ride already under way when the program cuts back starts as already_riding_after_cut at the first boat-camera frame (11 rides), a ride the program cuts away from ends as left_frame at the last boat-camera frame (3 rides), the last ride is still under way on the last frame of the file (left_frame at 2400.0), and same_shot_after_s runs to the next cut. Broadcast overlays on the boat camera: a rider-name lower third at x78-1075 y545-690 over the wake for about 5 s at the start of each run (19 showings, 105 s, in a scan at 1 s sampling), a sponsor panel at x12-228 y2-108, the CWSA logo at x1122-1262 y14-162 and a live chat line at x1045-1245 y15-55; graphics only, no picture-in-picture. The lower third sits at the height of the rider's feet: in one mid-showing frame per showing it hides part of the rider's lower legs or board in 13 of the 19 showings (for example 1093.3-1096.3, where it covers his lower legs and board), the board stays at or just above its top edge in 5, and at 2374.5 the rider is in the water before ride 21. It is never on screen at a labeled ride start or end: the nearest is the ride 6 start at 556.667; the lower third is not on screen at 557.667 and is fading in at 558.2. No stream freeze of 1 s or more on the boat camera (29 freezes, 148.0 s, all in non-boat footage, mostly the static shore camera; 944.267-946.133 is a real freeze inside a replay). The file has 36001 frames (2400.067 s).",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    39.07,
+    54.07
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   39.07
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 54.07,
+    "ride": 21,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    39.07,
+    45.07
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 21,
+    "start": 39.07,
+    "start_kind": "deep_water_start_seen",
+    "end": 54.07,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 9 edit(s) in the window",
+  "note": "2026 CWSA World Championship DAY3, stream time 21720-24120.067 s. Boat-camera stretch 23 of the window, file time 2345.93-2400.0 s (the program cuts to other cameras before and after). 1 ride(s), 0.25 riding minutes.",
+  "dataset": "streamsdev5",
+  "role": "dev5"
+ }
+]

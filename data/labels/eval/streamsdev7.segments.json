@@ -1,0 +1,1990 @@
+[
+ {
+  "seg_id": "nmcvf42p38E_600",
+  "clip_id": "nmcvf42p38E_600",
+  "source": "cwsa-stream-nmcvf42p38E",
+  "path": "data/raw/cwsa_streams/nmcvf42p38E_600.mp4",
+  "f0": 0,
+  "f1": 36000,
+  "fps": 15.0,
+  "duration_s": 2400.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Lake Conroe, Texas; 2025 Come and Take It Conroe Classic Day 1, World Series of Wake Surfing), gray light, with strong sun glare on the water late in the window. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. One camera for the whole window: no other camera, slate, ad, replay or black frame. The stream skips once inside the camera at 150.0 (the start of ride 2 is missing from the file), and it freezes 4 times for 1.8 to 2.0 s and then jumps (110.1-111.93, 417.6-419.6, 1050.13-1052.0 and 1494.5-1496.53), always outside rides. These are not cuts, and neither are the exposure steps at 851.067 and 1598.0. The only overlay is a rider-name banner at the lower left (about x50-800 y540-720), sometimes for 40 s or more; it hides no labeled start or end. Crew at the bottom edge hand out the rope between rides and sometimes show during one, and jet skis bring and pick up riders. The last ride is still under way on the last frame of the file.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    48.67,
+    107.4
+   ],
+   [
+    150.0,
+    181.27
+   ],
+   [
+    256.93,
+    295.6
+   ],
+   [
+    354.87,
+    366.47
+   ],
+   [
+    444.07,
+    481.47
+   ],
+   [
+    537.33,
+    558.33
+   ],
+   [
+    653.27,
+    687.73
+   ],
+   [
+    742.0,
+    758.07
+   ],
+   [
+    824.13,
+    843.27
+   ],
+   [
+    888.2,
+    920.6
+   ],
+   [
+    1010.6,
+    1045.27
+   ],
+   [
+    1090.2,
+    1100.07
+   ],
+   [
+    1176.07,
+    1197.0
+   ],
+   [
+    1243.4,
+    1252.13
+   ],
+   [
+    1354.6,
+    1392.6
+   ],
+   [
+    1437.6,
+    1461.93
+   ],
+   [
+    1537.8,
+    1584.53
+   ],
+   [
+    1639.6,
+    1654.2
+   ],
+   [
+    1721.4,
+    1745.0
+   ],
+   [
+    1798.4,
+    1816.0
+   ],
+   [
+    1884.27,
+    1947.53
+   ],
+   [
+    2001.93,
+    2052.67
+   ],
+   [
+    2094.8,
+    2101.93
+   ],
+   [
+    2151.93,
+    2190.67
+   ],
+   [
+    2226.87,
+    2238.73
+   ],
+   [
+    2317.93,
+    2337.33
+   ],
+   [
+    2377.4,
+    2399.93
+   ]
+  ],
+  "falls": [
+   {
+    "t": 107.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2292.6,
+    "pre_ride_s": 58.73,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 10.3,
+    "end_type": "wipeout",
+    "ride": 1,
+    "note": "every frame: feet on the board 107.33, hips drop 107.40 (kept); head last seen at the left edge 117.73, the board to 118.8"
+   },
+   {
+    "t": 181.27,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2218.73,
+    "pre_ride_s": 31.27,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 8.5,
+    "end_type": "wipeout",
+    "ride": 2,
+    "note": "blind relabel 181.333 (label 181.27 kept, 1 frame): hips off the back of the board 181.27-181.33, the board ahead of her 181.40; last trace at the left edge 189.8"
+   },
+   {
+    "t": 295.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2104.4,
+    "pre_ride_s": 38.67,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.8,
+    "end_type": "wipeout",
+    "ride": 3,
+    "note": "every frame: one hand down on the wave 295.0-295.53, torso goes over 295.60 (kept, good to about 0.2 s), both hands down 295.73-295.87, board separate 295.93; last seen at the left edge 300.4"
+   },
+   {
+    "t": 366.47,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2033.53,
+    "pre_ride_s": 11.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 12.5,
+    "end_type": "wipeout",
+    "ride": 4,
+    "note": "every frame: a foot comes off and the knees buckle 366.47 (kept); a dot to the left edge at 379.0"
+   },
+   {
+    "t": 481.47,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1918.53,
+    "pre_ride_s": 37.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.8,
+    "end_type": "wipeout",
+    "ride": 5,
+    "note": "every frame: board gone 481.47 (kept), pitches 481.80; head last seen at the right edge 487.27, the board to 487.87"
+   },
+   {
+    "t": 558.33,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1841.67,
+    "pre_ride_s": 21.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 11.1,
+    "end_type": "unclear_fall",
+    "ride": 6,
+    "note": "every frame: nose buried 558.33 (kept), then a slow bent sink: knees 558.67, thighs 558.73-558.87; no pitch and no clear let-down, so the type stays unclear; last trace at the right edge 569.4"
+   },
+   {
+    "t": 687.73,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1712.27,
+    "pre_ride_s": 34.46,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5,
+    "end_type": "deliberate_drop",
+    "ride": 7,
+    "note": "every frame: stumbles 686.2-686.8 and recovers, stands again 686.87-687.67, sinks from 687.73 (kept), waist deep 688.07, chest deep 688.20; last trace at the right edge 692.73"
+   },
+   {
+    "t": 758.07,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1641.93,
+    "pre_ride_s": 16.07,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 12.9,
+    "end_type": "deliberate_drop",
+    "ride": 8,
+    "note": "every frame: board nose visible to 757.93-758.00, sinks from 758.07 (kept), knees 758.20, waist 758.47; beside the jet ski to about 771.0"
+   },
+   {
+    "t": 843.27,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1556.73,
+    "pre_ride_s": 19.14,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.4,
+    "end_type": "wipeout",
+    "ride": 9,
+    "note": "every frame: front foot on the board 843.20, hips drop 843.27 (kept); last seen at the left edge 848.67"
+   },
+   {
+    "t": 920.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1479.4,
+    "pre_ride_s": 32.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.9,
+    "end_type": "wipeout",
+    "ride": 10,
+    "note": "every frame: crouched on the board 920.47-920.53, falling back 920.60 (kept), horizontal 920.73; head at the top edge to about 926.6"
+   },
+   {
+    "t": 1045.27,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1354.73,
+    "pre_ride_s": 34.67,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.9,
+    "end_type": "wipeout",
+    "ride": 11,
+    "note": "every frame: board last seen 1044.93, hands down 1045.00-1045.20, hips drop 1045.27-1045.33 (label 1045.27 kept, range 1045.0-1045.33); at the left edge 1050.2, held there by the freeze 1050.13-1052.0"
+   },
+   {
+    "t": 1100.07,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1299.93,
+    "pre_ride_s": 9.87,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.6,
+    "end_type": "wipeout",
+    "ride": 12,
+    "note": "every frame: on his feet, bent forward 1100.00, torso flat and hips dropping 1100.07 (moved from 1100.80 by the label fix, see changes), both hands down at the board nose 1100.40-1100.47, a foot in the air 1100.73, hips in the water 1100.80, never stands again after 1100.07; head at the top edge to 1106.67, a last sliver 1106.80"
+   },
+   {
+    "t": 1197.0,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 1203.0,
+    "pre_ride_s": 20.93,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.8,
+    "end_type": "deliberate_drop",
+    "ride": 13,
+    "note": "every frame: feet at the waterline to 1196.93, knees bend 1197.00-1197.07 (label 1197.0 of t5chunk3 kept, t5chunk4 said 1196.87), crouched with the hands down 1197.33, no pitch; last trace at the left edge 1200.8"
+   },
+   {
+    "t": 1252.13,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1147.87,
+    "pre_ride_s": 8.73,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.3,
+    "end_type": "wipeout",
+    "ride": 14,
+    "note": "blind relabel 1252.20 (label 1252.13 kept, 1 frame): foot off the board 1252.13, in the water 1252.20; head at the top edge to 1257.47, the board to 1258.4"
+   },
+   {
+    "t": 1392.6,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 1007.4,
+    "pre_ride_s": 38.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.4,
+    "end_type": "deliberate_drop",
+    "ride": 15,
+    "note": "every frame: stands to 1392.53, bends from 1392.60 (kept), hands on the board 1393.07-1393.13, no pitch; head beside the board to 1396.0, the board to 1396.2"
+   },
+   {
+    "t": 1461.93,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 938.07,
+    "pre_ride_s": 24.33,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.1,
+    "end_type": "wipeout",
+    "ride": 16,
+    "note": "every frame: feet in the water 1461.87-1461.93 (label 1461.93 kept), leg down 1462.00, chest deep 1462.20; head to 1468.0 at the left edge, after that only the board to 1471.8"
+   },
+   {
+    "t": 1584.53,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 815.47,
+    "pre_ride_s": 46.73,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.9,
+    "end_type": "wipeout",
+    "ride": 17,
+    "note": "every frame: board turns 1584.40-1584.47, feet in the foam 1584.53 (kept), on his back 1585.00; last seen at the left edge 1589.4"
+   },
+   {
+    "t": 1654.2,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 745.8,
+    "pre_ride_s": 14.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.4,
+    "end_type": "deliberate_drop",
+    "ride": 18,
+    "note": "every frame: shins visible to 1654.07, under 1654.13-1654.20 (kept), shorts 1654.27-1654.47, waist 1654.93, no pitch; last trace at the left edge 1659.6"
+   },
+   {
+    "t": 1745.0,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 655.0,
+    "pre_ride_s": 23.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.5,
+    "end_type": "wipeout",
+    "ride": 19,
+    "note": "every frame: rear foot off 1744.93-1745.00 (kept), in the water 1745.07, falling back 1745.13-1745.27; last seen at the left edge 1751.47"
+   },
+   {
+    "t": 1816.0,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 584.0,
+    "pre_ride_s": 17.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.1,
+    "end_type": "wipeout",
+    "ride": 20,
+    "note": "every frame: nose under 1815.93-1816.00 (kept), legs in the wave 1816.07, hands down 1816.20; head at the top edge to 1822.2"
+   },
+   {
+    "t": 2052.67,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 347.33,
+    "pre_ride_s": 50.74,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 8.5,
+    "end_type": "wipeout",
+    "ride": 22,
+    "note": "every frame: rear foot off 2052.60-2052.67 (kept), board ahead 2052.73, body drops 2052.80; last seen at the left edge 2061.2"
+   },
+   {
+    "t": 2101.93,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 298.07,
+    "pre_ride_s": 7.13,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 9.3,
+    "end_type": "wipeout",
+    "ride": 23,
+    "note": "every frame: the board stands up with its green bottom showing 2101.73-2101.80, feet leaving it 2101.87, in the air beside it 2101.93 (kept); last seen at the left edge 2111.2"
+   },
+   {
+    "t": 2190.67,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 209.33,
+    "pre_ride_s": 38.74,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.4,
+    "end_type": "deliberate_drop",
+    "ride": 24,
+    "note": "every frame: bent over from 2190.53, feet under 2190.60-2190.67 (kept), hands on the board 2190.87-2191.40, no pitch; last trace at the left edge 2196.07"
+   },
+   {
+    "t": 2238.73,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 161.27,
+    "pre_ride_s": 11.86,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.5,
+    "end_type": "wipeout",
+    "ride": 25,
+    "note": "every frame: one foot on the board 2238.60-2238.67, falling 2238.73 (kept), waist deep 2238.87; last seen at the top edge 2245.2"
+   },
+   {
+    "t": 2337.33,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 62.67,
+    "pre_ride_s": 19.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.5,
+    "end_type": "wipeout",
+    "ride": 26,
+    "note": "every frame: leaning back 2337.27-2337.33 (kept), on his back 2337.40-2337.53; head last seen at the left edge 2341.87, the board to 2342.0"
+   }
+  ],
+  "starts": [
+   48.67,
+   256.93,
+   354.87,
+   444.07,
+   537.33,
+   653.27,
+   742.0,
+   888.2,
+   1010.6,
+   1090.2,
+   1176.07,
+   1243.4,
+   1354.6,
+   1437.6,
+   1537.8,
+   1639.6,
+   1721.4,
+   1798.4,
+   1884.27,
+   2001.93,
+   2094.8,
+   2151.93,
+   2226.87,
+   2317.93,
+   2377.4
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [
+   [
+    1358.2,
+    1359.13
+   ]
+  ],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 1947.53,
+    "ride": 21,
+    "confidence": "low"
+   },
+   {
+    "t": 2399.93,
+    "ride": 27,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    48.67,
+    62.1
+   ],
+   [
+    150.0,
+    null
+   ],
+   [
+    256.93,
+    264.9
+   ],
+   [
+    354.87,
+    363.1
+   ],
+   [
+    444.07,
+    456.3
+   ],
+   [
+    537.33,
+    544.5
+   ],
+   [
+    653.27,
+    660.7
+   ],
+   [
+    742.0,
+    748.07
+   ],
+   [
+    824.13,
+    829.8
+   ],
+   [
+    888.2,
+    893.3
+   ],
+   [
+    1010.6,
+    1016.0
+   ],
+   [
+    1090.2,
+    1094.47
+   ],
+   [
+    1176.07,
+    1188.47
+   ],
+   [
+    1243.4,
+    1249.6
+   ],
+   [
+    1354.6,
+    1363.73
+   ],
+   [
+    1437.6,
+    1444.87
+   ],
+   [
+    1537.8,
+    1544.73
+   ],
+   [
+    1639.6,
+    1643.73
+   ],
+   [
+    1721.4,
+    1728.53
+   ],
+   [
+    1798.4,
+    1804.27
+   ],
+   [
+    1884.27,
+    1892.73
+   ],
+   [
+    2001.93,
+    2008.47
+   ],
+   [
+    2094.8,
+    2097.2
+   ],
+   [
+    2151.93,
+    2159.93
+   ],
+   [
+    2226.87,
+    2232.13
+   ],
+   [
+    2317.93,
+    2325.8
+   ],
+   [
+    2377.4,
+    2383.4
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 48.67,
+    "start_kind": "deep_water_start_seen",
+    "end": 107.4,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 2,
+    "start": 150.0,
+    "start_kind": "unclear",
+    "end": 181.27,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 3,
+    "start": 256.93,
+    "start_kind": "deep_water_start_seen",
+    "end": 295.6,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 4,
+    "start": 354.87,
+    "start_kind": "deep_water_start_seen",
+    "end": 366.47,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 5,
+    "start": 444.07,
+    "start_kind": "deep_water_start_seen",
+    "end": 481.47,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 6,
+    "start": 537.33,
+    "start_kind": "deep_water_start_seen",
+    "end": 558.33,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 7,
+    "start": 653.27,
+    "start_kind": "deep_water_start_seen",
+    "end": 687.73,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 8,
+    "start": 742.0,
+    "start_kind": "deep_water_start_seen",
+    "end": 758.07,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 9,
+    "start": 824.13,
+    "start_kind": "unclear",
+    "end": 843.27,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 10,
+    "start": 888.2,
+    "start_kind": "deep_water_start_seen",
+    "end": 920.6,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 11,
+    "start": 1010.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 1045.27,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 12,
+    "start": 1090.2,
+    "start_kind": "deep_water_start_seen",
+    "end": 1100.07,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 13,
+    "start": 1176.07,
+    "start_kind": "deep_water_start_seen",
+    "end": 1197.0,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 14,
+    "start": 1243.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 1252.13,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 15,
+    "start": 1354.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 1392.6,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 16,
+    "start": 1437.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 1461.93,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 17,
+    "start": 1537.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 1584.53,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 18,
+    "start": 1639.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 1654.2,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 19,
+    "start": 1721.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 1745.0,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 20,
+    "start": 1798.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 1816.0,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 21,
+    "start": 1884.27,
+    "start_kind": "deep_water_start_seen",
+    "end": 1947.53,
+    "end_type": "left_frame"
+   },
+   {
+    "ride": 22,
+    "start": 2001.93,
+    "start_kind": "deep_water_start_seen",
+    "end": 2052.67,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 23,
+    "start": 2094.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 2101.93,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 24,
+    "start": 2151.93,
+    "start_kind": "deep_water_start_seen",
+    "end": 2190.67,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 25,
+    "start": 2226.87,
+    "start_kind": "deep_water_start_seen",
+    "end": 2238.73,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 26,
+    "start": 2317.93,
+    "start_kind": "deep_water_start_seen",
+    "end": 2337.33,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 27,
+    "start": 2377.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 2399.93,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent: every ride end on 0.1 s sheets, every visible deep-water start on 0.2 s sheets, cache cross-check; 28 edit(s)",
+  "note": "2025 Come and Take It Conroe Classic Day 1, stream time 600-3000 s. 27 rides, 12.56 riding minutes; 2 ride end(s) out of view (left_frame).",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b00",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 1,
+  "f1": 3535,
+  "fps": 15.0,
+  "duration_s": 235.6,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    11.23
+   ],
+   [
+    74.63,
+    110.93
+   ],
+   [
+    167.33,
+    225.93
+   ]
+  ],
+  "falls": [
+   {
+    "t": 11.23,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 224.37,
+    "pre_ride_s": 11.23,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.8,
+    "end_type": "wipeout",
+    "ride": 1,
+    "note": "every frame: board under the foam 11.00-11.20, pitches 11.33 (label 11.3 kept), hands down 11.40; head last seen at the right edge 16.13, then only a faint board line"
+   },
+   {
+    "t": 110.93,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 124.67,
+    "pre_ride_s": 36.3,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 18.4,
+    "end_type": "wipeout",
+    "ride": 2,
+    "note": "every frame: the board slides out ahead 110.87-110.93, feet in the water behind it 111.00 (kept), waist deep 111.20, head only 111.47; a dot beside the jet ski to about 129.4"
+   },
+   {
+    "t": 225.93,
+    "type": "wipeout",
+    "confidence": "medium",
+    "post_s": 9.67,
+    "pre_ride_s": 58.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.6,
+    "end_type": "wipeout",
+    "ride": 3,
+    "note": "every frame, only the legs in view from 225.6: both feet on the board to 225.93, legs lean back 226.00 (kept), board nose rises 20 to 25 degrees 226.07-226.33, last trace at the top edge 226.53-226.60; head back in the picture later, last seen at the left edge 231.6"
+   }
+  ],
+  "starts": [
+   74.63,
+   167.33
+  ],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ],
+   [
+    74.63,
+    82.23
+   ],
+   [
+    167.33,
+    180.03
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 0.0,
+    "start_kind": "already_riding_at_chunk_start",
+    "end": 11.23,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 2,
+    "start": 74.63,
+    "start_kind": "deep_water_start_seen",
+    "end": 110.93,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 3,
+    "start": 167.33,
+    "start_kind": "deep_water_start_seen",
+    "end": 225.93,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 0 of the window, file time 0.07-235.67 s (the program cuts to other cameras before and after). 3 ride(s), 1.77 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b01",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 4067,
+  "f1": 4635,
+  "fps": 15.0,
+  "duration_s": 37.87,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    6.94
+   ]
+  ],
+  "falls": [
+   {
+    "t": 6.94,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 30.93,
+    "pre_ride_s": 6.94,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 11.8,
+    "end_type": "wipeout",
+    "ride": 4,
+    "note": "blind relabel 278.00 (label 278.07 kept, 1 frame); beside the jet ski to about 289.9"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    2.97
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 4,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 6.94,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 1 of the window, file time 271.13-309.0 s (the program cuts to other cameras before and after). 1 ride(s), 0.12 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b02",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 5251,
+  "f1": 6138,
+  "fps": 15.0,
+  "duration_s": 59.13,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    46.63
+   ]
+  ],
+  "falls": [
+   {
+    "t": 46.63,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 12.5,
+    "pre_ride_s": 46.63,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.9,
+    "end_type": "wipeout",
+    "ride": 5,
+    "note": "every frame: board nose down 396.60, leaning over 396.67 (label 396.7 kept), hip deep 396.80; last seen at the left edge 401.6"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    9.63
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 5,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 46.63,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 2 of the window, file time 350.07-409.2 s (the program cuts to other cameras before and after). 1 ride(s), 0.78 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b03",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 6706,
+  "f1": 6989,
+  "fps": 15.0,
+  "duration_s": 18.87,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    11.33
+   ]
+  ],
+  "falls": [
+   {
+    "t": 11.33,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 7.54,
+    "pre_ride_s": 11.33,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.4,
+    "end_type": "deliberate_drop",
+    "ride": 6,
+    "note": "every frame: feet at the waterline to 458.27, under 458.33-458.47 (label 458.4 kept), shorts 458.93-459.00, waist 459.13, no pitch; head at the top edge to 459.8"
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    3.73
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 6,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 11.33,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 3 of the window, file time 447.07-465.93 s (the program cuts to other cameras before and after). 1 ride(s), 0.19 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b04",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 8138,
+  "f1": 9968,
+  "fps": 15.0,
+  "duration_s": 122.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    49.17
+   ],
+   [
+    92.87,
+    113.87
+   ]
+  ],
+  "falls": [
+   {
+    "t": 49.17,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 72.83,
+    "pre_ride_s": 49.17,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4,
+    "end_type": "deliberate_drop",
+    "ride": 7,
+    "note": "every frame: stands to 591.53, bends 591.60-591.73 (label 591.7 kept), crouched 591.93, on hands and knees 592.07, no pitch; last trace at the right edge 595.67"
+   },
+   {
+    "t": 113.87,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 8.13,
+    "pre_ride_s": 21.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 8.2,
+    "end_type": "wipeout",
+    "ride": 8,
+    "note": "blind relabel 656.40, the same frame as the label; hidden, then seen again from 663.07 to the cut at 664.6"
+   }
+  ],
+  "starts": [
+   92.87
+  ],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    11.77
+   ],
+   [
+    92.87,
+    100.27
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 7,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 49.17,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 8,
+    "start": 92.87,
+    "start_kind": "deep_water_start_seen",
+    "end": 113.87,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 4 of the window, file time 542.53-664.53 s (the program cuts to other cameras before and after). 2 ride(s), 1.17 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b05",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 10924,
+  "f1": 12907,
+  "fps": 15.0,
+  "duration_s": 132.2,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    26.43
+   ],
+   [
+    76.23,
+    113.63
+   ]
+  ],
+  "falls": [
+   {
+    "t": 26.43,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 105.77,
+    "pre_ride_s": 26.43,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.1,
+    "end_type": "wipeout",
+    "ride": 9,
+    "note": "every frame: standing 754.60, a foot slips 754.67 (label 754.7 kept), legs out 754.73; last seen at the right edge 759.8"
+   },
+   {
+    "t": 113.63,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 18.57,
+    "pre_ride_s": 37.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 10.7,
+    "end_type": "wipeout",
+    "ride": 10,
+    "note": "every frame: on the board to 841.87, sits back 841.93-842.07 (label 841.9 kept); head beside a buoy to about 852.7"
+   }
+  ],
+  "starts": [
+   76.23
+  ],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    15.43
+   ],
+   [
+    76.23,
+    81.93
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 9,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 26.43,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 10,
+    "start": 76.23,
+    "start_kind": "deep_water_start_seen",
+    "end": 113.63,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 5 of the window, file time 728.27-860.47 s (the program cuts to other cameras before and after). 2 ride(s), 1.06 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b06",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 13724,
+  "f1": 17409,
+  "fps": 15.0,
+  "duration_s": 245.67,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    25.27,
+    84.77
+   ],
+   [
+    171.57,
+    237.87
+   ]
+  ],
+  "falls": [
+   {
+    "t": 84.77,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 160.9,
+    "pre_ride_s": 59.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.0,
+    "end_type": "wipeout",
+    "ride": 11,
+    "note": "every frame: leaning back 999.60-999.73 (label 999.7 kept), board shoots ahead 999.80, on his back 999.93; legs last seen 1000.7, the board to 1000.93"
+   },
+   {
+    "t": 237.87,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 7.8,
+    "pre_ride_s": 66.3,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 7.8,
+    "end_type": "deliberate_drop",
+    "ride": 12,
+    "note": "every frame, only hips and legs in view: ankles going under 1152.73-1152.80 (kept), shins 1152.93-1153.07, thighs 1153.20-1153.33, shorts 1153.40, no pitch seen; a dot to the cut at 1160.667"
+   }
+  ],
+  "starts": [
+   25.27,
+   171.57
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [
+   [
+    176.2,
+    178.87
+   ]
+  ],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    25.27,
+    36.27
+   ],
+   [
+    171.57,
+    181.97
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 11,
+    "start": 25.27,
+    "start_kind": "deep_water_start_seen",
+    "end": 84.77,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 12,
+    "start": 171.57,
+    "start_kind": "deep_water_start_seen",
+    "end": 237.87,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 6 of the window, file time 914.93-1160.6 s (the program cuts to other cameras before and after). 2 ride(s), 2.10 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b08",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 18271,
+  "f1": 19016,
+  "fps": 15.0,
+  "duration_s": 49.67,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    42.26
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 42.26,
+    "ride": 13,
+    "confidence": "low"
+   }
+  ],
+  "rope": [
+   [
+    0.0,
+    4.73
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 13,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 42.26,
+    "end_type": "left_frame"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 8 of the window, file time 1218.07-1267.73 s (the program cuts to other cameras before and after). 1 ride(s), 0.70 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b09",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 19645,
+  "f1": 22587,
+  "fps": 15.0,
+  "duration_s": 196.13,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    16.33
+   ],
+   [
+    88.63,
+    122.6
+   ],
+   [
+    170.63,
+    191.66
+   ]
+  ],
+  "falls": [
+   {
+    "t": 16.33,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 179.8,
+    "pre_ride_s": 16.33,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 11.2,
+    "end_type": "wipeout",
+    "ride": 14,
+    "note": "every frame: both feet on the board 1325.87, a foot off 1325.93-1326.00 (kept), board separate 1326.27; head at the top edge to 1328.07, then a dot near and beside the jet ski from 1333.4 to about 1337.2"
+   },
+   {
+    "t": 122.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 73.53,
+    "pre_ride_s": 33.97,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.6,
+    "end_type": "wipeout",
+    "ride": 15,
+    "note": "blind relabel 1432.333 (label 1432.27 kept, 1 frame); last seen at the left edge 1436.9"
+   },
+   {
+    "t": 191.66,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 4.47,
+    "pre_ride_s": 21.03,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.1,
+    "end_type": "wipeout",
+    "ride": 16,
+    "note": "every frame: leaning back 1501.20-1501.27, going down 1501.33 (kept); head and board at the top edge to 1504.4"
+   }
+  ],
+  "starts": [
+   88.63,
+   170.63
+  ],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    2.23
+   ],
+   [
+    88.63,
+    98.03
+   ],
+   [
+    170.63,
+    182.23
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 14,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 16.33,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 15,
+    "start": 88.63,
+    "start_kind": "deep_water_start_seen",
+    "end": 122.6,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 16,
+    "start": 170.63,
+    "start_kind": "deep_water_start_seen",
+    "end": 191.66,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 9 of the window, file time 1309.67-1505.8 s (the program cuts to other cameras before and after). 3 ride(s), 1.19 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b10",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 23715,
+  "f1": 25292,
+  "fps": 15.0,
+  "duration_s": 105.13,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    36.67
+   ],
+   [
+    76.6,
+    98.33
+   ]
+  ],
+  "falls": [
+   {
+    "t": 36.67,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 68.46,
+    "pre_ride_s": 36.67,
+    "starts_riding": true,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.6,
+    "end_type": "deliberate_drop",
+    "ride": 17,
+    "note": "every frame: ankles visible to 1617.60, under 1617.67-1617.73 (kept), knees bend 1617.80, kneeling 1618.00, lying forward 1618.20, no pitch; last trace at the left edge 1621.27"
+   },
+   {
+    "t": 98.33,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 6.8,
+    "pre_ride_s": 21.73,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.6,
+    "end_type": "deliberate_drop",
+    "ride": 18,
+    "note": "every frame, only the legs in view at the top right corner: shins visible to 1679.27, hips drop 1679.33-1679.47 (kept), on hands and knees 1679.73; last trace at the left edge 1683.93"
+   }
+  ],
+  "starts": [
+   76.6
+  ],
+  "swimming": [],
+  "starts_riding": true,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    0.0,
+    null
+   ],
+   [
+    76.6,
+    82.4
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 17,
+    "start": 0.0,
+    "start_kind": "already_riding_after_cut",
+    "end": 36.67,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 18,
+    "start": 76.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 98.33,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 10 of the window, file time 1581.0-1686.13 s (the program cuts to other cameras before and after). 2 ride(s), 0.97 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b11",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 25413,
+  "f1": 27872,
+  "fps": 15.0,
+  "duration_s": 163.93,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    29.9,
+    63.8
+   ],
+   [
+    110.5,
+    128.27
+   ]
+  ],
+  "falls": [
+   {
+    "t": 63.8,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 100.13,
+    "pre_ride_s": 33.9,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4,
+    "end_type": "deliberate_drop",
+    "ride": 19,
+    "note": "every frame: feet under 1757.87-1757.93, hips drop 1758.00-1758.07 (kept), hands down 1758.20, lying on the board 1758.47; last trace at the left edge 1762.0"
+   },
+   {
+    "t": 128.27,
+    "type": "drop",
+    "confidence": "high",
+    "post_s": 35.66,
+    "pre_ride_s": 17.77,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 1.5,
+    "end_type": "deliberate_drop",
+    "ride": 20,
+    "note": "every frame: standing 1822.40, knees bend 1822.47 (kept), hands down 1822.60, lies forward 1822.73; head at the top edge to 1823.95, then only the board to 1824.55"
+   }
+  ],
+  "starts": [
+   29.9,
+   110.5
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    29.9,
+    36.3
+   ],
+   [
+    110.5,
+    117.8
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 19,
+    "start": 29.9,
+    "start_kind": "deep_water_start_seen",
+    "end": 63.8,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 20,
+    "start": 110.5,
+    "start_kind": "deep_water_start_seen",
+    "end": 128.27,
+    "end_type": "deliberate_drop"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 11 of the window, file time 1694.2-1858.13 s (the program cuts to other cameras before and after). 2 ride(s), 0.86 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b12",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 28798,
+  "f1": 30717,
+  "fps": 15.0,
+  "duration_s": 127.93,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    1.83,
+    43.26
+   ],
+   [
+    94.63,
+    121.86
+   ]
+  ],
+  "falls": [
+   {
+    "t": 43.26,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 84.67,
+    "pre_ride_s": 41.43,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6,
+    "end_type": "wipeout",
+    "ride": 21,
+    "note": "every frame: both feet on 1963.07, a foot comes off 1963.13 (kept), falling back 1963.20-1963.40; last seen at the right edge 1969.13"
+   },
+   {
+    "t": 121.86,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 6.07,
+    "pre_ride_s": 27.23,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.1,
+    "end_type": "wipeout",
+    "ride": 22,
+    "note": "every frame: board tilts away 2041.60, knee deep 2041.67, waist deep 2041.73 (kept, the onset could be 0.07 to 0.13 s earlier); a dot to the cut at 2047.867"
+   }
+  ],
+  "starts": [
+   1.83,
+   94.63
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    1.83,
+    9.03
+   ],
+   [
+    94.63,
+    100.08
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 21,
+    "start": 1.83,
+    "start_kind": "deep_water_start_seen",
+    "end": 43.26,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 22,
+    "start": 94.63,
+    "start_kind": "deep_water_start_seen",
+    "end": 121.86,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 12 of the window, file time 1919.87-2047.8 s (the program cuts to other cameras before and after). 2 ride(s), 1.14 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ },
+ {
+  "seg_id": "qmpqhj8qtKA_3000_b13",
+  "clip_id": "qmpqhj8qtKA_3000",
+  "source": "cwsa-stream-qmpqhj8qtKA",
+  "path": "data/raw/cwsa_streams/qmpqhj8qtKA_3000.mp4",
+  "f0": 31510,
+  "f1": 33619,
+  "fps": 15.0,
+  "duration_s": 140.6,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Lake venue (Alexandria, Minnesota; 2025 Surf MN King of the Lakes Classic Day 1, World Series of Wake Surfing), gray light, with sun glare on the water in the second half. A fixed camera high on the tow boat's tower, looking aft and down at the wake, the mount a real install would use. The brown swim platform shows along the bottom edge, and riders sit higher in the picture than in the other two tower-camera windows: they often drift back until only their legs are left at the top edge (each ride's note gives the spans of 1 s or more). A produced stream: the live picture is on screen, full size, 1637.4 s of 2400 s in 14 spans (one of them only 0.933 s long, 1161.667-1162.6); non_boat lists the other 762.6 s in 14 intervals: 11 sponsor slates that show the live picture shrunk inside a frame of logos (the one from 860.533 also carries an ad), one black gap (1160.667-1161.667), a dock camera (1686.2-1694.133), and a dock camera followed by ads to the end of the file (2241.333-2400.0). Most changes are cross-fades of a few frames. Eight rides are already under way when the program comes back from a slate (already_riding_after_cut). Overlays on the tower camera: a rider-name banner at the lower left (about x50-800 y540-720) and a sponsor logo at the top right (x965-1220 y32-128) that covers part of the rider at 1479.8-1481.7 and 1483.5-1484.5. No stream freeze of 1 s or more on the tower camera.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    1.93,
+    33.0
+   ],
+   [
+    84.13,
+    119.26
+   ]
+  ],
+  "falls": [
+   {
+    "t": 33.0,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 107.6,
+    "pre_ride_s": 31.07,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.6,
+    "end_type": "wipeout",
+    "ride": 23,
+    "note": "every frame: leaning back 2133.53-2133.60, going down 2133.67 (kept), horizontal 2133.93; last trace at the right edge 2138.27"
+   },
+   {
+    "t": 119.26,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 21.34,
+    "pre_ride_s": 35.13,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 15.4,
+    "end_type": "wipeout",
+    "ride": 24,
+    "note": "every frame: board buried in spray from 2219.53, hips lower 2219.87-2219.93 (kept), sitting in the water 2220.00; beside the jet ski to about 2235.3, then climbs onto it and stays in view on it to the cut"
+   }
+  ],
+  "starts": [
+   1.93,
+   84.13
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [
+   [
+    3.93,
+    6.67
+   ]
+  ],
+  "non_boat": [],
+  "left_frame": [],
+  "rope": [
+   [
+    1.93,
+    8.83
+   ],
+   [
+    84.13,
+    89.83
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 23,
+    "start": 1.93,
+    "start_kind": "deep_water_start_seen",
+    "end": 33.0,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 24,
+    "start": 84.13,
+    "start_kind": "deep_water_start_seen",
+    "end": 119.26,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent, then reviewed; 15 edit(s) in the window",
+  "note": "2025 Surf MN King of the Lakes Classic Day 1, stream time 3000-5400 s. Boat-camera stretch 13 of the window, file time 2100.67-2241.27 s (the program cuts to other cameras before and after). 2 ride(s), 1.10 riding minutes.",
+  "dataset": "streamsdev7",
+  "role": "dev7"
+ }
+]

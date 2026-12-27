@@ -1,0 +1,2917 @@
+[
+ {
+  "seg_id": "JKY9TUylmyM",
+  "clip_id": "JKY9TUylmyM",
+  "source": "cwsa-JKY9TUylmyM",
+  "path": "data/raw/cwsa/JKY9TUylmyM.mp4",
+  "f0": 1,
+  "f1": 1180,
+  "fps": 29.97003,
+  "duration_s": 39.339,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.341,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    39.339
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 1), reviewed against detections and by eye",
+  "note": "Boat-mounted camera with the boat corner and tow rope fixed in frame (rope hangs from the tower, not held). Skim board. Ends upright with a fade to black from about 39.45.",
+  "dataset": "cwsa2dev",
+  "batch": "batch1",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1193,
+   "fade_t": 39.439,
+   "cut_t": 39.339
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "nUab10UzA4U",
+  "clip_id": "nUab10UzA4U",
+  "source": "cwsa-nUab10UzA4U",
+  "path": "data/raw/cwsa/nUab10UzA4U.mp4",
+  "f0": 2,
+  "f1": 1661,
+  "fps": 29.97003,
+  "duration_s": 55.355,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.456,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.13,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    55.355
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 1), reviewed against detections and by eye",
+  "note": "Boat-mounted camera, lime boat deck at the bottom. Skim board. Rider holds the rope handle at the start and drops it around 1.1-1.3. Ends upright with a fade to black from about 55.5.",
+  "dataset": "cwsa2dev",
+  "batch": "batch1",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1673,
+   "fade_t": 55.455,
+   "cut_t": 55.355
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "jl58YMp0BHs",
+  "clip_id": "jl58YMp0BHs",
+  "source": "cwsa-jl58YMp0BHs",
+  "path": "data/raw/cwsa/jl58YMp0BHs.mp4",
+  "f0": 2,
+  "f1": 1190,
+  "fps": 29.97003,
+  "duration_s": 39.64,
+  "kind": "wakesurf",
+  "camera": "mixed",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.34,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    39.64
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 1), reviewed against detections and by eye",
+  "note": "Backlit, dark rider. At the end the rider airs at 39.37-39.47 and lands on the board about 39.67. He is still crouched on the board when the fade ends at 40.07. Treated as upright with medium confidence, since the landing is only seen in the fade.",
+  "dataset": "cwsa2dev",
+  "batch": "batch1",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 1202,
+   "fade_t": 39.74,
+   "cut_t": 39.64
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "xWPRP15V97I",
+  "clip_id": "xWPRP15V97I",
+  "source": "cwsa-xWPRP15V97I",
+  "path": "data/raw/cwsa/xWPRP15V97I.mp4",
+  "f0": 2,
+  "f1": 1500,
+  "fps": 29.97003,
+  "duration_s": 49.983,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.359,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    49.983
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 1), reviewed against detections and by eye",
+  "note": "Tow rope hangs at the left and is not held. Ends upright with a fade from about 50.15.",
+  "dataset": "cwsa2dev",
+  "batch": "batch1",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1511,
+   "fade_t": 50.083,
+   "cut_t": 49.983
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "RYb72A1UVro",
+  "clip_id": "RYb72A1UVro",
+  "source": "cwsa-RYb72A1UVro",
+  "path": "data/raw/cwsa/RYb72A1UVro.mp4",
+  "f0": 2,
+  "f1": 1090,
+  "fps": 29.97003,
+  "duration_s": 36.303,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.466,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    36.303
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 1), reviewed against detections and by eye",
+  "note": "Backlit, dark rider. Big air at the end (35.3-36.1), and the upper body leaves the top of the frame about 35.6-36.0. He lands upright by 36.3-36.5 and is still riding in the fade. The board is also briefly off-frame at the top around 10.",
+  "dataset": "cwsa2dev",
+  "batch": "batch1",
+  "stratum": "short_online",
+  "not_visible": [
+   [
+    35.53,
+    35.93
+   ]
+  ],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 1102,
+   "fade_t": 36.403,
+   "cut_t": 36.303
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "UfTnZuVkDhs",
+  "clip_id": "UfTnZuVkDhs",
+  "source": "cwsa-UfTnZuVkDhs",
+  "path": "data/raw/cwsa/UfTnZuVkDhs.mp4",
+  "f0": 2,
+  "f1": 1151,
+  "fps": 29.97003,
+  "duration_s": 38.338,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.317,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    36.83
+   ]
+  ],
+  "falls": [
+   {
+    "t": 36.83,
+    "type": "drop",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.508,
+    "pre_ride_s": 36.83,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 1.88
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 1), reviewed against detections and by eye; 5 edit(s)",
+  "note": "Low, fixed GoPro on the boat corner, with a large wave face filling the lower frame and the rider often near the top-left edge. She drifts back off the wave from about 34, claps at 36.3-36.5, stands upright and sinks behind the crest from about 36.9: knee deep at 37.0, head only at 37.35, gone from 37.45. No tumble, so this reads as an intentional end of the pass.",
+  "dataset": "cwsa2dev",
+  "batch": "batch1",
+  "stratum": "short_online",
+  "not_visible": [
+   [
+    37.38,
+    38.338
+   ]
+  ],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1162,
+   "fade_t": 38.438,
+   "cut_t": 38.338
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "-9NrGtNtDS4",
+  "clip_id": "-9NrGtNtDS4",
+  "source": "cwsa--9NrGtNtDS4",
+  "path": "data/raw/cwsa/-9NrGtNtDS4.mp4",
+  "f0": 2,
+  "f1": 1013,
+  "fps": 29.97003,
+  "duration_s": 33.734,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.358,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    33.73
+   ]
+  ],
+  "falls": [
+   {
+    "t": 33.73,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.004,
+    "pre_ride_s": 33.73,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 0.4
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 1), reviewed against detections and by eye",
+  "note": "Overcast. A large layback/air sequence at 32.7-33.6, then he loses the board and sits back into the wave at about 33.8. He is in the water at 33.9-34.07 during the fade.",
+  "dataset": "cwsa2dev",
+  "batch": "batch1",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1025,
+   "fade_t": 33.834,
+   "cut_t": 33.734
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "YQ3cJJJeY48",
+  "clip_id": "YQ3cJJJeY48",
+  "source": "cwsa-YQ3cJJJeY48",
+  "path": "data/raw/cwsa/YQ3cJJJeY48.mp4",
+  "f0": 1,
+  "f1": 952,
+  "fps": 29.97003,
+  "duration_s": 31.732,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.314,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    31.12
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 1), reviewed against detections and by eye",
+  "note": "Low camera on the boat stern looking up the wave face. From about 30.4 the rider drifts back behind the wave crest, still standing and getting smaller, as if off the wave or deliberately pulling out. The last view is at about 31.15, then he is hidden by the wave until the fade at 31.8. No fall is seen. The pass is short (32 s).",
+  "dataset": "cwsa2dev",
+  "batch": "batch1",
+  "stratum": "short_online",
+  "not_visible": [
+   [
+    31.17,
+    31.732
+   ]
+  ],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 964,
+   "fade_t": 31.832,
+   "cut_t": 31.732
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "6mqUT6NgYhw",
+  "clip_id": "6mqUT6NgYhw",
+  "source": "cwsa-6mqUT6NgYhw",
+  "path": "data/raw/cwsa/6mqUT6NgYhw.mp4",
+  "f0": 2,
+  "f1": 1192,
+  "fps": 29.97003,
+  "duration_s": 39.706,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.346,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.83,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    39.706
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 2), reviewed against detections and by eye",
+  "note": "Skim, overcast. Holds the rope until ~0.9 s. Short pass (40 s) but the rider is clearly riding through the fade at 39.9-40.1, so there is no fall. Tow rope dangles at right during the pass.",
+  "dataset": "cwsa2dev",
+  "batch": "batch2",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1203,
+   "fade_t": 39.806,
+   "cut_t": 39.706
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "tOUEzznAgUY",
+  "clip_id": "tOUEzznAgUY",
+  "source": "cwsa-tOUEzznAgUY",
+  "path": "data/raw/cwsa/tOUEzznAgUY.mp4",
+  "f0": 1,
+  "f1": 905,
+  "fps": 29.97003,
+  "duration_s": 30.163,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.518,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.27,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    30.163
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 2), reviewed against detections and by eye",
+  "note": "Short pass (30.6 s) but the rider is upright and riding through the fade at 30.3-30.56, so no fall is visible.",
+  "dataset": "cwsa2dev",
+  "batch": "batch2",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 917,
+   "fade_t": 30.264,
+   "cut_t": 30.163
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "5EQqC_zDEgM",
+  "clip_id": "5EQqC_zDEgM",
+  "source": "cwsa-5EQqC_zDEgM",
+  "path": "data/raw/cwsa/5EQqC_zDEgM.mp4",
+  "f0": 1,
+  "f1": 1685,
+  "fps": 29.97003,
+  "duration_s": 56.189,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.394,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 6.27,
+  "discipline": "surf",
+  "riding": [
+   [
+    2.47,
+    52.77
+   ]
+  ],
+  "falls": [
+   {
+    "t": 52.77,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 3.419,
+    "pre_ride_s": 50.3,
+    "starts_riding": false,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 3.82
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "single annotator (annotator, batch 2), reviewed against detections and by eye",
+  "note": "0.03-1.4: a printed name card held to the lens. 1.4-2.4: camera points at the boat's seat cushion. Rider first seen up at ~2.5 and holds the rope until ~6.3. Big airs at ~14 and ~26 are landed. At the end he falls backward into the wave face at 52.8-53.0. His body is visible in the whitewater 53.0-54.3, then he is hidden behind the wake while the camera holds on the wave until the fade at 56.6 (long tail). The not_visible interval is the card/boat shot at the start, before riding was confirmed.",
+  "dataset": "cwsa2dev",
+  "batch": "batch2",
+  "stratum": "inperson",
+  "not_visible": [
+   [
+    0.0,
+    2.47
+   ]
+  ],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1697,
+   "fade_t": 56.29,
+   "cut_t": 56.189
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "JBF1VkI8pt4",
+  "clip_id": "JBF1VkI8pt4",
+  "source": "cwsa-JBF1VkI8pt4",
+  "path": "data/raw/cwsa/JBF1VkI8pt4.mp4",
+  "f0": 1,
+  "f1": 1487,
+  "fps": 29.97003,
+  "duration_s": 49.583,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.261,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.37,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    49.583
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 2), reviewed against detections and by eye",
+  "note": "Fixed boat-mounted wide view with the stern at bottom left. The tow rope hangs from the tower across the left of the frame for the whole pass (not held after ~0.4). Rider is small on the right wake and riding through the fade at 49.8-50.0.",
+  "dataset": "cwsa2dev",
+  "batch": "batch2",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1500,
+   "fade_t": 49.683,
+   "cut_t": 49.583
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "KmrzVMe1zXo",
+  "clip_id": "KmrzVMe1zXo",
+  "source": "cwsa-KmrzVMe1zXo",
+  "path": "data/raw/cwsa/KmrzVMe1zXo.mp4",
+  "f0": 2,
+  "f1": 1583,
+  "fps": 29.97003,
+  "duration_s": 52.753,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.265,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.53,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    52.753
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 2), reviewed against detections and by eye",
+  "note": "Black wetsuit against a bright cloudy sky, so the rider is dark and silhouetted. Holds the rope to ~0.6. Hard cut at 53.02 with the rider still riding (no fade).",
+  "dataset": "cwsa2dev",
+  "batch": "batch2",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 1589,
+   "fade_t": 52.853,
+   "cut_t": 52.753
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "hX2l1b8aKio",
+  "clip_id": "hX2l1b8aKio",
+  "source": "cwsa-hX2l1b8aKio",
+  "path": "data/raw/cwsa/hX2l1b8aKio.mp4",
+  "f0": 0,
+  "f1": 3161,
+  "fps": 23.97602,
+  "duration_s": 131.84,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.482,
+  "other_people": true,
+  "holding_rope": false,
+  "rope_until_s": 5.5,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.6,
+    29.2
+   ],
+   [
+    34.7,
+    65.6
+   ],
+   [
+    67.8,
+    94.4
+   ],
+   [
+    95.5,
+    110.9
+   ],
+   [
+    113.0,
+    130.7
+   ]
+  ],
+  "falls": [
+   {
+    "t": 29.2,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 2.1,
+    "pre_ride_s": 28.6,
+    "starts_riding": false,
+    "note": "Board shoots out from under her about 29.1-29.3; she stands in the wash then sinks by 30.9. Cross-dissolve 31.3-31.6 to a deep-water restart with the rope."
+   },
+   {
+    "t": 65.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.1,
+    "pre_ride_s": 30.9,
+    "starts_riding": false,
+    "note": "Pitches forward 65.6-65.7, full wipeout by 65.9, board airborne 66.2-66.7. Dissolve at about 66.7 to her in the water with the rope, restart about 68-69."
+   },
+   {
+    "t": 94.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.3,
+    "pre_ride_s": 26.6,
+    "starts_riding": false,
+    "note": "Bends forward and falls into the foam 94.4-94.6. Dissolve 94.7-95.1 to a deep-water restart (a jet ski is visible in the background)."
+   },
+   {
+    "t": 110.9,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.4,
+    "pre_ride_s": 15.4,
+    "starts_riding": false,
+    "note": "Off balance from 110.5, falls forward 110.9-111.1. Dissolve 111.3-111.6 to her in the water with the rope, restart about 112-113."
+   },
+   {
+    "t": 130.7,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 1.14,
+    "pre_ride_s": 17.7,
+    "starts_riding": false,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 1.43
+   }
+  ],
+  "starts": [
+   31.6,
+   66.9,
+   95.0,
+   111.6
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye; 5 edit(s)",
+  "note": "An edited 132 s compilation, not one continuous pass: four falls each followed by a cross-dissolve to a deep-water restart (rope held again during each restart), and a final crouched wipeout at 130.7-130.8 before the outro card at 132.0. There is also an apparent cut or camera jump at about 48.5. Outro cards are overlaid from 132.0.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "inperson",
+  "not_visible": [
+   [
+    0.0,
+    2.0
+   ],
+   [
+    69.6,
+    71.3
+   ]
+  ],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 3168,
+   "fade_t": 131.965,
+   "cut_t": 131.84
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "akazlC-a-ug",
+  "clip_id": "akazlC-a-ug",
+  "source": "cwsa-akazlC-a-ug",
+  "path": "data/raw/cwsa/akazlC-a-ug.mp4",
+  "f0": 2,
+  "f1": 2017,
+  "fps": 29.97003,
+  "duration_s": 67.234,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.496,
+  "other_people": true,
+  "holding_rope": false,
+  "rope_until_s": 0.33,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    59.33
+   ]
+  ],
+  "falls": [
+   {
+    "t": 59.33,
+    "type": "drop",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 7.904,
+    "pre_ride_s": 59.33,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 8.34
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Rider crouches low from about 54.7, then sits or sinks into the water at 59.3-59.5. No violent fall, so this reads as an end-of-pass sink, but a slow loss of the wave can't be ruled out. Rope tossed toward her at about 59.3. She stays visible lying or swimming in the wash until the fade at 67.4-67.7. The camera swings into the boat interior at 1.3-2.1. Boat occupants' hands appear at 44-46 and 57.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "random_online",
+  "not_visible": [
+   [
+    1.23,
+    2.03
+   ]
+  ],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 2030,
+   "fade_t": 67.334,
+   "cut_t": 67.234
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "5terrN2LMLA",
+  "clip_id": "5terrN2LMLA",
+  "source": "cwsa-5terrN2LMLA",
+  "path": "data/raw/cwsa/5terrN2LMLA.mp4",
+  "f0": 2,
+  "f1": 1138,
+  "fps": 29.97003,
+  "duration_s": 37.905,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.4,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.73,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    37.43
+   ]
+  ],
+  "falls": [
+   {
+    "t": 37.43,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 0.475,
+    "pre_ride_s": 37.43,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 0.87
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Air at 35.6-36.0, rides on, then leans back and falls behind the lip at 37.4-37.6; only spray visible from 37.8. Fade 38.1-38.37. Short 38 s pass.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1150,
+   "fade_t": 38.005,
+   "cut_t": 37.905
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "FiHmI_57XeM",
+  "clip_id": "FiHmI_57XeM",
+  "source": "cwsa-FiHmI_57XeM",
+  "path": "data/raw/cwsa/FiHmI_57XeM.mp4",
+  "f0": 2,
+  "f1": 1400,
+  "fps": 29.97003,
+  "duration_s": 46.647,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.44,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.53,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    45.43
+   ]
+  ],
+  "falls": [
+   {
+    "t": 45.43,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 1.217,
+    "pre_ride_s": 45.43,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 1.62
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Masters surf, overcast. Air with the board off his feet at 44.9-45.2, lands at 45.4, then goes down into the foam at 45.5-45.7; after that only spray and the loose board (46.6). Fade 46.9-47.1.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1412,
+   "fade_t": 46.747,
+   "cut_t": 46.647
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "fbD0GX1-Mzc",
+  "clip_id": "fbD0GX1-Mzc",
+  "source": "cwsa-fbD0GX1-Mzc",
+  "path": "data/raw/cwsa/fbD0GX1-Mzc.mp4",
+  "f0": 2,
+  "f1": 889,
+  "fps": 29.97003,
+  "duration_s": 29.596,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.357,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.23,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    29.13
+   ]
+  ],
+  "falls": [
+   {
+    "t": 29.13,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 0.466,
+    "pre_ride_s": 29.13,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 0.83
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Air at 28.6-29.0, lands but falls back at 29.2-29.3 and goes into the water; mostly hidden in spray by 29.5. Fade 29.7-30.0. Very short 30 s pass.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 900,
+   "fade_t": 29.696,
+   "cut_t": 29.596
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "mWwx_ZTUUDo",
+  "clip_id": "mWwx_ZTUUDo",
+  "source": "cwsa-mWwx_ZTUUDo",
+  "path": "data/raw/cwsa/mWwx_ZTUUDo.mp4",
+  "f0": 1,
+  "f1": 2061,
+  "fps": 29.97003,
+  "duration_s": 68.735,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.164,
+  "other_people": true,
+  "holding_rope": false,
+  "rope_until_s": 4.97,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    65.57
+   ]
+  ],
+  "falls": [
+   {
+    "t": 65.57,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 3.165,
+    "pre_ride_s": 65.57,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 3.53
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Tower-mounted wide-angle GoPro looking aft over the stern, pillarboxed, with the red tow rope across frame. Rider small and far. Hop at 65.5, board separates at 65.6 and is flipped by 65.7, rider in the water by 66.0. Board drifts away in the wake 66.3-66.9 and the rider is not clearly visible after. A spotter's head sits at bottom right throughout. A title overlay covers the top for about 0-5 s.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "inperson",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 2072,
+   "fade_t": 68.835,
+   "cut_t": 68.735
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "Nd-Ai-L6kds",
+  "clip_id": "Nd-Ai-L6kds",
+  "source": "cwsa-Nd-Ai-L6kds",
+  "path": "data/raw/cwsa/Nd-Ai-L6kds.mp4",
+  "f0": 2,
+  "f1": 1721,
+  "fps": 29.97003,
+  "duration_s": 57.357,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.42,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.03,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    57.357
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Skim. Ends upright with a fade 57.5-57.8. The tow rope hangs from the tower at left all pass (not held). Good long negative.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1733,
+   "fade_t": 57.457,
+   "cut_t": 57.357
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "CflCI7elmP8",
+  "clip_id": "CflCI7elmP8",
+  "source": "cwsa-CflCI7elmP8",
+  "path": "data/raw/cwsa/CflCI7elmP8.mp4",
+  "f0": 2,
+  "f1": 1203,
+  "fps": 29.97003,
+  "duration_s": 40.073,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.394,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.73,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    40.073
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Still riding at the cut despite the short 40.5 s length; fade 40.3-40.5. The dropped rope handle trails in frame until about 4 s and again at 37-38.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1215,
+   "fade_t": 40.173,
+   "cut_t": 40.073
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "ovjDubukpXE",
+  "clip_id": "ovjDubukpXE",
+  "source": "cwsa-ovjDubukpXE",
+  "path": "data/raw/cwsa/ovjDubukpXE.mp4",
+  "f0": 1,
+  "f1": 1503,
+  "fps": 29.97003,
+  "duration_s": 50.117,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.289,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.77,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    50.117
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Overcast lake. Ends upright with a fade 50.3-50.5. The tow rope hangs from the tower at left (not held).",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1515,
+   "fade_t": 50.217,
+   "cut_t": 50.117
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "aPlEiTW9l10",
+  "clip_id": "aPlEiTW9l10",
+  "source": "cwsa-aPlEiTW9l10",
+  "path": "data/raw/cwsa/aPlEiTW9l10.mp4",
+  "f0": 1,
+  "f1": 1149,
+  "fps": 29.97003,
+  "duration_s": 38.305,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.484,
+  "other_people": true,
+  "holding_rope": false,
+  "rope_until_s": 1.07,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    38.305
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Skim. Spin or shuvit at 37.5-38.2, board sideways under a crouched rider at 38.4, falls into the water at 38.5, briefly visible in the splash at 38.6 before the fade (38.6-38.84). A red kayak is in the background at 3-6 s. No outro.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "short_continental",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1164,
+   "fade_t": 38.405,
+   "cut_t": 38.305
+  },
+  "falls_in_fade": [
+   {
+    "t": 38.37,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.44,
+    "pre_ride_s": 38.37,
+    "starts_riding": true,
+    "note": "End of pass."
+   }
+  ]
+ },
+ {
+  "seg_id": "HgjUqF-1K8k",
+  "clip_id": "HgjUqF-1K8k",
+  "source": "cwsa-HgjUqF-1K8k",
+  "path": "data/raw/cwsa/HgjUqF-1K8k.mp4",
+  "f0": 2,
+  "f1": 1245,
+  "fps": 29.97003,
+  "duration_s": 41.475,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.339,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.33,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    41.23
+   ]
+  ],
+  "falls": [
+   {
+    "t": 41.23,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.245,
+    "pre_ride_s": 41.23,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 0.75
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Skim at golden hour. Arm up and tipping over at 41.24-41.34, going down sideways at 41.4, in the water at 41.5-41.6; fade 41.7-42.0. The tow rope hangs from the tower at left. Large name overlay at bottom-left. No outro.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "short_continental",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1260,
+   "fade_t": 41.575,
+   "cut_t": 41.475
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "EIL0DHHcmac",
+  "clip_id": "EIL0DHHcmac",
+  "source": "cwsa-EIL0DHHcmac",
+  "path": "data/raw/cwsa/EIL0DHHcmac.mp4",
+  "f0": 2,
+  "f1": 1068,
+  "fps": 29.97003,
+  "duration_s": 35.569,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.368,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.83,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    35.569
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 3), reviewed against detections and by eye",
+  "note": "Pro women skim. Upright at the cut despite the short 36 s length; fade 35.8-36.04. The rope coil on the boat deck is in the lower right foreground.",
+  "dataset": "cwsa2dev",
+  "batch": "batch3",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1081,
+   "fade_t": 35.669,
+   "cut_t": 35.569
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "C1zBoUJgpO8",
+  "clip_id": "C1zBoUJgpO8",
+  "source": "cwsa-C1zBoUJgpO8",
+  "path": "data/raw/cwsa/C1zBoUJgpO8.mp4",
+  "f0": 2,
+  "f1": 1161,
+  "fps": 29.97003,
+  "duration_s": 38.672,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.366,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.13,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    38.672
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Low-angle camera, rider centered against blue sky. Holds rope until ~1.1 then throws it. Rides upright through a fade to black from ~38.8 to the cut at 39.14.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1173,
+   "fade_t": 38.772,
+   "cut_t": 38.672
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "5-i3tc14tlQ",
+  "clip_id": "5-i3tc14tlQ",
+  "source": "cwsa-5-i3tc14tlQ",
+  "path": "data/raw/cwsa/5-i3tc14tlQ.mp4",
+  "f0": 1,
+  "f1": 1157,
+  "fps": 29.97003,
+  "duration_s": 38.572,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.403,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.37,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    38.17
+   ]
+  ],
+  "falls": [
+   {
+    "t": 38.17,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 0.402,
+    "pre_ride_s": 38.17,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 0.84
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Skim. Leans back on the wave 37.9-38.1, falls backward from 38.2 and hits the water at 38.4 (board still under the feet at first). Splash 38.5-38.6, then fade to black. Rider not clearly visible in the water after.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1170,
+   "fade_t": 38.672,
+   "cut_t": 38.572
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "d8GqZsTHvSg",
+  "clip_id": "d8GqZsTHvSg",
+  "source": "cwsa-d8GqZsTHvSg",
+  "path": "data/raw/cwsa/d8GqZsTHvSg.mp4",
+  "f0": 1,
+  "f1": 1639,
+  "fps": 29.97003,
+  "duration_s": 54.655,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.401,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.37,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    54.655
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Skim. Boat deck visible at the bottom, and a tow rope hangs from the tower across the left side for the whole pass (not held). Upright through the fade at 54.8-55.09.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1651,
+   "fade_t": 54.755,
+   "cut_t": 54.655
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "YyLatIuWObo",
+  "clip_id": "YyLatIuWObo",
+  "source": "cwsa-YyLatIuWObo",
+  "path": "data/raw/cwsa/YyLatIuWObo.mp4",
+  "f0": 2,
+  "f1": 901,
+  "fps": 29.97003,
+  "duration_s": 29.997,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.476,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    29.997
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Sunset, rider backlit and silhouetted. Short pass (30.5 s). From ~29.3 the rider stands relaxed with arms down and drifts back off the wave, getting smaller. At 30.3 he is sinking behind the lip, knees going under, during the fade to the cut at 30.46. Not decidable between lost wave and deliberate end. No rope seen at start.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 913,
+   "fade_t": 30.097,
+   "cut_t": 29.997
+  },
+  "falls_in_fade": [
+   {
+    "t": 30.23,
+    "type": "drop",
+    "confidence": "low",
+    "rider_visible_after": true,
+    "post_s": 0.17,
+    "pre_ride_s": 30.23,
+    "starts_riding": true,
+    "note": "End of pass; fall vs deliberate sink not decidable (end_type unclear)."
+   }
+  ]
+ },
+ {
+  "seg_id": "YJoH0HPSPKk",
+  "clip_id": "YJoH0HPSPKk",
+  "source": "cwsa-YJoH0HPSPKk",
+  "path": "data/raw/cwsa/YJoH0HPSPKk.mp4",
+  "f0": 2,
+  "f1": 1488,
+  "fps": 29.97003,
+  "duration_s": 49.583,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.424,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.53,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    49.583
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Junior rider with the boat deck at the bottom. Throws the rope at ~0.6 and it falls onto the deck. Mid-carve with arms out at 49.75 but still up through the fade to the cut at 49.98.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1498,
+   "fade_t": 49.683,
+   "cut_t": 49.583
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "nxNPo-xX3m8",
+  "clip_id": "nxNPo-xX3m8",
+  "source": "cwsa-nxNPo-xX3m8",
+  "path": "data/raw/cwsa/nxNPo-xX3m8.mp4",
+  "f0": 2,
+  "f1": 1473,
+  "fps": 29.97003,
+  "duration_s": 49.082,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.51,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    49.082
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Already riding with no rope at the start. Brief wobble at ~48.1 (one foot near the water), recovered by 48.2. Crouched and still on the board through the fade at 49.3-49.55.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1485,
+   "fade_t": 49.182,
+   "cut_t": 49.082
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "8akP5LdTw-c",
+  "clip_id": "8akP5LdTw-c",
+  "source": "cwsa-8akP5LdTw-c",
+  "path": "data/raw/cwsa/8akP5LdTw-c.mp4",
+  "f0": 2,
+  "f1": 1277,
+  "fps": 29.97003,
+  "duration_s": 42.542,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.367,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.53,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    41.53
+   ]
+  ],
+  "falls": [
+   {
+    "t": 41.53,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 1.012,
+    "pre_ride_s": 41.53,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 1.58
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Skim, no outro. Loses balance at 41.5 with arms flung up, falling into the wave by 41.6 and in the water by 41.8. Hidden in spray after; the loose board is visible 42.1-42.4. Fade to black to the cut at 43.18. A large name lower-third covers the rider's legs and board for most of the pass.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "short_continental",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1294,
+   "fade_t": 42.643,
+   "cut_t": 42.542
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "K7z207NGeHo",
+  "clip_id": "K7z207NGeHo",
+  "source": "cwsa-K7z207NGeHo",
+  "path": "data/raw/cwsa/K7z207NGeHo.mp4",
+  "f0": 0,
+  "f1": 2147,
+  "fps": 23.97602,
+  "duration_s": 89.548,
+  "kind": "wakesurf",
+  "camera": "mixed",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.509,
+  "other_people": true,
+  "holding_rope": false,
+  "rope_until_s": 2.2,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    35.2
+   ],
+   [
+    38.6,
+    63.4
+   ],
+   [
+    64.5,
+    89.0
+   ]
+  ],
+  "falls": [
+   {
+    "t": 35.3,
+    "type": "drop",
+    "confidence": "low",
+    "rider_visible_after": true,
+    "post_s": 2.8,
+    "pre_ride_s": 35.3,
+    "starts_riding": true,
+    "note": "End of run 1: rider rides over the back of the wave at ~33.5. Head and torso are cut off by the top of the frame 33.6-35.2. She sinks upright to chest depth behind the wave 35.2-35.9 and is far behind by 36.2. Lost wave vs deliberate sink not decidable (low confidence). Empty water follows, then a cross-dissolve at ~38.1-38.6 into run 2, which starts with the rope (held until ~39.7)."
+   },
+   {
+    "t": 63.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.6,
+    "pre_ride_s": 24.8,
+    "starts_riding": false,
+    "note": "End of run 2: off balance in the whitewater at 63.3, falls at 63.4 and is in the water by 63.56. Briefly visible in the splash, then gone by 63.8 (high confidence). Cross-dissolve at ~64.0-64.5 into run 3, which starts with the rope (held until ~66.4)."
+   },
+   {
+    "t": 89.0,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.548,
+    "pre_ride_s": 24.5,
+    "starts_riding": false,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 0.55
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye; 2 edit(s)",
+  "note": "Edited in-person video: three runs by the same rider joined by cross-dissolves at ~38.3 and ~64.2 (shot detection missed them), with animated graphic overlays. Final run: crouched low from 88.0, sits back onto the board at 89.0 and goes in by 89.13. This could be a deliberate sit-down, but it looks like a backward fall. A jet ski is in the background around 34-36 s. Riding intervals are roughly 0-35.2, 38.6-63.4 and 64.5-89.0.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "inperson",
+  "not_visible": [
+   [
+    33.6,
+    35.2
+   ],
+   [
+    36.2,
+    38.6
+   ],
+   [
+    64.0,
+    64.5
+   ]
+  ],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 2147,
+   "fade_t": null,
+   "cut_t": null
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "aKVax8_wwFg",
+  "clip_id": "aKVax8_wwFg",
+  "source": "cwsa-aKVax8_wwFg",
+  "path": "data/raw/cwsa/aKVax8_wwFg.mp4",
+  "f0": 1,
+  "f1": 1364,
+  "fps": 29.97003,
+  "duration_s": 45.479,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.437,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.07,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    44.77
+   ]
+  ],
+  "falls": [
+   {
+    "t": 44.77,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.709,
+    "pre_ride_s": 44.77,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 1.21
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "No outro, golden-hour backlight with the rider fairly dark. The camera frames only the legs for the first ~1.4 s (torso out of frame), and the rope handle is barely visible at 0.03. Leans back reaching for the water 44.6-44.8, falls backward 44.9-45.0 and is in the water by 45.1-45.2. Spray only after 45.3; fade to the cut at 46.01.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "short_continental",
+  "not_visible": [
+   [
+    0.0,
+    1.37
+   ]
+  ],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 1379,
+   "fade_t": 45.579,
+   "cut_t": 45.479
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "jxL5tJ0Rq-M",
+  "clip_id": "jxL5tJ0Rq-M",
+  "source": "cwsa-jxL5tJ0Rq-M",
+  "path": "data/raw/cwsa/jxL5tJ0Rq-M.mp4",
+  "f0": 2,
+  "f1": 908,
+  "fps": 29.97003,
+  "duration_s": 30.23,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.422,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.33,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    30.23
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Short pass (30.7 s) but the rider is still upright at the cut. Throws the rope at ~0.4, and the tow rope later hangs in at the left edge. Fade from ~30.4.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 919,
+   "fade_t": 30.33,
+   "cut_t": 30.23
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "SKARLMbh4ME",
+  "clip_id": "SKARLMbh4ME",
+  "source": "cwsa-SKARLMbh4ME",
+  "path": "data/raw/cwsa/SKARLMbh4ME.mp4",
+  "f0": 2,
+  "f1": 1748,
+  "fps": 29.97003,
+  "duration_s": 58.258,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.285,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.03,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    58.258
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Pro skim. Wide fixed-looking camera with the rider small and moving around the frame. Rope trails off at the right after ~1.1. Upright through the fade from ~58.5 to the cut at 58.76.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1761,
+   "fade_t": 58.358,
+   "cut_t": 58.258
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "OFFNTsGVAQg",
+  "clip_id": "OFFNTsGVAQg",
+  "source": "cwsa-OFFNTsGVAQg",
+  "path": "data/raw/cwsa/OFFNTsGVAQg.mp4",
+  "f0": 2,
+  "f1": 1155,
+  "fps": 29.97003,
+  "duration_s": 38.472,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.393,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.53,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    38.33
+   ]
+  ],
+  "falls": [
+   {
+    "t": 38.33,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.142,
+    "pre_ride_s": 38.33,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 0.51
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Shove-it attempt: the board spins out ahead at 38.3 and the rider lands beside it in the water at 38.4. Waist-deep and visible 38.45-38.77, then fade to the cut at 38.91. The thrown rope swings across the frame 0.6-1.9.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1166,
+   "fade_t": 38.572,
+   "cut_t": 38.472
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "goOoufKIs6M",
+  "clip_id": "goOoufKIs6M",
+  "source": "cwsa-goOoufKIs6M",
+  "path": "data/raw/cwsa/goOoufKIs6M.mp4",
+  "f0": 2,
+  "f1": 923,
+  "fps": 29.97003,
+  "duration_s": 30.731,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.515,
+  "other_people": true,
+  "holding_rope": false,
+  "rope_until_s": 0.43,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    30.03
+   ]
+  ],
+  "falls": [
+   {
+    "t": 30.03,
+    "type": "drop",
+    "confidence": "low",
+    "rider_visible_after": true,
+    "post_s": 0.701,
+    "pre_ride_s": 30.03,
+    "starts_riding": true,
+    "note": "End of pass; fall vs deliberate sink not decidable (end_type unclear).",
+    "post_s_before_fade_cut": 1.13
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 4), reviewed against detections and by eye",
+  "note": "Short pass (31.2 s). A boat occupant's head and arms are in frame 0.6-2.3 coiling the rope and briefly block the rider at ~0.8. Crouched low 28.8-29.9, she slips over the back of the wave and kneels into the water by 30.1-30.2, smiling. Head and shoulders stay visible behind the wave until the fade at 31.0. Lost wave vs deliberate sink is not decidable.",
+  "dataset": "cwsa2dev",
+  "batch": "batch4",
+  "stratum": "short_online",
+  "not_visible": [
+   [
+    0.68,
+    0.83
+   ]
+  ],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 936,
+   "fade_t": 30.831,
+   "cut_t": 30.731
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "aZgCY2N8ebU",
+  "clip_id": "aZgCY2N8ebU",
+  "source": "cwsa-aZgCY2N8ebU",
+  "path": "data/raw/cwsa/aZgCY2N8ebU.mp4",
+  "f0": 2,
+  "f1": 2012,
+  "fps": 29.97003,
+  "duration_s": 67.067,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.447,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.73,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    67.067
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Pro men skim, overcast lake. Holds handle until ~0.8 s then tosses it. Rider kept centered and large the whole pass. Rides upright into the fade-out from ~68.2 s, last tile 68.40 still standing.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 2051,
+   "fade_t": 67.167,
+   "cut_t": 67.067
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "Vf2ogwTMT0c",
+  "clip_id": "Vf2ogwTMT0c",
+  "source": "cwsa-Vf2ogwTMT0c",
+  "path": "data/raw/cwsa/Vf2ogwTMT0c.mp4",
+  "f0": 1,
+  "f1": 1476,
+  "fps": 29.97003,
+  "duration_s": 49.216,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.368,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.97,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    49.216
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Pro women surf, hazy gray sky. Rope thrown away 0.77-1.03 s. Crouches low on several turns (12, 36 s), not falls. Upright through the fade from ~49.3 s.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1488,
+   "fade_t": 49.316,
+   "cut_t": 49.216
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "aXPW7EqRLKU",
+  "clip_id": "aXPW7EqRLKU",
+  "source": "cwsa-aXPW7EqRLKU",
+  "path": "data/raw/cwsa/aXPW7EqRLKU.mp4",
+  "f0": 1,
+  "f1": 1645,
+  "fps": 29.97003,
+  "duration_s": 54.855,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.59,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.77,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    54.855
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Pro men skim, brown water and overcast sky, close framing (rider often more than a third of frame height). Handle released ~0.6-0.8 s. Upright through the fade from ~55.0 s.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1656,
+   "fade_t": 54.955,
+   "cut_t": 54.855
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "GN21Ewf43mw",
+  "clip_id": "GN21Ewf43mw",
+  "source": "cwsa-GN21Ewf43mw",
+  "path": "data/raw/cwsa/GN21Ewf43mw.mp4",
+  "f0": 1,
+  "f1": 1098,
+  "fps": 29.97003,
+  "duration_s": 36.603,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.432,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    36.603
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Outlaw men skim. Rope hangs from the tower through the whole pass (not held, no rope_until). Boat side is in the lower right of the frame. Short pass (37 s) but the rider is still standing on the board through the fade (36.8-36.9), so the edit probably trimmed it rather than a fall.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1110,
+   "fade_t": 36.703,
+   "cut_t": 36.603
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "9fJ8Om3-6vA",
+  "clip_id": "9fJ8Om3-6vA",
+  "source": "cwsa-9fJ8Om3-6vA",
+  "path": "data/raw/cwsa/9fJ8Om3-6vA.mp4",
+  "f0": 2,
+  "f1": 1181,
+  "fps": 29.97003,
+  "duration_s": 39.339,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.375,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.83,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    39.339
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Amateur women skim, teal water. The boat's stern deck is fixed at the bottom of the frame. Rope released ~0.8-1.07 s. At the very end the rider leans back with the back foot coming off the board (39.54) and sits down toward the water (39.64-39.74) as the fade and cut hit at 39.77. Fall or deliberate sit-down cannot be told from 0.2 s of footage, so the end is unclear. The short 39.8 s pass hints it ended early.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1192,
+   "fade_t": 39.439,
+   "cut_t": 39.339
+  },
+  "falls_in_fade": [
+   {
+    "t": 39.48,
+    "type": "drop",
+    "confidence": "low",
+    "rider_visible_after": true,
+    "post_s": 0.23,
+    "pre_ride_s": 39.48,
+    "starts_riding": true,
+    "note": "End of pass; fall vs deliberate sink not decidable (end_type unclear)."
+   }
+  ]
+ },
+ {
+  "seg_id": "M6TWs37I6sQ",
+  "clip_id": "M6TWs37I6sQ",
+  "source": "cwsa-M6TWs37I6sQ",
+  "path": "data/raw/cwsa/M6TWs37I6sQ.mp4",
+  "f0": 2,
+  "f1": 1128,
+  "fps": 29.97003,
+  "duration_s": 37.571,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.346,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.63,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    37.571
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Masters men surf. Low camera shooting into the sun, so the rider is a dark silhouette for the whole pass with heavy spray. Rope released ~0.6-0.8 s. Upright through the fade (37.8-38.1). No outro card, just a fade.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "short_continental",
+  "not_visible": [],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 1143,
+   "fade_t": 37.671,
+   "cut_t": 37.571
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "Q7aiW7I740c",
+  "clip_id": "Q7aiW7I740c",
+  "source": "cwsa-Q7aiW7I740c",
+  "path": "data/raw/cwsa/Q7aiW7I740c.mp4",
+  "f0": 1,
+  "f1": 1290,
+  "fps": 29.97003,
+  "duration_s": 43.01,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.434,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.27,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    43.01
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Amateur women surf. Low camera against a bright overcast sky, so the rider in a dark wetsuit is near-silhouette. The name overlay covers the board area much of the time. Rope released ~0.27 s. Near the end (42.5-43.4) the rider stands tall and drifts a little further back, but stays on the board through the fade. No outro.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "short_continental",
+  "not_visible": [],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 1305,
+   "fade_t": 43.11,
+   "cut_t": 43.01
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "aWsZco6AE-A",
+  "clip_id": "aWsZco6AE-A",
+  "source": "cwsa-aWsZco6AE-A",
+  "path": "data/raw/cwsa/aWsZco6AE-A.mp4",
+  "f0": 2,
+  "f1": 851,
+  "fps": 29.97003,
+  "duration_s": 28.328,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.153,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.53,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    28.328
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Pro men surf. The video is a small window (about 800x400 px) in the middle of a black frame, so the rider is tiny in absolute pixels. A boat occupant's arm is briefly in frame at ~2.3 s. Very short pass (28.9 s), but grabbed frames at 28.55 and 28.80 show the rider still standing on the board into the fade, so it was trimmed, not a fall.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 865,
+   "fade_t": 28.428,
+   "cut_t": 28.328
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "6aglV8A3jPM",
+  "clip_id": "6aglV8A3jPM",
+  "source": "cwsa-6aglV8A3jPM",
+  "path": "data/raw/cwsa/6aglV8A3jPM.mp4",
+  "f0": 2,
+  "f1": 1161,
+  "fps": 29.97003,
+  "duration_s": 38.672,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.4,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.23,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    38.672
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Outlaw women skim. Holds the rope until ~1.3 s, and it stays slack in frame for a while. At the end the board turns (38.7), the rider stands upright on the tail (38.85), then sinks to thigh and waist depth (39.0-39.1) as the video fades and cuts at 39.14. The upright, controlled posture suggests a deliberate sink-out, but losing the wave cannot be ruled out in 0.24 s, so treat it as a rider-down event either way.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1173,
+   "fade_t": 38.772,
+   "cut_t": 38.672
+  },
+  "falls_in_fade": [
+   {
+    "t": 38.83,
+    "type": "drop",
+    "confidence": "low",
+    "rider_visible_after": true,
+    "post_s": 0.24,
+    "pre_ride_s": 38.83,
+    "starts_riding": true,
+    "note": "End of pass."
+   }
+  ]
+ },
+ {
+  "seg_id": "Rp3Tp7po8EM",
+  "clip_id": "Rp3Tp7po8EM",
+  "source": "cwsa-Rp3Tp7po8EM",
+  "path": "data/raw/cwsa/Rp3Tp7po8EM.mp4",
+  "f0": 2,
+  "f1": 1116,
+  "fps": 29.97003,
+  "duration_s": 37.17,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.422,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.53,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    37.17
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Amateur women skim, hazy evening light. Rope released ~0.6-0.8 s. At ~3.5-4.1 s the rider is at the left edge and partly cut off (still visible). Crouched riding at 34-36 s, then upright through the fade (37.4-37.6).",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1129,
+   "fade_t": 37.271,
+   "cut_t": 37.17
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "dBg6zZvfKTs",
+  "clip_id": "dBg6zZvfKTs",
+  "source": "cwsa-dBg6zZvfKTs",
+  "path": "data/raw/cwsa/dBg6zZvfKTs.mp4",
+  "f0": 1,
+  "f1": 1970,
+  "fps": 29.97003,
+  "duration_s": 65.699,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.31,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 1.47,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    60.77
+   ]
+  ],
+  "falls": [
+   {
+    "t": 60.77,
+    "type": "drop",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 4.929,
+    "pre_ride_s": 60.77,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 5.3
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 5), reviewed against detections and by eye",
+  "note": "Amateur women skim, sunny river. Holds the handle until ~1.5 s. From ~57 s the rider stands tall with hands on her head (looks like an end-of-pass gesture) and drifts back off the wave. She sinks into the water behind the wave at ~60.8 s (thigh-deep at 60.9, nearly hidden behind the whitewater at 61.15). After that the camera keeps filming the empty wake, with the rider only a distant dot at times, until the cut at 66.10. Over 5 s of post-drop footage, useful for alert latency.",
+  "dataset": "cwsa2dev",
+  "batch": "batch5",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1981,
+   "fade_t": 65.799,
+   "cut_t": 65.699
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "b0kb7Th9LVw",
+  "clip_id": "b0kb7Th9LVw",
+  "source": "cwsa-b0kb7Th9LVw",
+  "path": "data/raw/cwsa/b0kb7Th9LVw.mp4",
+  "f0": 0,
+  "f1": 2134,
+  "fps": 23.97602,
+  "duration_s": 89.006,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.517,
+  "other_people": true,
+  "holding_rope": false,
+  "rope_until_s": 0.5,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    19.85
+   ],
+   [
+    22.2,
+    55.2
+   ],
+   [
+    56.0,
+    88.96
+   ]
+  ],
+  "falls": [
+   {
+    "t": 19.85,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.45,
+    "pre_ride_s": 19.85,
+    "starts_riding": true,
+    "note": "WIPEOUT, not a recovery: board kicks out on a turn at 19.8-19.9, rider airborne and into the water by 20.3, loose board flies at 20.5. Shot then cross-dissolves (21.3-22.2) into a NEW pass where the rider is up on the rope. Unflagged multi-shot compilation."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye; 2 edit(s)",
+  "note": "Multi-shot compilation (not flagged): three shots of the same rider joined by dissolves at ~21.3-22.2 and ~55.2-56.0. Shot 1 (0-20.3) ends in a wipeout at ~19.85. Shot 2 (22.0-55.2) holds the rope until ~26, then rides and is still up at the dissolve. Shot 3 (56.0-89.0) holds the rope until ~68, gets dusky and dark, and is upright at the hard cut after a spin at 87.9-88.4 (crouch at 88.4, not a fall). Jet ski in the background from 14 to 54 s.",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "inperson",
+  "not_visible": [
+   [
+    55.2,
+    56.0
+   ]
+  ],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 2134,
+   "fade_t": null,
+   "cut_t": null
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "WFE-3U9S5iw",
+  "clip_id": "WFE-3U9S5iw",
+  "source": "cwsa-WFE-3U9S5iw",
+  "path": "data/raw/cwsa/WFE-3U9S5iw.mp4",
+  "f0": 2,
+  "f1": 674,
+  "fps": 29.97003,
+  "duration_s": 22.422,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.353,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    22.33
+   ]
+  ],
+  "falls": [
+   {
+    "t": 22.33,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.092,
+    "pre_ride_s": 22.33,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 0.46
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye",
+  "note": "Short pass (22.9 s). Rider loses balance with arms flailing from ~22.3 and falls backward off the board by 22.56. Fade to black starts ~22.6, so the rider is visible only dimly going into the water. Rope swings from the tower and is not held.",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 685,
+   "fade_t": 22.522,
+   "cut_t": 22.422
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "-Ik4ag_4-Bc",
+  "clip_id": "-Ik4ag_4-Bc",
+  "source": "cwsa--Ik4ag_4-Bc",
+  "path": "data/raw/cwsa/-Ik4ag_4-Bc.mp4",
+  "f0": 2,
+  "f1": 1623,
+  "fps": 29.97003,
+  "duration_s": 54.087,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.333,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    52.78
+   ]
+  ],
+  "falls": [
+   {
+    "t": 52.78,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 1.307,
+    "pre_ride_s": 52.78,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 1.71
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye",
+  "note": "Rider slips back off the board at ~52.85 and is in the water by 53.0. Briefly visible in the whitewater until ~53.2, then hidden by the wave. Boat-fixed camera with the stern in the foreground. The rope hangs from the tower and is not held.",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1635,
+   "fade_t": 54.187,
+   "cut_t": 54.087
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "dwOMxptkTkU",
+  "clip_id": "dwOMxptkTkU",
+  "source": "cwsa-dwOMxptkTkU",
+  "path": "data/raw/cwsa/dwOMxptkTkU.mp4",
+  "f0": 2,
+  "f1": 1767,
+  "fps": 29.97003,
+  "duration_s": 58.892,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.339,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    58.892
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye",
+  "note": "Ends upright, with a fade from ~59.1. Low camera with a clear sky.",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1779,
+   "fade_t": 58.992,
+   "cut_t": 58.892
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "v1nfI-VHZmc",
+  "clip_id": "v1nfI-VHZmc",
+  "source": "cwsa-v1nfI-VHZmc",
+  "path": "data/raw/cwsa/v1nfI-VHZmc.mp4",
+  "f0": 1,
+  "f1": 1193,
+  "fps": 29.97003,
+  "duration_s": 39.773,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "rider_height_frac_median": 0.348,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    39.773
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye",
+  "note": "Short pass (40.2 s). Spin at 39.3-39.6, the rider lands off-balance and crouches at 39.8-39.9, then topples into the water at ~39.95. The fade starts ~39.9, so there is very little footage after the fall.",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1204,
+   "fade_t": 39.873,
+   "cut_t": 39.773
+  },
+  "falls_in_fade": [
+   {
+    "t": 39.92,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.22,
+    "pre_ride_s": 39.92,
+    "starts_riding": true,
+    "note": "End of pass."
+   }
+  ]
+ },
+ {
+  "seg_id": "Ub1q67bbX4I",
+  "clip_id": "Ub1q67bbX4I",
+  "source": "cwsa-Ub1q67bbX4I",
+  "path": "data/raw/cwsa/Ub1q67bbX4I.mp4",
+  "f0": 2,
+  "f1": 952,
+  "fps": 29.97003,
+  "duration_s": 31.698,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.404,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    31.03
+   ]
+  ],
+  "falls": [
+   {
+    "t": 31.03,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.668,
+    "pre_ride_s": 31.03,
+    "starts_riding": true,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 1.2
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye",
+  "note": "Skim. Rider loses balance after a turn and lip move (30.4-31.0), falls backward at ~31.1, and is in the water 31.3-31.9 near the board. Fade from ~32.0. Short pass (32.3 s).",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "short_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 968,
+   "fade_t": 31.798,
+   "cut_t": 31.698
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "8BxDviiyXsU",
+  "clip_id": "8BxDviiyXsU",
+  "source": "cwsa-8BxDviiyXsU",
+  "path": "data/raw/cwsa/8BxDviiyXsU.mp4",
+  "f0": 2,
+  "f1": 1140,
+  "fps": 29.97003,
+  "duration_s": 37.971,
+  "kind": "wakesurf",
+  "camera": "steady",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.492,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": 0.93,
+  "discipline": "surf",
+  "riding": [
+   [
+    2.93,
+    36.08
+   ]
+  ],
+  "falls": [
+   {
+    "t": 36.08,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.891,
+    "pre_ride_s": 33.15,
+    "starts_riding": false,
+    "note": "End of pass.",
+    "post_s_before_fade_cut": 2.36
+   }
+  ],
+  "starts": [
+   0.0
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye; 1 edit(s)",
+  "note": "Starts with the rider lying prone on the board holding the rope (0.07-~1.0, then rope tossed), stands up ~3.0. Board slips out at ~36.15 and the rider steps or falls into the water by 36.3. Visible in the water to ~36.6, then hidden behind the wave until the fade. A board flip trick at ~30 brings the board large into the foreground (not a fall).",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "short_continental",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1154,
+   "fade_t": 38.071,
+   "cut_t": 37.971
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "p37xz2SbkGU",
+  "clip_id": "p37xz2SbkGU",
+  "source": "cwsa-p37xz2SbkGU",
+  "path": "data/raw/cwsa/p37xz2SbkGU.mp4",
+  "f0": 2,
+  "f1": 1617,
+  "fps": 29.97003,
+  "duration_s": 53.887,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.423,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "surf",
+  "riding": [
+   [
+    0.0,
+    53.887
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye",
+  "note": "Skim. Into the sun, so the rider is partly backlit. Holds the rope at fade-in, and the rope dangles at left at times. Ends upright, with a fade from ~54.1.",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": true,
+  "fade_cut": {
+   "f1_before": 1630,
+   "fade_t": 53.987,
+   "cut_t": 53.887
+  },
+  "falls_in_fade": []
+ },
+ {
+  "seg_id": "Sh0QsCVwmJw",
+  "clip_id": "Sh0QsCVwmJw",
+  "source": "cwsa-Sh0QsCVwmJw",
+  "path": "data/raw/cwsa/Sh0QsCVwmJw.mp4",
+  "f0": 1,
+  "f1": 1473,
+  "fps": 29.97003,
+  "duration_s": 49.116,
+  "kind": "wakesurf",
+  "camera": "handheld",
+  "slow_motion": false,
+  "rider_size": "large",
+  "rider_height_frac_median": 0.455,
+  "other_people": false,
+  "holding_rope": false,
+  "rope_until_s": null,
+  "discipline": "skim",
+  "riding": [
+   [
+    0.0,
+    49.116
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "single annotator (annotator, batch 6), reviewed against detections and by eye",
+  "note": "Skim. Many low crouches (8-10, 24-26, 32-34, 42-44) that are tricks, not falls. Arms raised at 46-47. Ends upright, with a fade from ~49.3.",
+  "dataset": "cwsa2dev",
+  "batch": "batch6",
+  "stratum": "random_online",
+  "not_visible": [],
+  "backlit": false,
+  "fade_cut": {
+   "f1_before": 1485,
+   "fade_t": 49.216,
+   "cut_t": 49.116
+  },
+  "falls_in_fade": []
+ }
+]

@@ -1,0 +1,525 @@
+[
+ {
+  "seg_id": "burVD1p97p4_3600",
+  "clip_id": "burVD1p97p4_3600",
+  "source": "cwsa-stream-burVD1p97p4",
+  "path": "data/raw/cwsa_streams/burVD1p97p4_3600.mp4",
+  "f0": 0,
+  "f1": 36000,
+  "fps": 15.0,
+  "duration_s": 2400.0,
+  "kind": "wakesurf",
+  "slow_motion": false,
+  "camera": "boat_aft",
+  "camera_note": "Desert lake (Bill Bishop Memorial Day 2). Camera low at the transom with the swim platform at the bottom edge, fixed. Riders surf the wake in the upper part of the frame and are often cut off by the top edge; a fallen rider drifts out through the top edge while the boat goes straight. No cuts, black frames, graphics or overlays.",
+  "rider_size": "medium",
+  "rider_size_source": "by eye",
+  "rider_height_frac_median": null,
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    49.0,
+    109.2
+   ],
+   [
+    207.6,
+    253.6
+   ],
+   [
+    328.2,
+    354.1
+   ],
+   [
+    419.5,
+    464.7
+   ],
+   [
+    538.4,
+    560.5
+   ],
+   [
+    646.0,
+    693.6
+   ],
+   [
+    750.6,
+    780.9
+   ],
+   [
+    849.0,
+    890.8
+   ],
+   [
+    960.3,
+    975.6
+   ],
+   [
+    1067.1,
+    1108.8
+   ],
+   [
+    1158.3,
+    1187.7
+   ],
+   [
+    1251.7,
+    1315.5
+   ],
+   [
+    1401.1,
+    1433.3
+   ],
+   [
+    1504.3,
+    1538.8
+   ],
+   [
+    1662.7,
+    1722.3
+   ],
+   [
+    1909.8,
+    1930.2
+   ],
+   [
+    1985.3,
+    2021.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 109.2,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2290.8,
+    "pre_ride_s": 60.2,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6,
+    "end_type": "wipeout",
+    "ride": 1,
+    "note": "board kicks out 109.13-109.20"
+   },
+   {
+    "t": 253.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 2146.4,
+    "pre_ride_s": 46.0,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 10.4,
+    "end_type": "wipeout",
+    "ride": 2,
+    "note": "pitching back 253.47-253.60"
+   },
+   {
+    "t": 354.1,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 2045.9,
+    "pre_ride_s": 25.9,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.5,
+    "end_type": "deliberate_drop",
+    "ride": 3,
+    "note": "sits down 354.13"
+   },
+   {
+    "t": 464.7,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1935.3,
+    "pre_ride_s": 45.2,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 7.3,
+    "end_type": "wipeout",
+    "ride": 4,
+    "note": "falls back 464.67-464.80"
+   },
+   {
+    "t": 560.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1839.5,
+    "pre_ride_s": 22.1,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4,
+    "end_type": "wipeout",
+    "ride": 5,
+    "note": "board separates 560.40-560.53"
+   },
+   {
+    "t": 693.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1706.4,
+    "pre_ride_s": 47.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.4,
+    "end_type": "wipeout",
+    "ride": 6,
+    "note": "going down 693.60"
+   },
+   {
+    "t": 780.9,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1619.1,
+    "pre_ride_s": 30.3,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.1,
+    "end_type": "deliberate_drop",
+    "ride": 7,
+    "note": "sits into the water 780.93-781.0"
+   },
+   {
+    "t": 975.6,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1424.4,
+    "pre_ride_s": 15.3,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.8,
+    "end_type": "wipeout",
+    "ride": 9,
+    "note": "board shoots forward 975.47-975.60"
+   },
+   {
+    "t": 1108.8,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 1291.2,
+    "pre_ride_s": 41.7,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 4.3,
+    "end_type": "unclear_fall",
+    "ride": 10,
+    "note": "every frame: standing until 1108.73, sinks upright from 1108.80, under at 1109.33, board up 1109.40-1110.3, head in the water 1110.07-1113.1 (corrected 2026-12-27, was: left the picture at 1109.53)"
+   },
+   {
+    "t": 1187.7,
+    "type": "drop",
+    "confidence": "low",
+    "post_s": 1212.3,
+    "pre_ride_s": 29.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 0.5,
+    "end_type": "deliberate_drop",
+    "ride": 11,
+    "note": "every frame: bends and sits 1187.47-1187.67 (tiny figure; kept)"
+   },
+   {
+    "t": 1315.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 1084.5,
+    "pre_ride_s": 63.8,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.1,
+    "end_type": "wipeout",
+    "ride": 12,
+    "note": "drops behind the board 1315.40-1315.47"
+   },
+   {
+    "t": 1433.3,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 966.7,
+    "pre_ride_s": 32.2,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 8.7,
+    "end_type": "wipeout",
+    "ride": 13,
+    "note": "every frame: board leaves the feet 1433.20-1433.27 (blind relabel 1432.93 was the spin wind-up)"
+   },
+   {
+    "t": 1538.8,
+    "type": "drop",
+    "confidence": "medium",
+    "post_s": 861.2,
+    "pre_ride_s": 34.5,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 2.7,
+    "end_type": "unclear_fall",
+    "ride": 14,
+    "note": "sinking upright 1538.73-1538.80"
+   },
+   {
+    "t": 1722.3,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 677.7,
+    "pre_ride_s": 59.6,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 3.7,
+    "end_type": "wipeout",
+    "ride": 15,
+    "note": "board slides out 1722.13-1722.27"
+   },
+   {
+    "t": 1930.2,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 469.8,
+    "pre_ride_s": 20.4,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 5.8,
+    "end_type": "wipeout",
+    "ride": 16,
+    "note": "board noses up 1930.13, coming off 1930.20"
+   },
+   {
+    "t": 2021.2,
+    "type": "wipeout",
+    "confidence": "high",
+    "post_s": 378.8,
+    "pre_ride_s": 35.9,
+    "starts_riding": false,
+    "rider_visible_after": true,
+    "rider_visible_after_s": 6.8,
+    "end_type": "wipeout",
+    "ride": 17,
+    "note": "arm thrown up, pitching 2021.13-2021.20"
+   }
+  ],
+  "starts": [
+   49.0,
+   328.2,
+   419.5,
+   538.4,
+   646.0,
+   750.6,
+   849.0,
+   960.3,
+   1067.1,
+   1158.3,
+   1251.7,
+   1401.1,
+   1504.3,
+   1662.7,
+   1909.8,
+   1985.3
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "not_visible": [],
+  "non_boat": [],
+  "left_frame": [
+   {
+    "t": 890.8,
+    "ride": 8,
+    "confidence": "none"
+   }
+  ],
+  "rope": [
+   [
+    49.0,
+    64.7
+   ],
+   [
+    207.6,
+    219.1
+   ],
+   [
+    328.2,
+    335.6
+   ],
+   [
+    419.5,
+    429.5
+   ],
+   [
+    538.4,
+    549.7
+   ],
+   [
+    646.0,
+    659.2
+   ],
+   [
+    750.6,
+    757.5
+   ],
+   [
+    849.0,
+    863.1
+   ],
+   [
+    960.3,
+    969.3
+   ],
+   [
+    1067.1,
+    1076.4
+   ],
+   [
+    1158.3,
+    1167.8
+   ],
+   [
+    1251.7,
+    1261.3
+   ],
+   [
+    1401.1,
+    1412.0
+   ],
+   [
+    1504.3,
+    1513.9
+   ],
+   [
+    1662.7,
+    1670.2
+   ],
+   [
+    1909.8,
+    1918.9
+   ],
+   [
+    1985.3,
+    1995.5
+   ]
+  ],
+  "rides": [
+   {
+    "ride": 1,
+    "start": 49.0,
+    "start_kind": "deep_water_start_seen",
+    "end": 109.2,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 2,
+    "start": 207.6,
+    "start_kind": "unclear",
+    "end": 253.6,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 3,
+    "start": 328.2,
+    "start_kind": "deep_water_start_seen",
+    "end": 354.1,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 4,
+    "start": 419.5,
+    "start_kind": "deep_water_start_seen",
+    "end": 464.7,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 5,
+    "start": 538.4,
+    "start_kind": "deep_water_start_seen",
+    "end": 560.5,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 6,
+    "start": 646.0,
+    "start_kind": "deep_water_start_seen",
+    "end": 693.6,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 7,
+    "start": 750.6,
+    "start_kind": "deep_water_start_seen",
+    "end": 780.9,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 8,
+    "start": 849.0,
+    "start_kind": "deep_water_start_seen",
+    "end": 890.8,
+    "end_type": "left_frame"
+   },
+   {
+    "ride": 9,
+    "start": 960.3,
+    "start_kind": "deep_water_start_seen",
+    "end": 975.6,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 10,
+    "start": 1067.1,
+    "start_kind": "deep_water_start_seen",
+    "end": 1108.8,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 11,
+    "start": 1158.3,
+    "start_kind": "deep_water_start_seen",
+    "end": 1187.7,
+    "end_type": "deliberate_drop"
+   },
+   {
+    "ride": 12,
+    "start": 1251.7,
+    "start_kind": "deep_water_start_seen",
+    "end": 1315.5,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 13,
+    "start": 1401.1,
+    "start_kind": "deep_water_start_seen",
+    "end": 1433.3,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 14,
+    "start": 1504.3,
+    "start_kind": "deep_water_start_seen",
+    "end": 1538.8,
+    "end_type": "unclear_fall"
+   },
+   {
+    "ride": 15,
+    "start": 1662.7,
+    "start_kind": "deep_water_start_seen",
+    "end": 1722.3,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 16,
+    "start": 1909.8,
+    "start_kind": "deep_water_start_seen",
+    "end": 1930.2,
+    "end_type": "wipeout"
+   },
+   {
+    "ride": 17,
+    "start": 1985.3,
+    "start_kind": "deep_water_start_seen",
+    "end": 2021.2,
+    "end_type": "wipeout"
+   }
+  ],
+  "agreement": "one model annotator per 1210 s chunk (chunks overlap 20 s), merged and checked by a QA agent: every ride end on 0.1 s sheets, every visible deep-water start on 0.2 s sheets, cache cross-check; 18 edit(s)",
+  "note": "Bill Bishop Memorial Day 2, stream time 3600-6000 s. 17 rides, 10.87 riding minutes; 1 ride end(s) out of view (left_frame).",
+  "dataset": "streamsdev2",
+  "role": "dev2"
+ }
+]

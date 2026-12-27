@@ -1,0 +1,3301 @@
+[
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-001_s1",
+  "clip_id": "BD6oq1EC-mA-Scene-001",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-001.mp4",
+  "f0": 0,
+  "f1": 142,
+  "fps": 29.97,
+  "duration_s": 4.74,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-001_s2",
+  "clip_id": "BD6oq1EC-mA-Scene-001",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-001.mp4",
+  "f0": 145,
+  "f1": 172,
+  "fps": 29.97,
+  "duration_s": 0.9,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-002_s1",
+  "clip_id": "BD6oq1EC-mA-Scene-002",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-002.mp4",
+  "f0": 0,
+  "f1": 13,
+  "fps": 29.97,
+  "duration_s": 0.43,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    0.45
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-002_s3",
+  "clip_id": "BD6oq1EC-mA-Scene-002",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-002.mp4",
+  "f0": 31,
+  "f1": 61,
+  "fps": 29.97,
+  "duration_s": 1.0,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.02,
+    1.01
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-003",
+  "clip_id": "BD6oq1EC-mA-Scene-003",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-003.mp4",
+  "f0": 0,
+  "f1": 101,
+  "fps": 29.97,
+  "duration_s": 3.37,
+  "kind": "wakesurf",
+  "camera": "other_boat_or_shore",
+  "slow_motion": true,
+  "rider_size": "medium",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    3.37
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-004_s1",
+  "clip_id": "BD6oq1EC-mA-Scene-004",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-004.mp4",
+  "f0": 0,
+  "f1": 28,
+  "fps": 29.97,
+  "duration_s": 0.93,
+  "kind": "wakesurf",
+  "camera": "other_boat_or_shore",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    0.95
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-004_s2",
+  "clip_id": "BD6oq1EC-mA-Scene-004",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-004.mp4",
+  "f0": 31,
+  "f1": 106,
+  "fps": 29.97,
+  "duration_s": 2.5,
+  "kind": "wakesurf",
+  "camera": "other_boat_or_shore",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-005",
+  "clip_id": "BD6oq1EC-mA-Scene-005",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-005.mp4",
+  "f0": 0,
+  "f1": 103,
+  "fps": 29.97,
+  "duration_s": 3.44,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-006",
+  "clip_id": "BD6oq1EC-mA-Scene-006",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-006.mp4",
+  "f0": 0,
+  "f1": 71,
+  "fps": 29.97,
+  "duration_s": 2.37,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    2.37
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-007",
+  "clip_id": "BD6oq1EC-mA-Scene-007",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-007.mp4",
+  "f0": 0,
+  "f1": 150,
+  "fps": 29.97,
+  "duration_s": 5.01,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-008",
+  "clip_id": "BD6oq1EC-mA-Scene-008",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-008.mp4",
+  "f0": 0,
+  "f1": 88,
+  "fps": 29.97,
+  "duration_s": 2.94,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-009",
+  "clip_id": "BD6oq1EC-mA-Scene-009",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-009.mp4",
+  "f0": 0,
+  "f1": 82,
+  "fps": 29.97,
+  "duration_s": 2.74,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [
+   0.0
+  ],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-010_s1",
+  "clip_id": "BD6oq1EC-mA-Scene-010",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-010.mp4",
+  "f0": 0,
+  "f1": 70,
+  "fps": 29.97,
+  "duration_s": 2.34,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-010_s2",
+  "clip_id": "BD6oq1EC-mA-Scene-010",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-010.mp4",
+  "f0": 73,
+  "f1": 94,
+  "fps": 29.97,
+  "duration_s": 0.7,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-010_s3",
+  "clip_id": "BD6oq1EC-mA-Scene-010",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-010.mp4",
+  "f0": 97,
+  "f1": 112,
+  "fps": 29.97,
+  "duration_s": 0.5,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-011_s1",
+  "clip_id": "BD6oq1EC-mA-Scene-011",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-011.mp4",
+  "f0": 0,
+  "f1": 46,
+  "fps": 29.97,
+  "duration_s": 1.53,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-011_s2",
+  "clip_id": "BD6oq1EC-mA-Scene-011",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-011.mp4",
+  "f0": 49,
+  "f1": 113,
+  "fps": 29.97,
+  "duration_s": 2.14,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-012",
+  "clip_id": "BD6oq1EC-mA-Scene-012",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-012.mp4",
+  "f0": 0,
+  "f1": 226,
+  "fps": 29.97,
+  "duration_s": 7.54,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-013",
+  "clip_id": "BD6oq1EC-mA-Scene-013",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-013.mp4",
+  "f0": 0,
+  "f1": 159,
+  "fps": 29.97,
+  "duration_s": 5.31,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-014",
+  "clip_id": "BD6oq1EC-mA-Scene-014",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-014.mp4",
+  "f0": 0,
+  "f1": 158,
+  "fps": 29.97,
+  "duration_s": 5.27,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    3.9,
+    5.27
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   0.0
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-015",
+  "clip_id": "BD6oq1EC-mA-Scene-015",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-015.mp4",
+  "f0": 0,
+  "f1": 488,
+  "fps": 29.97,
+  "duration_s": 16.28,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-016",
+  "clip_id": "BD6oq1EC-mA-Scene-016",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-016.mp4",
+  "f0": 0,
+  "f1": 97,
+  "fps": 29.97,
+  "duration_s": 3.24,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    2.6,
+    3.24
+   ]
+  ],
+  "falls": [],
+  "starts": [
+   0.0
+  ],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-017",
+  "clip_id": "BD6oq1EC-mA-Scene-017",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-017.mp4",
+  "f0": 0,
+  "f1": 67,
+  "fps": 29.97,
+  "duration_s": 2.24,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": true,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.24
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-018",
+  "clip_id": "BD6oq1EC-mA-Scene-018",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-018.mp4",
+  "f0": 0,
+  "f1": 70,
+  "fps": 29.97,
+  "duration_s": 2.34,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    0.3
+   ]
+  ],
+  "falls": [
+   {
+    "t": 0.3,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 2.04,
+    "pre_ride_s": 0.3,
+    "starts_riding": true,
+    "note": "Rider holding the rope leans back and the board shoots out in front of her (0.2-0.3). By 0.4-0.5 she is going down backward, and she enters the water with a big splash around 0.6. Her head and torso are visible in the whitewater from 1.6 to 2.3."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   1.8
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-019",
+  "clip_id": "BD6oq1EC-mA-Scene-019",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-019.mp4",
+  "f0": 0,
+  "f1": 28,
+  "fps": 29.97,
+  "duration_s": 0.93,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-020",
+  "clip_id": "BD6oq1EC-mA-Scene-020",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-020.mp4",
+  "f0": 0,
+  "f1": 273,
+  "fps": 29.97,
+  "duration_s": 9.11,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-021",
+  "clip_id": "BD6oq1EC-mA-Scene-021",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-021.mp4",
+  "f0": 0,
+  "f1": 185,
+  "fps": 29.97,
+  "duration_s": 6.17,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    6.17
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-022",
+  "clip_id": "BD6oq1EC-mA-Scene-022",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-022.mp4",
+  "f0": 0,
+  "f1": 215,
+  "fps": 29.97,
+  "duration_s": 7.17,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-023",
+  "clip_id": "BD6oq1EC-mA-Scene-023",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-023.mp4",
+  "f0": 0,
+  "f1": 67,
+  "fps": 29.97,
+  "duration_s": 2.24,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    0.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 0.85,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.39,
+    "pre_ride_s": 0.85,
+    "starts_riding": true,
+    "note": "Rider holding the rope rides toward the camera. At 0.8 the board pushes out ahead of her and she leans back past recovery. She is clearly falling backward at 0.9-1.1 and hits the water with a large splash at 1.2-1.3. Afterward only the rope and handle are clear, but a zoomed frame at 2.15 shows her head and arm in the whitewater next to the handle."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   2.0
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-024",
+  "clip_id": "BD6oq1EC-mA-Scene-024",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-024.mp4",
+  "f0": 0,
+  "f1": 47,
+  "fps": 29.97,
+  "duration_s": 1.57,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-025_s1",
+  "clip_id": "BD6oq1EC-mA-Scene-025",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-025.mp4",
+  "f0": 0,
+  "f1": 129,
+  "fps": 29.97,
+  "duration_s": 4.3,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-025_s2",
+  "clip_id": "BD6oq1EC-mA-Scene-025",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-025.mp4",
+  "f0": 132,
+  "f1": 168,
+  "fps": 29.97,
+  "duration_s": 1.2,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-025_s3",
+  "clip_id": "BD6oq1EC-mA-Scene-025",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-025.mp4",
+  "f0": 171,
+  "f1": 357,
+  "fps": 29.97,
+  "duration_s": 6.21,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-026",
+  "clip_id": "BD6oq1EC-mA-Scene-026",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-026.mp4",
+  "f0": 0,
+  "f1": 85,
+  "fps": 29.97,
+  "duration_s": 2.84,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-027",
+  "clip_id": "BD6oq1EC-mA-Scene-027",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-027.mp4",
+  "f0": 0,
+  "f1": 260,
+  "fps": 29.97,
+  "duration_s": 8.68,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": true,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    8.68
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-028",
+  "clip_id": "BD6oq1EC-mA-Scene-028",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-028.mp4",
+  "f0": 0,
+  "f1": 94,
+  "fps": 29.97,
+  "duration_s": 3.14,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": true,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    3.14
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-029_s1",
+  "clip_id": "BD6oq1EC-mA-Scene-029",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-029.mp4",
+  "f0": 0,
+  "f1": 81,
+  "fps": 29.97,
+  "duration_s": 2.7,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-029_s2",
+  "clip_id": "BD6oq1EC-mA-Scene-029",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-029.mp4",
+  "f0": 84,
+  "f1": 632,
+  "fps": 29.97,
+  "duration_s": 18.28,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-030",
+  "clip_id": "BD6oq1EC-mA-Scene-030",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-030.mp4",
+  "f0": 0,
+  "f1": 37,
+  "fps": 29.97,
+  "duration_s": 1.23,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    1.23
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-031",
+  "clip_id": "BD6oq1EC-mA-Scene-031",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-031.mp4",
+  "f0": 0,
+  "f1": 165,
+  "fps": 29.97,
+  "duration_s": 5.51,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    5.51
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-032",
+  "clip_id": "BD6oq1EC-mA-Scene-032",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-032.mp4",
+  "f0": 0,
+  "f1": 67,
+  "fps": 29.97,
+  "duration_s": 2.24,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    2.24
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-033",
+  "clip_id": "BD6oq1EC-mA-Scene-033",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-033.mp4",
+  "f0": 0,
+  "f1": 54,
+  "fps": 29.97,
+  "duration_s": 1.8,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    1.8
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-034",
+  "clip_id": "BD6oq1EC-mA-Scene-034",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-034.mp4",
+  "f0": 0,
+  "f1": 35,
+  "fps": 29.97,
+  "duration_s": 1.17,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-035",
+  "clip_id": "BD6oq1EC-mA-Scene-035",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-035.mp4",
+  "f0": 0,
+  "f1": 66,
+  "fps": 29.97,
+  "duration_s": 2.2,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    2.2
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-036_s1",
+  "clip_id": "BD6oq1EC-mA-Scene-036",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-036.mp4",
+  "f0": 0,
+  "f1": 49,
+  "fps": 29.97,
+  "duration_s": 1.63,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-036_s2",
+  "clip_id": "BD6oq1EC-mA-Scene-036",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-036.mp4",
+  "f0": 52,
+  "f1": 131,
+  "fps": 29.97,
+  "duration_s": 2.64,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "BD6oq1EC-mA-Scene-037",
+  "clip_id": "BD6oq1EC-mA-Scene-037",
+  "source": "BD6oq1EC-mA",
+  "path": "data/clips/BD6oq1EC-mA/BD6oq1EC-mA-Scene-037.mp4",
+  "f0": 0,
+  "f1": 354,
+  "fps": 29.97,
+  "duration_s": 11.81,
+  "kind": "no_rider",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-001",
+  "clip_id": "Y2U67q9yqdg-Scene-001",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-001.mp4",
+  "f0": 0,
+  "f1": 164,
+  "fps": 30.0,
+  "duration_s": 5.47,
+  "kind": "no_rider",
+  "camera": "other_boat_or_shore",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-002_s1",
+  "clip_id": "Y2U67q9yqdg-Scene-002",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-002.mp4",
+  "f0": 0,
+  "f1": 12,
+  "fps": 30.0,
+  "duration_s": 0.4,
+  "kind": "no_rider",
+  "camera": "unclear",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-003",
+  "clip_id": "Y2U67q9yqdg-Scene-003",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-003.mp4",
+  "f0": 0,
+  "f1": 195,
+  "fps": 30.0,
+  "duration_s": 6.5,
+  "kind": "no_rider",
+  "camera": "unclear",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-004_s2",
+  "clip_id": "Y2U67q9yqdg-Scene-004",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-004.mp4",
+  "f0": 8,
+  "f1": 1678,
+  "fps": 30.0,
+  "duration_s": 55.67,
+  "kind": "no_rider",
+  "camera": "other_boat_or_shore",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-005",
+  "clip_id": "Y2U67q9yqdg-Scene-005",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-005.mp4",
+  "f0": 0,
+  "f1": 165,
+  "fps": 30.0,
+  "duration_s": 5.5,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.1,
+    5.47
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-006",
+  "clip_id": "Y2U67q9yqdg-Scene-006",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-006.mp4",
+  "f0": 0,
+  "f1": 22,
+  "fps": 30.0,
+  "duration_s": 0.73,
+  "kind": "unclear",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "small",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-007_s1",
+  "clip_id": "Y2U67q9yqdg-Scene-007",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-007.mp4",
+  "f0": 0,
+  "f1": 62,
+  "fps": 30.0,
+  "duration_s": 2.07,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.05
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-007_s2",
+  "clip_id": "Y2U67q9yqdg-Scene-007",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-007.mp4",
+  "f0": 64,
+  "f1": 185,
+  "fps": 30.0,
+  "duration_s": 4.03,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.02,
+    1.27
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.27,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 2.76,
+    "pre_ride_s": 1.25,
+    "starts_riding": true,
+    "note": "Rider leaning back hard at 3.35 s, lets go of the rope and the board kicks up toward the camera at 3.45 s. The board flies at the stern camera and knocks it to point at the boat seat (4.2 s+). After that only the board and a loose rope are visible, never the rider in the water."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-008",
+  "clip_id": "Y2U67q9yqdg-Scene-008",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-008.mp4",
+  "f0": 0,
+  "f1": 66,
+  "fps": 30.0,
+  "duration_s": 2.2,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.16,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 1.04,
+    "pre_ride_s": 1.16,
+    "starts_riding": true,
+    "note": "Replay of the Scene-007 fall. Feet slipping at 1.15 s, off the board with the board kicking up at 1.25 s. Afterwards only the board flying at the camera is visible, plus brief limbs in the air, not the rider in the water."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-009_s2",
+  "clip_id": "Y2U67q9yqdg-Scene-009",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-009.mp4",
+  "f0": 12,
+  "f1": 81,
+  "fps": 30.0,
+  "duration_s": 2.3,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.3
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.3,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 1.0,
+    "pre_ride_s": 1.3,
+    "starts_riding": true,
+    "note": "Another replay of the same fall. Leaning back on the board at 1.65 s, off the board with the board flipping up at 1.75 s. The board hits the camera, which ends on the boat seat. The rider is not seen in the water."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-010",
+  "clip_id": "Y2U67q9yqdg-Scene-010",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-010.mp4",
+  "f0": 0,
+  "f1": 104,
+  "fps": 30.0,
+  "duration_s": 3.47,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    1.15
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.26,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 2.21,
+    "pre_ride_s": 1.26,
+    "starts_riding": true,
+    "note": "Ropeless rider in the whitewater. One leg kicks back and the body pitches at about 1.05-1.2 s, she is waist-deep in foam by 1.3 s, and only her head shows at 1.6 s. The board is hidden by foam from about 0.6 s, so the exact moment she left it is uncertain. Could be read as a gentle sink, but it looks like an unintended stumble."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   1.6
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-011",
+  "clip_id": "Y2U67q9yqdg-Scene-011",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-011.mp4",
+  "f0": 0,
+  "f1": 263,
+  "fps": 30.0,
+  "duration_s": 8.77,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    5.1
+   ]
+  ],
+  "falls": [
+   {
+    "t": 5.35,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 3.42,
+    "pre_ride_s": 5.35,
+    "starts_riding": true,
+    "note": "Ropeless rider. Leg kicked back and pitching at about 4.9-5.15 s, sinking into the foam by 5.3-5.5 s, and only her head shows in the whitewash from about 6.0-6.5 s. The board is mostly hidden by foam, so the exact loss-of-board moment is uncertain (+/-0.3 s)."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   6.0
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-012",
+  "clip_id": "Y2U67q9yqdg-Scene-012",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-012.mp4",
+  "f0": 0,
+  "f1": 74,
+  "fps": 30.0,
+  "duration_s": 2.47,
+  "kind": "wakesurf",
+  "camera": "rider_pov",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    2.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.23,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.24,
+    "pre_ride_s": 2.23,
+    "starts_riding": true,
+    "note": "POV surfing the wave behind the boat. The hand reaches toward the wave face from 1.9 to 2.1 (could be a deliberate wave touch). At 2.2 the camera rolls hard and the boat leaves frame; at 2.3 to 2.4 the arm plunges into the water with a splash. Only the rider's hand and arm are visible."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-013",
+  "clip_id": "Y2U67q9yqdg-Scene-013",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-013.mp4",
+  "f0": 0,
+  "f1": 24,
+  "fps": 30.0,
+  "duration_s": 0.8,
+  "kind": "wakesurf",
+  "camera": "rider_pov",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-014",
+  "clip_id": "Y2U67q9yqdg-Scene-014",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-014.mp4",
+  "f0": 0,
+  "f1": 24,
+  "fps": 30.0,
+  "duration_s": 0.8,
+  "kind": "wakesurf",
+  "camera": "rider_pov",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-015",
+  "clip_id": "Y2U67q9yqdg-Scene-015",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-015.mp4",
+  "f0": 0,
+  "f1": 24,
+  "fps": 30.0,
+  "duration_s": 0.8,
+  "kind": "wakesurf",
+  "camera": "rider_pov",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-016",
+  "clip_id": "Y2U67q9yqdg-Scene-016",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-016.mp4",
+  "f0": 0,
+  "f1": 45,
+  "fps": 30.0,
+  "duration_s": 1.5,
+  "kind": "wakesurf",
+  "camera": "rider_pov",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [
+   0.3
+  ],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-017",
+  "clip_id": "Y2U67q9yqdg-Scene-017",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-017.mp4",
+  "f0": 0,
+  "f1": 67,
+  "fps": 30.0,
+  "duration_s": 2.23,
+  "kind": "wakesurf",
+  "camera": "rider_pov",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    0.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 0.23,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 2.0,
+    "pre_ride_s": 0.23,
+    "starts_riding": true,
+    "note": "Repeat of the Scene-012 fall. The hand dips to the wave at 0.0 to 0.1, the hand and arm hit the water with a splash at 0.2 to 0.3, and the camera tumbles in whitewater through 0.9 to 1.5. The arm and sleeve stay visible until about 1.0, and at 1.7 to 2.2 the boat pulls away."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-018",
+  "clip_id": "Y2U67q9yqdg-Scene-018",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-018.mp4",
+  "f0": 0,
+  "f1": 48,
+  "fps": 30.0,
+  "duration_s": 1.6,
+  "kind": "wakesurf",
+  "camera": "rider_pov",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": true,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "adjudicated: kind: wakesurf vs unclear -> I chose wakesurf. In a full-resolution crop at 0.6 s the camera is at water level only a few metres behind the transom. The boat has a tower and board racks, and the passengers in the back are looking at the camera. That distance is wakesurf range; wakeboarders and skiers are much farther back on a long rope. The water around the camera is the surf-wave whitewater right behind the boat, not an open wake far astern. No board or rider is visible, so nothing beyond the camera's position and the boat confirms the sport. B's 'unclear' is understandable, but the camera's position is enough to decide. All other fields (no riding, falls, starts, swimming or cuts; rider_size none; people on the boat) match both annotators.",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-019",
+  "clip_id": "Y2U67q9yqdg-Scene-019",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-019.mp4",
+  "f0": 0,
+  "f1": 33,
+  "fps": 30.0,
+  "duration_s": 1.1,
+  "kind": "no_rider",
+  "camera": "unclear",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "adjudicated: kind: wakesurf vs no_rider -> The clip should be labelled no_rider. I checked all 11 tiles in the 0.1 s dense sheet and the overview sheet. From 0.0 to 0.7 s they show only foam, bubbles and turbulent water from a camera at or under the surface, and from 0.8 to 1.0 s a glitch transition. No frame shows a person, a board, a rope, a boat or a wake being ridden, so nothing visible shows wake surfing. Annotation A's wakesurf label and rider_pov camera come from guessing the context, perhaps that a rider's camera went into the water during a fall. The frames don't support that, so I set camera to unclear.",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-020",
+  "clip_id": "Y2U67q9yqdg-Scene-020",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-020.mp4",
+  "f0": 0,
+  "f1": 79,
+  "fps": 30.0,
+  "duration_s": 2.63,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    1.85
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.88,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.75,
+    "pre_ride_s": 1.88,
+    "starts_riding": true,
+    "note": "Rider surfing the wave with no rope. At 1.7 the rider trails a hand in the wave face; at 1.8 to 1.9 they drop back into the lip and lose balance; by 2.0 to 2.2 the body is crumpled in the whitewater (head and arm visible); by 2.3 to 2.6 only spray is visible."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-021",
+  "clip_id": "Y2U67q9yqdg-Scene-021",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-021.mp4",
+  "f0": 0,
+  "f1": 141,
+  "fps": 30.0,
+  "duration_s": 4.7,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": true,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    4.25
+   ]
+  ],
+  "falls": [
+   {
+    "t": 4.25,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.45,
+    "pre_ride_s": 4.25,
+    "starts_riding": true,
+    "note": "Slow-motion replay of the Scene-020 wipeout. At 4.1 to 4.2 the rider leans back into the lip; at 4.3 they sink into the whitewater; at 4.4 to 4.6 the body is in the foam with head and torso visible. The camera blurs at 4.6."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "Y2U67q9yqdg-Scene-022",
+  "clip_id": "Y2U67q9yqdg-Scene-022",
+  "source": "Y2U67q9yqdg",
+  "path": "data/clips/Y2U67q9yqdg/Y2U67q9yqdg-Scene-022.mp4",
+  "f0": 0,
+  "f1": 216,
+  "fps": 30.0,
+  "duration_s": 7.2,
+  "kind": "no_rider",
+  "camera": "unclear",
+  "slow_motion": false,
+  "rider_size": "none",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "aiRd7hJLA-Q-Scene-001",
+  "clip_id": "aiRd7hJLA-Q-Scene-001",
+  "source": "aiRd7hJLA-Q",
+  "path": "data/clips/aiRd7hJLA-Q/aiRd7hJLA-Q-Scene-001.mp4",
+  "f0": 0,
+  "f1": 36,
+  "fps": 30.0,
+  "duration_s": 1.2,
+  "kind": "other_towsport",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.2
+   ]
+  ],
+  "falls": [],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "aiRd7hJLA-Q-Scene-002",
+  "clip_id": "aiRd7hJLA-Q-Scene-002",
+  "source": "aiRd7hJLA-Q",
+  "path": "data/clips/aiRd7hJLA-Q/aiRd7hJLA-Q-Scene-002.mp4",
+  "f0": 0,
+  "f1": 826,
+  "fps": 30.0,
+  "duration_s": 27.53,
+  "kind": "other_towsport",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "small",
+  "other_people": true,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    24.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 24.8,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 2.73,
+    "pre_ride_s": 24.8,
+    "starts_riding": true,
+    "note": "Water skier, not a wake surfer, filmed handheld from a pontoon. Leans back and the ski shoots out at about 24.8 s. The body is visible tumbling in the spray at 25.0 s, then hidden by spray, and the camera pans away by 26.5 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-001",
+  "clip_id": "m1tMNU1tzPA-Scene-001",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-001.mp4",
+  "f0": 0,
+  "f1": 131,
+  "fps": 29.97,
+  "duration_s": 4.37,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.3,
+    3.1
+   ]
+  ],
+  "falls": [
+   {
+    "t": 3.1,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.27,
+    "pre_ride_s": 2.8,
+    "starts_riding": false,
+    "note": "Arms flail at 3.0 to 3.1 s and the rider falls backward off the wave, hitting the water about 3.5 to 3.6 s. An arm is visible above the whitewater until about 3.9 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": false,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-002",
+  "clip_id": "m1tMNU1tzPA-Scene-002",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-002.mp4",
+  "f0": 0,
+  "f1": 90,
+  "fps": 29.97,
+  "duration_s": 3.0,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.1
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.1,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.9,
+    "pre_ride_s": 2.1,
+    "starts_riding": true,
+    "note": "Leans back from 2.0 s, falls backward by 2.2 s and hits the water about 2.4 s. The body is briefly visible lying in the splash at 2.4 s, after which only the handle and spray show."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-003",
+  "clip_id": "m1tMNU1tzPA-Scene-003",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-003.mp4",
+  "f0": 0,
+  "f1": 147,
+  "fps": 29.97,
+  "duration_s": 4.9,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.8,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 2.1,
+    "pre_ride_s": 2.8,
+    "starts_riding": true,
+    "note": "Rides crouched low, holding the rope. Slides off the wave into the flats at 2.4 to 2.7 s, sinks and falls back at about 2.8 s. In the water by 3.0 s with an arm raised, visible until about 3.9 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-004_s1",
+  "clip_id": "m1tMNU1tzPA-Scene-004",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-004.mp4",
+  "f0": 0,
+  "f1": 120,
+  "fps": 29.97,
+  "duration_s": 4.0,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.85
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.83,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": false,
+    "post_s": 1.17,
+    "pre_ride_s": 2.83,
+    "starts_riding": true,
+    "note": "Shot 1: the rider squats or sits down on the board (about 2.3 to 2.8 s), then tips backward off it at about 2.85 to 2.9 s. After 3.0 s only the overturned board and spray are visible until the cut."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-004_s2",
+  "clip_id": "m1tMNU1tzPA-Scene-004",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-004.mp4",
+  "f0": 123,
+  "f1": 210,
+  "fps": 29.97,
+  "duration_s": 2.9,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.02,
+    2.3
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.28,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": false,
+    "post_s": 0.62,
+    "pre_ride_s": 2.26,
+    "starts_riding": true,
+    "note": "Shot 2: the rope flies loose at about 6.3 s, the rider staggers and goes down at 6.4 to 6.5 s. The head is briefly visible at 6.5 s, then only spray until the clip ends."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-005",
+  "clip_id": "m1tMNU1tzPA-Scene-005",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-005.mp4",
+  "f0": 0,
+  "f1": 117,
+  "fps": 29.97,
+  "duration_s": 3.9,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    3.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 3.18,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.72,
+    "pre_ride_s": 3.18,
+    "starts_riding": true,
+    "note": "Leans far back with the board kicked up at 3.2 to 3.4 s and hits the water about 3.5 s. The head and shoulders are visible in the water from 3.6 to 3.8 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-006",
+  "clip_id": "m1tMNU1tzPA-Scene-006",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-006.mp4",
+  "f0": 0,
+  "f1": 64,
+  "fps": 29.97,
+  "duration_s": 2.14,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.25
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.25,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 0.89,
+    "pre_ride_s": 1.25,
+    "starts_riding": true,
+    "note": "Leans back at 1.2 s, falls by 1.3 s, body visible in the water at 1.4 s, then hidden by a large splash."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-007_s1",
+  "clip_id": "m1tMNU1tzPA-Scene-007",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-007.mp4",
+  "f0": 0,
+  "f1": 72,
+  "fps": 29.97,
+  "duration_s": 2.4,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.35
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.33,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.07,
+    "pre_ride_s": 1.33,
+    "starts_riding": true,
+    "note": "Shot 1: the board shoots out ahead and the rider falls backward at 1.3 to 1.5 s, hitting the water about 1.7 s. Briefly visible in the splash."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-007_s2",
+  "clip_id": "m1tMNU1tzPA-Scene-007",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-007.mp4",
+  "f0": 75,
+  "f1": 146,
+  "fps": 29.97,
+  "duration_s": 2.37,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    -0.0,
+    1.15
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.08,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.29,
+    "pre_ride_s": 1.08,
+    "starts_riding": true,
+    "note": "Shot 2: the same kind of fall, the board shoots out at 3.6 to 3.7 s and the rider is in the water about 4.0 s, briefly visible."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-008",
+  "clip_id": "m1tMNU1tzPA-Scene-008",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-008.mp4",
+  "f0": 0,
+  "f1": 79,
+  "fps": 29.97,
+  "duration_s": 2.64,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": false,
+  "riding": [
+   [
+    0.0,
+    1.9
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.88,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.76,
+    "pre_ride_s": 1.88,
+    "starts_riding": true,
+    "note": "Leans back with arms up from 1.8 to 1.9 s, falls backward at 2.0 to 2.1 s and hits the water about 2.2 s. The body is visible in the splash at 2.2 to 2.3 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-009",
+  "clip_id": "m1tMNU1tzPA-Scene-009",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-009.mp4",
+  "f0": 0,
+  "f1": 90,
+  "fps": 29.97,
+  "duration_s": 3.0,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.75
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.75,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": false,
+    "post_s": 1.25,
+    "pre_ride_s": 1.75,
+    "starts_riding": true,
+    "note": "The rider sits back onto the tail at 1.75 to 1.85 s and goes into the water about 1.9 s. Afterwards only the board, rope and spray are visible, with backlighting from the low sun."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-010",
+  "clip_id": "m1tMNU1tzPA-Scene-010",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-010.mp4",
+  "f0": 0,
+  "f1": 52,
+  "fps": 29.97,
+  "duration_s": 1.74,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.05
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.08,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.66,
+    "pre_ride_s": 1.08,
+    "starts_riding": true,
+    "note": "The board pitches up at the wave lip from 0.6 to 1.0 s, the rider's feet come off at about 1.05 to 1.1 s, then the rider crouches and goes in about 1.3 s. Briefly visible in the water at 1.3 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-011",
+  "clip_id": "m1tMNU1tzPA-Scene-011",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-011.mp4",
+  "f0": 0,
+  "f1": 66,
+  "fps": 29.97,
+  "duration_s": 2.2,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.1
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.08,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.12,
+    "pre_ride_s": 1.08,
+    "starts_riding": true,
+    "note": "Lets go of the handle at about 1.0 s, leans back at 1.1 s and falls backward at 1.15 to 1.25 s. The head is visible in the water at about 2.15 s."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-012",
+  "clip_id": "m1tMNU1tzPA-Scene-012",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-012.mp4",
+  "f0": 0,
+  "f1": 135,
+  "fps": 29.97,
+  "duration_s": 4.5,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    3.5
+   ]
+  ],
+  "falls": [
+   {
+    "t": 3.5,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.0,
+    "pre_ride_s": 3.5,
+    "starts_riding": true,
+    "note": "Backlit silhouette early; camera pans and exposure shifts around 2.0 and 2.4 but it looks continuous. Rider pitches forward around 3.4-3.6 with the board kicking out and goes down into whitewater by 3.9-4.0. Rider briefly visible in the splash at 4.0, then hidden."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-013",
+  "clip_id": "m1tMNU1tzPA-Scene-013",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-013.mp4",
+  "f0": 0,
+  "f1": 84,
+  "fps": 29.97,
+  "duration_s": 2.8,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "small",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.5
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.45,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.35,
+    "pre_ride_s": 1.45,
+    "starts_riding": true,
+    "note": "Rider leans back with one arm up at 1.4 and sits back off the board at 1.5. Splash from 1.7 to 2.2, and the rider is visible in the water at 2.4-2.6."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-014",
+  "clip_id": "m1tMNU1tzPA-Scene-014",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-014.mp4",
+  "f0": 0,
+  "f1": 96,
+  "fps": 29.97,
+  "duration_s": 3.2,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.8,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.4,
+    "pre_ride_s": 1.8,
+    "starts_riding": true,
+    "note": "Leg kicks back and the rider pitches forward around 1.7-1.8, the handle flies off around 2.3, and the body is in the water by 2.4. Legs visible at 2.5, after that only splash and the floating rope."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-015",
+  "clip_id": "m1tMNU1tzPA-Scene-015",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-015.mp4",
+  "f0": 0,
+  "f1": 85,
+  "fps": 29.97,
+  "duration_s": 2.84,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": true,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.1
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.1,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.74,
+    "pre_ride_s": 1.1,
+    "starts_riding": true,
+    "note": "Appears to be a roughly 0.5-0.6x replay of the Scene-014 fall: this clip's 0.0 matches 014's 1.2. Leg kicks out around 1.0-1.1, the rider topples from 1.3 to 1.9, and legs are visible at 2.0."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-016",
+  "clip_id": "m1tMNU1tzPA-Scene-016",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-016.mp4",
+  "f0": 0,
+  "f1": 76,
+  "fps": 29.97,
+  "duration_s": 2.54,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.83,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.71,
+    "pre_ride_s": 1.83,
+    "starts_riding": true,
+    "note": "Young rider crouches forward onto a knee around 1.7-1.8 while still holding the handle, then topples backward 2.2-2.4. Legs are up out of the water at 2.4-2.5."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-017",
+  "clip_id": "m1tMNU1tzPA-Scene-017",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-017.mp4",
+  "f0": 0,
+  "f1": 125,
+  "fps": 29.97,
+  "duration_s": 4.17,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.5
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.6,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 2.57,
+    "pre_ride_s": 1.6,
+    "starts_riding": true,
+    "note": "Board separates from the rider around 1.5-1.6 (board visible beside him), he stays upright in the spray until 1.9, then falls back with an arm up 2.0-2.4. Head visible swimming far back at 3.9-4.1."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   3.9
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-018",
+  "clip_id": "m1tMNU1tzPA-Scene-018",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-018.mp4",
+  "f0": 0,
+  "f1": 118,
+  "fps": 29.97,
+  "duration_s": 3.94,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.8,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.14,
+    "pre_ride_s": 2.8,
+    "starts_riding": true,
+    "note": "Rider drops the handle around 2.3-2.4, surfs without the rope briefly, then leans back with an arm up at 2.7-2.8 and falls backward, sitting on the board at 3.2 and in the water by 3.4. Head and arm visible at 3.5 and 3.9."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-019",
+  "clip_id": "m1tMNU1tzPA-Scene-019",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-019.mp4",
+  "f0": 0,
+  "f1": 98,
+  "fps": 29.97,
+  "duration_s": 3.27,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.5
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.77,
+    "pre_ride_s": 1.5,
+    "starts_riding": true,
+    "note": "Rider hits the wake spray at 1.3-1.4, drops the handle and twists off the board at 1.5, is airborne and falling at 1.6-1.8, with legs up at 1.9. The board is launched into the air at 2.1-2.7."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-020",
+  "clip_id": "m1tMNU1tzPA-Scene-020",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-020.mp4",
+  "f0": 0,
+  "f1": 94,
+  "fps": 29.97,
+  "duration_s": 3.14,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.5
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.64,
+    "pre_ride_s": 1.5,
+    "starts_riding": true,
+    "note": "Same event as Scene-019: handle dropped and the rider twists off at 1.5, falls at 1.6-1.9, with legs up at 2.0. The board flies through the air at 2.2-3.0."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-021",
+  "clip_id": "m1tMNU1tzPA-Scene-021",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-021.mp4",
+  "f0": 0,
+  "f1": 99,
+  "fps": 29.97,
+  "duration_s": 3.3,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.6
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.6,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 0.7,
+    "pre_ride_s": 2.6,
+    "starts_riding": true,
+    "note": "Rider drops the rope around 1.5-1.6 and surfs ropeless, then crouches at 2.5, leans back and falls backward at 2.6-2.7, and is in the water at 2.8-2.9."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-022",
+  "clip_id": "m1tMNU1tzPA-Scene-022",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-022.mp4",
+  "f0": 0,
+  "f1": 107,
+  "fps": 29.97,
+  "duration_s": 3.57,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.0
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.05,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.52,
+    "pre_ride_s": 2.05,
+    "starts_riding": true,
+    "note": "Rider leans back at 1.9-2.0, the board shoots out and the handle flies up at 2.1-2.2, and the rider sits back into the water at 2.3-2.4. Then a large splash, with the rider partly visible around 2.4-2.9."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-023_s1",
+  "clip_id": "m1tMNU1tzPA-Scene-023",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-023.mp4",
+  "f0": 0,
+  "f1": 79,
+  "fps": 29.97,
+  "duration_s": 2.64,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.3
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.3,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.34,
+    "pre_ride_s": 1.3,
+    "starts_riding": true,
+    "note": "Segment 1: rider crouches with arms out at 1.3, falls back at 1.4, and is in the whitewater at 1.5-1.6. Head visible in the water at 2.2-2.6 before the cut."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   2.3
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-023_s2",
+  "clip_id": "m1tMNU1tzPA-Scene-023",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-023.mp4",
+  "f0": 82,
+  "f1": 198,
+  "fps": 29.97,
+  "duration_s": 3.87,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.01,
+    2.16
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.21,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.66,
+    "pre_ride_s": 2.2,
+    "starts_riding": true,
+    "note": "Segment 2 (after the cut at 2.7): rider bends over at 4.4-4.7, the handle comes loose at 4.8, he pitches forward at 4.9-5.1 and is in the water at 5.2. Head visible swimming from 5.7 to the end."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   3.06
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-024",
+  "clip_id": "m1tMNU1tzPA-Scene-024",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-024.mp4",
+  "f0": 0,
+  "f1": 85,
+  "fps": 29.97,
+  "duration_s": 2.84,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.5
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.5,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.34,
+    "pre_ride_s": 1.5,
+    "starts_riding": true,
+    "note": "Rider climbs the wave face, board shoots forward and he falls backward holding the handle (1.5 to 1.7); body in the water by 1.9 and lost in the whitewater. A small dark shape (likely head or arm) appears in the wake around 2.5 to 2.7, low certainty."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-025",
+  "clip_id": "m1tMNU1tzPA-Scene-025",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-025.mp4",
+  "f0": 0,
+  "f1": 157,
+  "fps": 29.97,
+  "duration_s": 5.24,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.8
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.85,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 2.39,
+    "pre_ride_s": 2.85,
+    "starts_riding": true,
+    "note": "Rider turns away from the boat around 2.3 to 2.7, then drops into a crouch and goes down on one knee with the board tipping up (2.8 to 2.9). Chest-deep at 3.0, then a large splash at 3.1 to 3.5 as he goes under the wave. Could be a gentle sink, but the splash and the loose board point to a loss of balance. Board floats free from 3.6; head visible in the water from about 4.4 to the end."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   4.4
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-026",
+  "clip_id": "m1tMNU1tzPA-Scene-026",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-026.mp4",
+  "f0": 0,
+  "f1": 139,
+  "fps": 29.97,
+  "duration_s": 4.64,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    3.4
+   ]
+  ],
+  "falls": [
+   {
+    "t": 3.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.24,
+    "pre_ride_s": 3.4,
+    "starts_riding": true,
+    "note": "Rider turns around (spin attempt) at 2.8 to 3.2, loses balance with arms flung out and rope released around 3.3 to 3.4, falls backward into the water at 3.6 to 3.8. Body visible lying in the water at 3.8 and a hand at 3.9 to 4.0, then hidden by whitewater."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-027",
+  "clip_id": "m1tMNU1tzPA-Scene-027",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-027.mp4",
+  "f0": 0,
+  "f1": 96,
+  "fps": 29.97,
+  "duration_s": 3.2,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.4
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.4,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": true,
+    "post_s": 1.8,
+    "pre_ride_s": 1.4,
+    "starts_riding": true,
+    "note": "Rider carves up the face, leans back with arms flailing at 1.4 to 1.6 and drops into the wave around 1.7 (splash 1.8 to 2.0). A small dark head is visible in the wake around 2.8 to 3.2."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   2.8
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-028",
+  "clip_id": "m1tMNU1tzPA-Scene-028",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-028.mp4",
+  "f0": 0,
+  "f1": 230,
+  "fps": 29.97,
+  "duration_s": 7.67,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    6.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 6.18,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.49,
+    "pre_ride_s": 6.18,
+    "starts_riding": true,
+    "note": "Board nose lifts and wobbles at 5.6 to 5.9. Rider is thrown off balance around 6.1 to 6.2, with spray at 6.3 to 6.5 as he falls toward the left edge of frame, and is in the water by 6.8. Head visible in the whitewater at 7.4 to 7.6, and the handle floats free."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   7.4
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-029",
+  "clip_id": "m1tMNU1tzPA-Scene-029",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-029.mp4",
+  "f0": 0,
+  "f1": 94,
+  "fps": 29.97,
+  "duration_s": 3.14,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    1.6
+   ]
+  ],
+  "falls": [
+   {
+    "t": 1.63,
+    "type": "wipeout",
+    "confidence": "high",
+    "rider_visible_after": false,
+    "post_s": 1.51,
+    "pre_ride_s": 1.63,
+    "starts_riding": true,
+    "note": "Rider over-rotates and her feet come off the board at 1.6 to 1.7, she drops the rope, the board separates at 1.8 and she falls forward into the water at 2.0 to 2.1. After the splash she is hidden by whitewater for the rest of the clip; nothing clearly identifiable as the rider is seen."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-030",
+  "clip_id": "m1tMNU1tzPA-Scene-030",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-030.mp4",
+  "f0": 0,
+  "f1": 61,
+  "fps": 29.97,
+  "duration_s": 2.04,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "medium",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    0.1
+   ]
+  ],
+  "falls": [
+   {
+    "t": 0.05,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.99,
+    "pre_ride_s": 0.05,
+    "starts_riding": true,
+    "note": "Clip opens mid-fall: the rider is already leaning far back with the board kicking out at 0.0 to 0.2, hits the water at 0.3 to 0.5, and the onset was probably just before the clip starts. Head visible in the water from about 1.0 to 2.0 while the handle floats nearer the boat."
+   }
+  ],
+  "starts": [],
+  "swimming": [
+   1.0
+  ],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ },
+ {
+  "seg_id": "m1tMNU1tzPA-Scene-031",
+  "clip_id": "m1tMNU1tzPA-Scene-031",
+  "source": "m1tMNU1tzPA",
+  "path": "data/clips/m1tMNU1tzPA/m1tMNU1tzPA-Scene-031.mp4",
+  "f0": 0,
+  "f1": 103,
+  "fps": 29.97,
+  "duration_s": 3.44,
+  "kind": "wakesurf",
+  "camera": "boat",
+  "slow_motion": false,
+  "rider_size": "large",
+  "other_people": false,
+  "holding_rope": true,
+  "riding": [
+   [
+    0.0,
+    2.2
+   ]
+  ],
+  "falls": [
+   {
+    "t": 2.2,
+    "type": "wipeout",
+    "confidence": "medium",
+    "rider_visible_after": true,
+    "post_s": 1.24,
+    "pre_ride_s": 2.2,
+    "starts_riding": true,
+    "note": "Board digs into the whitewater at 1.7 to 2.0, with spray and the board partly submerged. Rider throws an arm back at 2.2 to 2.3 and crumples into the water at 2.5 to 2.7, still holding the rope. Visible in the water at 2.7 to 2.8 before the shot fades to black."
+   }
+  ],
+  "starts": [],
+  "swimming": [],
+  "starts_riding": true,
+  "agreement": "both annotators agreed",
+  "dataset": "clips"
+ }
+]
