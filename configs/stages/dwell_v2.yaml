@@ -1,0 +1,324 @@
+# STAGE 2, kept for reference and pinned by tests: stage 1 with the session lifecycle
+# settings switched on. Changed from dwell_v1.yaml (dwell section only):
+#   ride_evidence_s 0.5, ride_evidence_scope after_fall_calibrated, edge_margin 0.02,
+#   edge_arm_scope evidence, collapse_cue full, collapse_hold_s 0.4, arm_gap_s 0.2,
+#   post_fall_arm_gate false, recovery_height_gate false.
+# The blink rules are off here. To run the system use configs/default.yaml.
+#
+# Pipeline configuration. Every value is documented in code: state_machine in
+# state_machine.py (StateMachineConfig), dwell in dwell_machine.py (DwellConfig),
+# rider_lock in tracker.py (RiderSelector), decision/features in session.py.
+#
+# Without this file (or with these sections removed) the in-code defaults are the
+# ORIGINAL design: decision.logic rule + rider_lock.policy state. This file
+# switches to the absence-dwell rule with the age lock, which measured fewer
+# false alarms at equal or better fall recall on the labeled clips.
+
+detector:
+  weights: yolov8n.pt   # stock COCO for Phase 1; swap for fine-tuned weights in Phase 2
+  conf: 0.25
+  imgsz: 960            # higher input size helps the small/distant-rider case
+  device: null          # null/auto = mps on Mac, else cuda, else cpu (resolved in
+                        # detector.py; Ultralytics alone would pick the CPU)
+  roi: null             # tow-zone crop as normalized [x1, y1, x2, y2], e.g.
+                        # [0.15, 0.10, 0.85, 0.75] on a FIXED camera. Cuts
+                        # inference cost ~4-5x (same effective rider resolution
+                        # at a lower imgsz on the crop) AND confines rider
+                        # election to the tow zone so boat occupants can't
+                        # compete for primary. Leave null for handheld footage.
+
+capture:
+  fallback_fps: 30.0    # used when the source reports a bogus fps (many RTSP cams)
+
+tracker:
+  kind: bytetrack       # bytetrack | simple (falls back to simple if supervision missing)
+  # Blink options (2026-11-17, see SessionSettings in session.py). Defaults
+  # reproduce the original tracker.
+  low_conf: 0.0         # 0 = off. Else ByteTrack also gets boxes from this confidence
+                        # (>= 0.1) up to detector.conf, read only by its low-score
+                        # pass: they continue a track matched on the previous frame
+                        # and never start one. Measured: it delayed 12 clip and
+                        # stream alerts by one to three frames (a fallen rider's
+                        # weak boxes keep the track alive), so it stays off
+  match_thresh: 0.8     # ByteTrack's first-pass cost limit, cost = 1 - IoU x
+                        # confidence. 0.85 and 0.9 lost 2 to 7 falls (they kept
+                        # tracks on the fallen rider's remains), so keep 0.8
+
+clips:
+  enabled: true         # auto-save a clip around every rider_down alert
+  dir: alerts
+  pre_s: 12.0           # seconds of pre-roll kept in the rolling buffer
+  post_s: 6.0           # seconds recorded after the alert
+
+alerts:
+  sound: true           # false disables all alert sinks
+  sink: auto            # auto | afplay | aplay | command | console | none
+                        # auto: afplay on macOS, aplay/paplay on Linux, else
+                        # terminal bell — the alert must exist on EVERY platform
+  command: null         # extra shell command per alert (GPIO buzzer, NMEA send)
+  early_warning: false  # true: a soft chirp + console line the moment a fall is
+                        # SUSPECTED (~0.2 s after the rider box vanishes with the
+                        # dwell rule), then the full alarm at confirmation. For a
+                        # recall-first listener; expect more chirps than alarms.
+
+decision:
+  logic: dwell          # dwell | rule
+                        # dwell: alert when the locked rider box stays missing
+                        #   (section "dwell" below); ignores box shape
+                        # rule: the original cue + corroboration state machine
+                        #   (section "state_machine" below)
+
+rider_lock:
+  policy: age           # age | state
+                        # age: lock the longest-detected person track in the ROI
+                        #   once it has been seen lock_after_s, whatever the
+                        #   decision state
+                        # state: lock when the decision machine says riding started
+  lock_after_s: 0.5
+  reacquire_max_gap_s: 6.0  # a locked rider missing this long while not riding
+                            # releases the lock so the next rider can be elected
+  # Optional extras below. Every value here reproduces the original behavior;
+  # see RiderSelector in tracker.py. Measured on the clips and CWSA in the
+  # 2026-11-17 front round, not yet validated on unseen data.
+  tie_break: order          # order | center. Tracks equally old at the age lock
+                            # (within 0.1 s): order = whichever the tracker lists
+                            # first; center = nearest the ROI (or frame) center
+  warm_lock_after_s: null   # warm start only (footage begins mid-ride): the first
+                            # lock needs this much detected time; null = lock_after_s.
+                            # Only evaluation replays start warm, so this never
+                            # changes a live run
+  handoff: false           # true: when the locked track is lost, a NEW track
+                            # (detected <= handoff_max_age_s) of the rider's height
+                            # within handoff_max_dist rider heights takes the lock
+                            # on the same frame (the tracker re-started the rider
+                            # under a new id after a fast pan). Never while a
+                            # suspicion is open or the rider is down. Risk: a
+                            # different rider-height person appearing that close
+                            # before the vanish rule fires would hide a fall.
+  handoff_max_dist: 0.75    # rider heights, center to center
+  handoff_max_age_s: 1.0
+  rescue_conf: 0.0          # 0 = off. Else, while the locked track is missing, a
+                            # person box down to this confidence (>= 0.05) that the
+                            # tracker did not hand back stands in for the rider if
+                            # it is near the last box and of the rider's height.
+                            # The detector then runs at this floor and boxes below
+                            # detector.conf reach only this rescue.
+  rescue_max_dist: 0.5      # rider heights, from the last (rescued) box
+  match_height_ratio: 0.8   # rescue and hand-off: height within [r, 1/r] x the
+                            # rider's median tracked height over the last 1 s
+                            # (0.6 let the rescue hide 3 clip falls)
+  elect_min_aspect: 0.0     # 0 = off. Else the age lock counts only the time a
+                            # track's box is at least this tall for its width
+                            # (a standing rider), so a squat swimmer box is never
+                            # elected. Cost 4 clip warnings warm and 8 cold at
+                            # 1.2 (riders filmed side-on are wide), so it stays off
+  elect_edge_margin: 0.0    # 0 = off. Else time a track's box spends within this
+                            # fraction of any frame edge does not count either
+  # Proxy return (2026-11-17 "blink" round, see RiderSelector.proxy): while a
+  # vanish suspicion is open, a person box of any id stands in for the rider
+  # when the rider's last tracked box was at rider height (they blinked out
+  # standing), the box is at least proxy_conf, its height is within
+  # [r, 1/r] x the rider's tracked height (r = proxy_height_ratio), it is
+  # upright (proxy_min_aspect), its center is within proxy_dist +
+  # proxy_dist_rate x (seconds since the last tracked box) rider heights of
+  # that box, no track that was seen beside the rider holds it, and nobody
+  # else was seen near the rider lately (proxy_alone_dist). If the suspicion
+  # clears on such a box, the lock moves to the track that holds it. The
+  # tracker restarts a fast-moving rider under a new id (or drops a box it
+  # cannot associate) and the alarm fired with the rider boxed on screen.
+  # Risks: a splash boxed like a standing person at the spot for return_s,
+  # or a person who first appears inside the gate as the rider goes, delays
+  # or hides that alert. Margin: one real fall (streamsdev 2182.1, a rider
+  # still upright while falling) is delayed 0.87 s when proxy_height_ratio
+  # 0.65 and proxy_dist_rate 1.25 are set together (either alone is fine),
+  # see tests/test_blink_regress.py.
+  proxy_conf: 0.0           # 0 = off. default.yaml: 0.35, ByteTrack's own threshold
+                            # for starting a track from a lone box
+  proxy_height_ratio: 0.7   # 0.6 and 0.65 with proxy_dist_rate 1.25 or more delayed
+                            # that upright falling rider's alert by 0.87 s
+  proxy_dist: 0.5           # rider heights: box jitter (an upper/lower body split
+                            # moves the center by about half a height)
+  proxy_dist_rate: 1.0      # rider heights per second from the last tracked frame.
+                            # A return that clears before the alarm starts by
+                            # vanish_s + confirm_s - return_s after the first
+                            # missing frame, when the gate is 0.967 rider heights
+                            # at 15 fps (0.933 at 30): a person who first appears
+                            # farther away cannot hide the alarm. A rider crossing
+                            # faster than about 1.8 rider heights per second leaves
+                            # the gate (up to 3 measured) and still alarms
+  proxy_min_aspect: 0.0     # default.yaml: 1.0
+                            # 0 = off. Else a proxy box must be at least this tall
+                            # for its width, like a standing rider (as
+                            # dwell.ride_aspect). A fallen rider's body is boxed
+                            # wide: a 180 x 111 px box on a real wipeout came
+                            # within 2 frames of clearing the suspicion
+  proxy_alone_dist: 0.0     # default.yaml: 2.0
+                            # 0 = off. Else no proxy while another person box
+                            # shaped like the rider (any id, tracked or not) was
+                            # seen within this many rider heights of the tracked
+                            # rider in the last proxy_alone_s, so a person whose
+                            # id changes or whom the tracker drops at the fall
+                            # cannot hide it. 2.0: the gate's reach before the
+                            # alarm (about 1) plus 1 for both people moving
+  proxy_alone_s: 10.0       # seconds
+  proxy_tracked_after_follow: false # default.yaml: true. After a suspicion
+                            # cleared on boxes no track holds, the next proxy box
+                            # must be held by a track until the rider's own track
+                            # is seen again. ByteTrack starts a track from a box
+                            # at 0.35 or more on two frames running, so a rider
+                            # who is back is tracked within a few frames, and a box
+                            # it never follows cannot keep clearing suspicions
+  # Relock rules (2026-11-17 "relock" round), all off here. configs/default.yaml
+  # turns the challenger and the relock on and documents the measurements.
+  # See RiderSelector in tracker.py.
+  challenge: false          # true: while the machine is armed, the lock moves from a
+                            # holder that stayed put to a track that travels
+                            # like a rider (upright, not tiny, not cut by an edge)
+  challenge_window_s: 6.0   # seconds of history the travel is measured over
+  challenge_static: 0.1     # rider heights: a holder that traveled less is static
+  challenge_travel: 0.3     # rider heights: a challenger that traveled this much moves
+  challenge_min_span_s: 2.0 # a challenger's history must span this long
+  challenge_min_aspect: 1.0 # a challenger is at least this tall for its width
+  challenge_edge_margin: 0.02 # ... not within this of the bottom or a side edge
+  challenge_min_height: 0.06 # ... and at least this tall (fraction of the frame)
+  challenge_max_height: 0.5 # ... and at most this tall (0 = no upper bound)
+  challenge_spare_moved: true # never challenge a holder track that moved like
+                            # a rider while it held the lock
+  elect_skip_static: false  # true: the age lock never elects a static track
+  relock: false             # true: after an alert, a tracked box that holds the
+                            # rider's height, upright, near the rider's last box,
+                            # for relock_persist_s takes the lock and re-arms
+  relock_persist_s: 0.3
+  relock_max_gap_s: 2.0     # seconds after the rider's last tracked box
+  relock_min_height: 0.06   # a relock box is at least this tall (fraction of the frame)
+  relock_edge_margin: 0.02  # ... and not within this of the bottom or a side edge
+
+features:
+  assume_upright: false # true: read every person box as upright (turns off the
+                        # aspect-ratio swimmer shim the rule machine relies on)
+
+dwell:
+  vanish_s: 0.2             # rider box missing this long -> fall_suspected
+  confirm_s: 0.5            # ... and not back this much later -> rider_down
+  return_s: 0.3             # a returning box must stay this long to clear
+  return_height_ratio: 0.6  # ... and be at least this x the pre-vanish height
+  ref_window_s: 1.0         # pre-vanish height = median over this window
+  arm_s: 0.8                # continuous presence before a vanish can count
+  warm_arm_s: 0.3           # first arming when started warm (mid-ride footage)
+  rearm_on_clear: true      # a cleared suspicion goes straight back to watching.
+                            # false = the prototype, which waited for arm_s of
+                            # presence and missed a fall inside that window.
+                            # Same results on the CWSA passes and clips either way.
+  # chosen: false (a height bar from a near-camera person locked out later
+  #   riders)
+  post_fall_arm_gate: false # after an alert, the first arming (also after the
+                            # lock is released) needs a box >= return_height_ratio
+                            # x the fallen rider's height, so a re-boxed swimmer
+                            # cannot re-arm and alarm twice. A next rider much
+                            # smaller in frame than the fallen one will not arm
+                            # until this is set to false.
+  alert_cooldown_s: 5.0     # suppress a second alert inside this window, but only
+                            # until the rider is verified back up (re-armed)
+  starting_clear_s: 4.0     # absence before STARTING -> IDLE (releases the lock)
+  recovery_clear_s: 6.0     # absence before RECOVERY -> IDLE (releases the lock)
+  shrink_ratio: 0.0         # optional box-shrink cue, 0 = off (0.6 was tested and
+                            # added false alarms)
+  shrink_lag_start_s: 1.5
+  shrink_lag_end_s: 0.5
+  shrink_min_cover_s: 0.3   # boxed history in the lag window must cover this long
+                            # (as a span and as a sample count); also the coverage
+                            # the shape cues need in their reference window
+  shrink_route: full        # full: a shrunk box counts as missing (can alert).
+                            # early: a box shrunk for vanish_s opens an early-warning
+                            # suspicion (chirp only, never rider_down by itself)
+  # Held shape cues for a fallen rider who stays boxed, each none | early | full.
+  # early = fall_suspected that can chirp but never alerts by itself (it becomes a
+  # full suspicion if the box then vanishes for vanish_s); full = a suspicion that
+  # confirms into rider_down like a vanish. Conditions compare the box with its
+  # own median over ref_window_s before the cue started; missing frames continue
+  # a cue's run, a normal-shaped box ends it.
+  drop_cue: none            # height below drop_ratio x reference height
+  drop_hold_s: 0.3
+  aspect_cue: none          # height/width below aspect_ratio x reference aspect
+  aspect_hold_s: 0.3
+  # chosen: full (catches a rider who sits back and is dragged, still boxed)
+  collapse_cue: full        # both at once
+  # chosen: 0.4 (0.1 added 3 CWSA false alarms, 0.6 lost a streams trigger)
+  collapse_hold_s: 0.4
+  drop_ratio: 0.6
+  aspect_ratio: 0.5
+  arm_credit_lock_age: false  # true: the first arming after an age lock counts the
+                              # track's detected time before the lock (arms at
+                              # arm_s of presence instead of lock_after_s + arm_s)
+  # chosen: 0.2 (+4 warnings on clips cold, nothing else changed)
+  arm_gap_s: 0.2            # a box gap shorter than this does not restart the
+                            # arming run (detector blinks); 0 = any gap restarts it
+  return_gap_s: 0.0         # 0 = off. Else, inside a suspicion, a run of missing
+                            # frames shorter than this does not restart a rider-height
+                            # return (a short box still does). default.yaml: 0.1 (two
+                            # missing frames at 15 fps, three at 30)
+  min_arm_height_frac: 0.0  # optional arming gates, 0 = off
+  min_arm_aspect: 0.0
+  # Session lifecycle (2026-11-17, measured on the whole-session streams), see
+  # DwellConfig in dwell_machine.py. All off in dwell_v1.yaml.
+  # chosen: 0.5 (0.3 added a cwsa2dev riding false alarm)
+  ride_evidence_s: 0.5      # 0 = off. Else an arming in scope also needs this much
+                            # riding evidence: an upright box (aspect >= ride_aspect)
+                            # not cut by the frame bottom or a side, within the last
+                            # ride_window_s of the current presence run, gathered
+                            # after the last alert. With it on, an alert on a box
+                            # that showed no riding evidence before it vanished sets
+                            # no post-fall height bar (this matters only with the
+                            # height gates on)
+  ride_aspect: 1.0          # taller than wide. On the streams 1.2 gave fewer
+                            # alerts outside riding, 1.4 lost a fall (a crouched
+                            # rider re-arming after a false alarm)
+  ride_window_s: 2.0
+  # chosen: after_fall_calibrated (after_fall locked a side-on camera out
+  #   after its first alert, after_rider_fall let non-rider alerts chain: 39
+  #   outside on the streams)
+  ride_evidence_scope: after_fall_calibrated # which armings need the evidence. always (all but
+                            # a warm start's first) | after_fall (after any alert,
+                            # until one arming succeeds) | after_rider_fall (only
+                            # after an alert on a box that showed riding evidence
+                            # before it vanished) | after_fall_calibrated (after
+                            # any alert, once the session has had one alert on such
+                            # a box). Side-on or close-up footage may never show a
+                            # rider upright and uncut, and only the last two scopes
+                            # then never ask for evidence
+  # chosen: 0.02
+  edge_margin: 0.02         # 0 = off. Else a box whose bottom is within this
+                            # fraction of the frame bottom cannot arm (near-camera
+                            # people on the swim platform or deck, see
+                            # edge_arm_scope), and a box this close to the bottom
+                            # or a side is never riding evidence
+  # chosen: evidence (always kept close-up clip riders from arming on a cold
+  #   start)
+  edge_arm_scope: evidence  # always | evidence (the bottom-edge gate blocks only
+                            # the armings that need riding evidence, so a rider
+                            # filmed close up still arms on a cold start)
+  # chosen: false (with both height gates on and edge_margin 0.01, 9 streams
+  #   falls were lost)
+  recovery_height_gate: false # false: RECOVERY re-arms like STARTING (arm_s of
+                            # presence plus riding evidence) instead of needing
+                            # return_height_ratio x the fallen rider's height
+
+state_machine:
+  conf_thresh: 0.35
+  reacquire_conf: 0.40
+  start_min_s: 0.7
+  ride_confirm_s: 0.8
+  reacquire_s: 0.3
+  confirm_window_s: 1.5
+  track_lost_s: 0.5          # seconds — independent of video fps / --stride
+  height_collapse_rel: -2.0  # box shrinking at 200% of its own height per second
+  min_collapse_height: 0.03
+  starting_clear_s: 4.0
+  recovery_clear_s: 6.0
+  splash_corroboration_min: 0.15  # peak splash that corroborates a vanish
+  board_conf_min: 0.5        # near-conclusive evidence needs high confidence
+  collapse_memory_s: 1.0     # collapse this recently before a vanish corroborates it
+  vanish_alert_s: 4.0        # rider continuously missing this long -> alert regardless
+  alert_cooldown_s: 5.0      # suppress a second alert within this window
+  class_flip_opens: true     # false: the aspect-ratio swimmer reading can no longer
+                             # OPEN a suspicion (still corroborates one)

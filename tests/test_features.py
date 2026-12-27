@@ -157,3 +157,24 @@ def test_box_height_velocity_negative_when_shrinking():
     fx.update(0.3, [], track((400.0, 100.0, 440.0, 250.0)))  # shorter
     feats = fx.update(0.6, [], track((400.0, 100.0, 440.0, 180.0)))  # shorter still
     assert feats.box_height_vel is not None and feats.box_height_vel < 0
+
+
+def test_assume_upright_reads_every_person_box_as_rider():
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0, assume_upright=True)
+    feats = fx.update(0.0, [], track(SQUAT_SWIMMER, conf=0.7))
+    assert feats.rider_up_conf == 0.7
+    assert feats.person_in_water_conf == 0.0
+
+
+def test_assume_upright_leaves_finetuned_classes_alone():
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0, assume_upright=True)
+    feats = fx.update(0.0, [], track(SQUAT_SWIMMER, cls="person_in_water", conf=0.8))
+    assert feats.person_in_water_conf == 0.8 and feats.rider_up_conf == 0.0
+
+
+def test_assume_upright_off_by_default_and_box_aspect_reported():
+    fx = FeatureExtractor(fps=FPS, frame_height=H, ema_alpha=1.0)
+    assert fx.assume_upright is False
+    feats = fx.update(0.0, [], track(TALL_RIDER))
+    assert abs(feats.box_aspect - 3.0) < 1e-9
+    assert fx.update(0.1, [], None).box_aspect is None

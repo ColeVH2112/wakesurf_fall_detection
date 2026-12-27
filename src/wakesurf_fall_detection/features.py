@@ -18,6 +18,7 @@ class Detection:
     xyxy: tuple[float, float, float, float]
     conf: float
     cls: str  # "rider_up" | "person_in_water" | "board_loose" | "person" (phase-1 stock model)
+    rider: float | None = None  # P(this person is up and riding) from the rider check, None = not scored
 
     @property
     def width(self) -> float:
@@ -46,7 +47,53 @@ class FrameFeatures:
     box_height_frac: float | None = None  # primary box height / frame height
     box_height_vel: float | None = None  # d(box_height_frac)/dt, 1/s
     box_height_rel_vel: float | None = None  # height_vel / median height over window, 1/s
+    box_aspect: float | None = None  # primary box height / width (raw, unsmoothed)
     splash_score: float = 0.0  # 0..1, bright-burst proxy near the rider
+    # Primary box edges as fractions of the frame (left/right need the frame width).
+    box_bottom_frac: float | None = None
+    box_top_frac: float | None = None
+    box_left_frac: float | None = None
+    box_right_frac: float | None = None
+    # decision.logic "evidence" only: the highest probability that a person in
+    # view is up and riding (0 = nobody), the machine's running doubt (s) and the
+    # doubt at which it alerts now.
+    riding: float | None = None
+    doubt: float | None = None
+    alert_at: float | None = None
+    # Share of the picture between the rider's box and the nearest left, right or
+    # top edge (0 = touches it).
+    edge_gap: float | None = None
+
+
+def upright(aspect: float | None, min_aspect: float) -> bool:
+    """A box at least `min_aspect` times taller than wide (always true at 0).
+
+    A person standing on a board, seen from the boat along the wake, is two to
+    three times taller than wide. A swimmer's head and shoulders are about as
+    wide as tall. The ratio does not depend on the distance to the camera, but
+    it does depend on the view: seen side-on, the box takes in the board's
+    length and is often wider than tall while riding."""
+    return min_aspect <= 0 or (aspect is not None and aspect >= min_aspect)
+
+
+def edge_cut(
+    margin: float,
+    bottom: float | None = None,
+    top: float | None = None,
+    left: float | None = None,
+    right: float | None = None,
+) -> bool:
+    """Whether a box reaches within `margin` (fraction of the frame) of any of
+    the given frame edges (positions as fractions of the frame, None = not
+    checked). Off at margin 0. A box the frame cuts off belongs to someone
+    close to the camera (swim platform, deck) or leaving the view, and its
+    shape is not the person's."""
+    if margin <= 0:
+        return False
+    return (
+        any(v is not None and v >= 1.0 - margin for v in (bottom, right))
+        or any(v is not None and v <= margin for v in (top, left))
+    )
 
 
 def _as_box(primary):
@@ -116,6 +163,11 @@ class FeatureExtractor:
     vel_window_s: float = 0.3
     last_box_memory_s: float = 4.0  # how long the rider's last box anchors board logic
     board_novelty_s: float = 3.0  # a "board" visible longer than this is furniture
+    # Control variant: read every stock "person" primary box as upright, i.e.
+    # switch off the aspect-ratio swimmer shim. On real footage that shim
+    # caused most spurious suspicions; this reproduces the measured control.
+    assume_upright: bool = False
+    frame_width: float | None = None  # only for the box edge fractions
 
     _ema: dict[str, float] = field(default_factory=dict)
     _height_hist: list[tuple[float, float]] = field(default_factory=list)  # (t, height_frac)
@@ -179,9 +231,12 @@ class FeatureExtractor:
             if primary_cls in (None, "person"):
                 # Stock detector: geometry shim on the rider's OWN box.
                 det = Detection(xyxy=primary_box, conf=primary_conf or 1.0, cls="person")
-                raw["rider_up"], raw["person_in_water"] = split_person_conf(
-                    det, self.frame_height
-                )
+                if self.assume_upright:
+                    raw["rider_up"] = det.conf
+                else:
+                    raw["rider_up"], raw["person_in_water"] = split_person_conf(
+                        det, self.frame_height
+                    )
             elif primary_cls == "rider_up":
                 raw["rider_up"] = primary_conf
             elif primary_cls == "person_in_water":
@@ -229,8 +284,18 @@ class FeatureExtractor:
         height_frac = None
         height_vel = None
         height_rel_vel = None
+        aspect = None
+        edges = {}
         if primary_box is not None:
             height_frac = (primary_box[3] - primary_box[1]) / self.frame_height
+            edges = dict(
+                box_top_frac=primary_box[1] / self.frame_height,
+                box_bottom_frac=primary_box[3] / self.frame_height,
+            )
+            if self.frame_width:
+                edges["box_left_frac"] = primary_box[0] / self.frame_width
+                edges["box_right_frac"] = primary_box[2] / self.frame_width
+            aspect = (primary_box[3] - primary_box[1]) / max(primary_box[2] - primary_box[0], 1e-6)
             # Differentiate the SMOOTHED height with a least-squares slope over
             # the whole window, normalized by the window median — endpoint
             # differences on raw height turn small-rider box jitter into fake
@@ -275,7 +340,9 @@ class FeatureExtractor:
             box_height_frac=height_frac,
             box_height_vel=height_vel,
             box_height_rel_vel=height_rel_vel,
+            box_aspect=aspect,
             splash_score=splash_score,
+            **edges,
         )
 
 

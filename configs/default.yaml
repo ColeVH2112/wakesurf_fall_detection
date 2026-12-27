@@ -1,51 +1,69 @@
-# Pipeline configuration. All state_machine values are documented in
-# src/wakesurf_fall_detection/state_machine.py (StateMachineConfig).
+# Pipeline configuration: the current design (2026-12-26).
+#
+#   detector (yolo11s at 960) -> rider check on every person box -> a doubt clock for
+#   everybody who rides -> alert
+#
+# The rider check is a small network trained on wake-surf footage: for one person box, how
+# likely is it that this person is up and riding? Whoever has ridden for a moment gets a
+# clock. While they are not seen riding, their `doubt` runs up in seconds, and clear riding
+# runs it down again. The alarm sounds when anybody's doubt is up. Nobody has to be picked
+# as the rider: a passenger who looks like one gets a clock too, and the rider keeps theirs.
+#
+# The design before this one is configs/stages/dwell_v4.yaml. It needs no trained weights.
+# How the values were chosen and what they measure: docs/evaluation.md.
 
 detector:
-  weights: yolov8n.pt   # stock COCO for Phase 1; swap for fine-tuned weights in Phase 2
-  conf: 0.25
-  imgsz: 960            # higher input size helps the small/distant-rider case
-  device: null          # null = auto (mps on Mac, cuda if available)
-  roi: null             # tow-zone crop as normalized [x1, y1, x2, y2], e.g.
-                        # [0.15, 0.10, 0.85, 0.75] on a FIXED camera. Cuts
-                        # inference cost ~4-5x (same effective rider resolution
-                        # at a lower imgsz on the crop) AND confines rider
-                        # election to the tow zone so boat occupants can't
-                        # compete for primary. Leave null for handheld footage.
+  weights: yolo11s.pt   # stock COCO weights, downloaded by Ultralytics on first use
+  conf: 0.25            # the rider check also reads weaker boxes, down to
+                        # rider_check.min_conf. They are drawn only when one is the rider
+  imgsz: 960            # input size. Smaller is faster and loses small riders
+  device: null          # null = mps on a Mac, else cuda, else cpu
+  roi: null             # part of the picture to look at, as [x1, y1, x2, y2] from 0 to 1,
+                        # for a FIXED camera. Leave out picture-in-picture insets and the
+                        # boat: people there cannot arm the alarm then. Its lower edge
+                        # must not cut the rider off, or falls are missed
 
-capture:
-  fallback_fps: 30.0    # used when the source reports a bogus fps (many RTSP cams)
+rider_check:
+  weights: models/rider_check.pt  # trained with scripts/rider/train.py
+  min_conf: 0.1         # person boxes below this detector confidence are ignored
 
-tracker:
-  kind: bytetrack       # bytetrack | simple (falls back to simple if supervision missing)
+decision:
+  logic: evidence       # evidence | dwell (configs/stages/dwell_v4.yaml) | rule
 
-clips:
-  enabled: true         # auto-save a clip around every rider_down alert
-  dir: alerts
-  pre_s: 12.0           # seconds of pre-roll kept in the rolling buffer
-  post_s: 6.0           # seconds recorded after the alert
+evidence:               # times in seconds, probabilities from the rider check
+  arm_p: 0.6            # somebody is watched once they have been riding at this probability
+  arm_s: 0.8            #   for this long
+  arm_window_s: 2.0     #   within this window
+  second_p: 0.8         # while somebody else is watched already, this probability is needed,
+  steady_s: 3.0         #   or this much steady riding at arm_p. Somebody cut off by the bottom
+                        #   edge (the next rider on the platform, the crew) needs this much
+                        #   at second_p first
+  accept: 0.5           # a person at or above this counts as riding
+  heal_rate: 2.3        # how much faster clear riding takes doubt away than its absence adds it
+  suspect_s: 0.2        # doubt for the early warning (fall_suspected)
+  alert_s: 0.7          # doubt for the alarm (rider_down)
+  edge_alert_s: 2.0     # doubt for the alarm when the rider was last seen cut by the left,
+                        # right or top edge: they swung out of the picture on the rope
+                        # more often than they fell there
+  edge_margin: 0.01     # how close to the edge counts, as a share of the picture
+  follow_dist: 1.5      # somebody who is not where they were is looked for within this many
+  follow_rate: 0.5      #   box sizes of that place, plus this many per second since then
+  starting_clear_s: 4.0 # nobody riding this long before anybody is watched: back to idle
+  recovery_clear_s: 6.0 # nobody riding this long after an alarm: back to idle
 
 alerts:
-  sound: true           # false disables all alert sinks
+  sound: true           # false turns all alarms off
   sink: auto            # auto | afplay | aplay | command | console | none
-                        # auto: afplay on macOS, aplay/paplay on Linux, else
-                        # terminal bell — the alert must exist on EVERY platform
-  command: null         # extra shell command per alert (GPIO buzzer, NMEA send)
+  command: null         # extra shell command per alarm (a buzzer, a message). It gets
+                        # ALERT_KIND=rider_down, or camera_lost when a live run has
+                        # watched no frame for 2 s
+  early_warning: false  # true: a soft chirp at fall_suspected, before the alarm
 
-state_machine:
-  conf_thresh: 0.35
-  reacquire_conf: 0.40
-  start_min_s: 0.7
-  ride_confirm_s: 0.8
-  reacquire_s: 0.3
-  confirm_window_s: 1.5
-  track_lost_s: 0.5          # seconds — independent of video fps / --stride
-  height_collapse_rel: -2.0  # box shrinking at 200% of its own height per second
-  min_collapse_height: 0.03
-  starting_clear_s: 4.0
-  recovery_clear_s: 6.0
-  splash_corroboration_min: 0.15  # peak splash that corroborates a vanish
-  board_conf_min: 0.5        # near-conclusive evidence needs high confidence
-  collapse_memory_s: 1.0     # collapse this recently before a vanish corroborates it
-  vanish_alert_s: 4.0        # rider continuously missing this long -> alert regardless
-  alert_cooldown_s: 5.0      # suppress a second alert within this window
+clips:
+  enabled: true         # save a clip around every alarm
+  dir: alerts
+  pre_s: 12.0
+  post_s: 6.0
+
+capture:
+  fallback_fps: 30.0    # used when the source reports no sensible frame rate

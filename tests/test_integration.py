@@ -9,9 +9,9 @@ import pytest
 cv2 = pytest.importorskip("cv2")
 np = pytest.importorskip("numpy")
 
-from wakesurf_fall_detection.features import Detection
-from wakesurf_fall_detection.pipeline import FallDetectionPipeline
-from wakesurf_fall_detection.evaluate import evaluate_directory
+from wakesurf_fall_detection.features import Detection  # noqa: E402
+from wakesurf_fall_detection.pipeline import FallDetectionPipeline  # noqa: E402
+from wakesurf_fall_detection.evaluate import evaluate_directory  # noqa: E402
 
 FPS = 15
 W, H = 96, 72

@@ -8,6 +8,27 @@ from __future__ import annotations
 from .features import Detection
 
 
+def resolve_device(device: str | None) -> str:
+    """None or "auto" -> mps, then cuda, then cpu.
+
+    Ultralytics itself treats device=None as CPU in this build (measured
+    78 ms vs 23 ms per frame against mps on an M-series Mac), which would
+    silently blow the frame budget, so "auto" must be resolved here.
+    """
+    if device not in (None, "", "auto"):
+        return str(device)
+    try:
+        import torch
+    except ImportError:
+        return "cpu"
+    mps = getattr(torch.backends, "mps", None)
+    if mps is not None and mps.is_available():
+        return "mps"
+    if torch.cuda.is_available():
+        return "cuda"
+    return "cpu"
+
+
 class UltralyticsDetector:
     def __init__(
         self,
@@ -22,7 +43,7 @@ class UltralyticsDetector:
         self.model = YOLO(weights)
         self.conf = conf
         self.imgsz = imgsz
-        self.device = device
+        self.device = resolve_device(device)
         self.names = self.model.names  # id -> class name
         # Stock COCO weights: keep 'person' plus 'surfboard' — a surfboard box
         # that does NOT overlap the rider is the Phase-1 proxy for the

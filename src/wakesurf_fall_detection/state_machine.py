@@ -35,7 +35,9 @@ class RiderState(str, Enum):
 
 @dataclass
 class Event:
-    kind: str  # run_started | riding_started | fall_suspected | suspicion_cleared | rider_down | recovery_complete
+    # run_started | riding_started | fall_suspected | suspicion_cleared | rider_down |
+    # rider_down_suppressed | recovery_started | recovery_complete | start_abandoned
+    kind: str
     t: float
     state_from: RiderState
     state_to: RiderState
@@ -64,6 +66,9 @@ class StateMachineConfig:
     collapse_memory_s: float = 1.0  # collapse this recently before a vanish corroborates it
     vanish_alert_s: float = 4.0  # rider continuously missing this long -> alert regardless
     alert_cooldown_s: float = 5.0  # suppress a second alert within this window (anti-spam)
+    class_flip_opens: bool = True  # False: the aspect-ratio "swimmer" reading can no longer
+    # OPEN a suspicion from RIDING (it still corroborates one). On real footage that
+    # trigger produced most spurious suspicions; False reproduces the measured control.
 
     @classmethod
     def from_dict(cls, d: dict) -> "StateMachineConfig":
@@ -77,9 +82,16 @@ class StateMachineConfig:
 
 
 class EventStateMachine:
-    def __init__(self, config: StateMachineConfig | None = None):
+    """The hand-written rule machine: cue-driven triggers plus corroboration."""
+
+    # Tells the session whether per-frame splash analysis is worth computing.
+    uses_splash = True
+
+    def __init__(self, config: StateMachineConfig | None = None, warm: bool = False):
+        """`warm` starts in RIDING, for footage that begins mid-ride (the deployed
+        system would have watched the start before the clip began)."""
         self.cfg = config or StateMachineConfig()
-        self.state = RiderState.IDLE
+        self.state = RiderState.RIDING if warm else RiderState.IDLE
         self._dwell_start: dict[str, float] = {}
         self._suspected_at: float | None = None
         self._suspect_reason: str | None = None
@@ -147,7 +159,7 @@ class EventStateMachine:
             if collapsing:
                 self._collapse_at = f.t
             reason = None
-            if swimmer and not rider:
+            if cfg.class_flip_opens and swimmer and not rider:
                 reason = "class_flip"
             elif lost and not rider:
                 # A confidently-visible rider whose *track* hiccupped (tracker

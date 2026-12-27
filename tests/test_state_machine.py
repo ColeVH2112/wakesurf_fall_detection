@@ -269,3 +269,42 @@ def test_second_run_after_recovery_can_alert_again():
     )
     alerts = [e for e in events if e.kind == "rider_down"]
     assert len(alerts) == 2
+
+
+def test_class_flip_switch_off_stops_aspect_rule_opening_a_suspicion():
+    """Control variant: with class_flip_opens False, a rider box read as a
+    swimmer (track still present) opens nothing."""
+    from wakesurf_fall_detection import StateMachineConfig
+
+    sm = EventStateMachine(StateMachineConfig(class_flip_opens=False))
+    events = run_frames(sm, [(2.0, SWIMMER), (3.0, RIDER), (4.0, SWIMMER)])
+    assert "fall_suspected" not in kinds(events)
+    assert "rider_down" not in kinds(events)
+
+
+def test_class_flip_switch_off_keeps_swimmer_as_corroboration():
+    """The swimmer reading still confirms a track-loss suspicion."""
+    from wakesurf_fall_detection import StateMachineConfig
+
+    sm = EventStateMachine(StateMachineConfig(class_flip_opens=False))
+    events = run_frames(sm, [(2.0, SWIMMER), (3.0, RIDER), (0.8, GONE), (3.0, SWIMMER)])
+    alerts = [e for e in events if e.kind == "rider_down"]
+    assert len(alerts) == 1
+    assert alerts[0].meta["reason"] == "track_lost"
+    assert alerts[0].meta["corroboration"]["swimmer"] is True
+    assert alerts[0].meta["escalated"] is False
+
+
+def test_class_flip_default_unchanged():
+    from wakesurf_fall_detection import StateMachineConfig
+
+    assert StateMachineConfig().class_flip_opens is True
+    assert StateMachineConfig.from_dict({"class_flip_opens": False}).class_flip_opens is False
+
+
+def test_warm_start_begins_in_riding():
+    sm = EventStateMachine(warm=True)
+    assert sm.state == RiderState.RIDING
+    events = run_frames(sm, [(1.0, RIDER), (4.0, SWIMMER)])
+    assert "run_started" not in kinds(events)
+    assert "rider_down" in kinds(events)
